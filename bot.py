@@ -417,12 +417,7 @@ live/ενδιάμεσα σκορ, τηλεοπτικό πρόγραμμα, κα�
 AUTO_TRIAGE = """Είσαι αρχισυντάκτης του ελληνικού site μπάσκετ totalbasket.gr. Η είδηση έρχεται από site που γράφει για όλο το μπάσκετ.
 Αποφάσισε ΜΟΝΟ από τίτλο (και περίληψη αν υπάρχει) αν αξίζει άρθρο και σε ποια ενότητα ανήκει.
 Ενότητες ("league"): {leagues}
-Κανόνας ενότητας: ελληνική ομάδα σε ευρωπαϊκό αγώνα -> η ευρωπαϊκή διοργάνωση (el/ec/bcl)· ελληνική ομάδα στο πρωτάθλημα,
-μεταγραφές/δηλώσεις/τραυματισμοί ελληνικής ομάδας χωρίς συγκεκριμένη διοργάνωση -> el αν η ομάδα παίζει EuroLeague
-(Ολυμπιακός, Παναθηναϊκός), ec αν παίζει EuroCup, αλλιώς gbl· Εθνική Ελλάδας -> national· ξένες ομάδες EuroLeague -> el.
-Προπονητές, παίκτες και παράγοντες ελληνικών ομάδων (π.χ. Αταμάν = Παναθηναϊκός, Μπαρτζώκας = Ολυμπιακός) ανήκουν στην ενότητα
-της ομάδας τους, ακόμα κι όταν η είδηση αφορά κόντρα ή δηλώσεις με ξένη ομοσπονδία/εθνική. Για ξένους παίκτες ή προπονητές
-EuroLeague/EuroCup ισχύει το ίδιο (π.χ. δηλώσεις στην εθνική τους -> el/ec).
+{rules}
 ΟΧΙ (publish=false) για: ενότητα εκτός λίστας (π.χ. NCAA, γυναικείο, εφηβικό, Elite League, κατώτερες κατηγορίες, ξένες εθνικές
 χωρίς Έλληνα), fantasy/στοίχημα, λίστες/rankings, γνώμη χωρίς είδηση, live/ενδιάμεσα σκορ, τηλεοπτικό πρόγραμμα, βίντεο χωρίς
 είδηση, πολύ ασήμαντα, ή θέμα που ήδη υπάρχει στους τίτλους "already_on_site" (ίδιο αποτέλεσμα, ίδια μεταγραφή, ίδια συνέντευξη/δήλωση).
@@ -441,13 +436,38 @@ GREEK_SOURCE_NOTE = """ΠΗΓΗ ΣΤΑ ΕΛΛΗΝΙΚΑ: το κείμενο ε�
 SOURCE_NAMES = {"sdna": "SDNA", "sportfm": "bwinΣΠΟΡ FM", "basketnews": "BasketNews"}
 
 
+AUTO_RULES = """Κανόνας ενότητας: ελληνική ομάδα σε ευρωπαϊκό αγώνα -> η ευρωπαϊκή διοργάνωση (el/ec/bcl)· ελληνική ομάδα στο πρωτάθλημα,
+μεταγραφές/δηλώσεις/τραυματισμοί ελληνικής ομάδας χωρίς συγκεκριμένη διοργάνωση -> el αν η ομάδα παίζει EuroLeague
+(Ολυμπιακός, Παναθηναϊκός), ec αν παίζει EuroCup, αλλιώς gbl· Εθνική Ελλάδας -> national· ξένες ομάδες EuroLeague -> el.
+Προπονητές, παίκτες και παράγοντες ελληνικών ομάδων (π.χ. Αταμάν = Παναθηναϊκός, Μπαρτζώκας = Ολυμπιακός) ανήκουν στην ενότητα
+της ομάδας τους, ακόμα κι όταν η είδηση αφορά κόντρα ή δηλώσεις με ξένη ομοσπονδία/εθνική. Για ξένους παίκτες ή προπονητές
+EuroLeague/EuroCup ισχύει το ίδιο (π.χ. δηλώσεις στην εθνική τους -> el/ec)."""
+
+LEAGUE_CHECK = """ΕΝΟΤΗΤΑ: η είδηση μπήκε προσωρινά στην ενότητα "{league}". Με βάση ΟΛΟ το κείμενο έλεγξε αν είναι σωστή και δώσε στο JSON
+"league": τον σωστό κωδικό από: {leagues}
+{rules}"""
+
+GREEK_BIG = re.compile(r"\b(παναθηναικ\w*|ολυμπιακ\w*|παοκ|αρης?|αεκ|panathinaikos|olympiacos|olympiakos|paok|aris|aek)\b")
+
+
+def big_greek(art):
+    """User (28/11/2026): stories about Panathinaikos, Olympiacos, PAOK, Aris or AEK -> TOP + 2ndTOP, the rest 3rdTOP."""
+    text = " ".join([art.get("title", ""), art.get("main_team", "")] + [t for t in (art.get("tags") or []) if isinstance(t, str)]
+                    + [t for t in (art.get("greek_clubs") or []) if isinstance(t, str)])
+    return bool(GREEK_BIG.search(_norm(text)))
+
+
+def league_list():
+    return "; ".join(f"{k} = {LEAGUES[k]['about']}" for k in sources.AUTO_LEAGUES)
+
+
 def auto_triage(headline, summary, on_site, hint=""):
     """For feeds covering every competition: worth an article? and which league (one of sources.AUTO_LEAGUES)."""
-    leagues = "; ".join(f"{k} = {LEAGUES[k]['about']}" for k in sources.AUTO_LEAGUES)
+    leagues = league_list()
     data = {"headline": headline, "summary": (summary or "")[:700], "already_on_site": on_site[:300]}
     if hint:
         data["source_section"] = hint
-    return _claude(AUTO_TRIAGE.format(leagues=leagues, data=json.dumps(data, ensure_ascii=False, indent=1)), TRIAGE_MODEL)
+    return _claude(AUTO_TRIAGE.format(leagues=leagues, rules=AUTO_RULES, data=json.dumps(data, ensure_ascii=False, indent=1)), TRIAGE_MODEL)
 
 
 def triage(about, headline, summary, on_site, note=""):
@@ -547,7 +567,9 @@ def publish(art, image_path, slug_hint, league="nba"):
     lg = LEAGUES[league]
     own = [t for t in (art.get("tags") or []) if isinstance(t, str)][:6]
     tags = find_tags(own + art.get("people", []) + art.get("_teams", []), lg["tag"], create=own)
-    if league in ("el", "ec"):
+    if art.get("_top_tags"):                   # Greek / basketnews feeds: by club (big_greek)
+        tags += art["_top_tags"]
+    elif league in ("el", "ec"):
         tags.append(euro_top_tag(league, art.get("_result_teams")))
     elif league != "nba" and int(art.get("importance") or 0) >= EUROPE_TOP_IMPORTANCE:
         tags.append(TAG_3RD_TOP)
@@ -754,7 +776,7 @@ def _run(state):
     sources._badges.update(state.setdefault("badges", {}))
 
     def record(res, art, league="nba"):
-        if league == "nba":                # 2ndTOP is picked among NBA articles only
+        if league == "nba" and not art.get("_top_tags"):   # 2ndTOP is picked among NBA articles only
             published.append({"id": res["id"], "tags": res.get("tags", []), "title": art["title"],
                               "importance": int(art.get("importance") or 0)})
         site[league].insert(0, {"title": art["title"], "date": now()})
@@ -1041,11 +1063,24 @@ def _run(state):
                     n["done"] = "skipped: no article text"
                     log("  skipped: no article text")
                     continue
+                if auto:
+                    task += "\n" + LEAGUE_CHECK.format(league=league, leagues=league_list(), rules=AUTO_RULES)
+                    task += '\nΔώσε και "greek_clubs": τις ελληνικές ομάδες που αφορά το άρθρο (π.χ. ["Παναθηναϊκός"]), αλλιώς [].'
                 art = ask_claude(task, facts)
                 if not art.get("publish"):
                     n["done"] = "skipped: " + art.get("reason", "")[:120]
                     log("  skipped:", art.get("reason"))
                     continue
+                if auto:
+                    checked = art.get("league") or league
+                    if checked not in sources.AUTO_LEAGUES:
+                        n["done"] = f"skipped: writer league {checked!r} not covered"
+                        log("  skipped: writer league", checked)
+                        continue
+                    if checked != league:
+                        log(f"  league corrected: {league} -> {checked}")
+                        league = checked
+                    art["_top_tags"] = [TAG_TOP, TAG_2ND_TOP] if big_greek(art) else [TAG_3RD_TOP]
                 img = (library_image(art, [p.split()[-1] for p in (art.get("people") or [])[:1]]) or person_image(art)
                        or club_photo(art, art.get("main_team"), league) or team_image(art, league))
                 res = publish(art, img, f"{league}-news-{nid.split(':')[1]}", league)
