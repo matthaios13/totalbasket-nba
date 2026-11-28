@@ -165,6 +165,14 @@ MARKS = re.compile(r"(?i)©|\(c\)\s*\w|copyright|eurokinis|eyrokinis|ευρωκ�
                    r"gazzetta|sport24|novasports|contra\.gr|euroleague basketball|fiba|photo:|φωτο:|\w+\.(gr|com|net|lt)\b")
 
 
+# on the image itself OCR misreads badges / crowd as "©" or "AP", and court ads (bwin, EuroLeague, FIBA) are not marks:
+# only a "©" + word, an agency name or a site name / web address counts there
+OCR_MARKS = re.compile(r"(?i)©\s*[^\W\d_]{3,}|copyright|eurokinis|eyrokinis|ευρωκίνησ|ευρωκινησ|intime|ana-?mpa|απε-μπε|getty|reuters|"
+                       r"associated press|\bap photo|scanpix|\bafp\b|imago|shutterstock|imagn|usa today|nbae|alamy|sipa|"
+                       r"panoramic|ciamillo|lapresse|motion ?team|sportimage|icon sport|sdna|sport ?-?fm|basketnews|gazzetta|"
+                       r"sport24|contra\.gr|photo:|φωτο:|[a-z]{4,}\.(gr|com|net|lt)\b")
+
+
 def _meta_credit(raw):
     """Credit / copyright / byline text inside the image file (EXIF + IPTC)."""
     from PIL import Image, IptcImagePlugin
@@ -207,7 +215,7 @@ def _ocr(raw):
         return ""
     img = Image.open(io.BytesIO(raw)).convert("L")
     w, h = img.size
-    crops = [img, img.crop((0, int(h * .75), w, h)), img.crop((0, 0, w, int(h * .2)))]
+    crops = [img, img.crop((0, int(h * .75), w, h)), img.crop((0, 0, w, int(h * .2)))]   # watermarks sit in a corner
     out = []
     for c in crops:
         c = c.resize((c.width * 2, c.height * 2))
@@ -221,8 +229,9 @@ def _ocr(raw):
 
 def photo_mark(raw, url):
     """'' if the photo is clean, else what gave it away (agency / site name, ©, credit)."""
-    for where, text in (("file credit", _meta_credit(raw)), ("page credit", _page_credit(url)), ("on the image", _ocr(raw))):
-        m = MARKS.search(text or "")
+    for where, text, rx in (("file credit", _meta_credit(raw), MARKS), ("page credit", _page_credit(url), MARKS),
+                            ("on the image", _ocr(raw), OCR_MARKS)):
+        m = rx.search(text or "")
         if m:
             return f"{where}: {m.group(0)!r}"
     return ""
