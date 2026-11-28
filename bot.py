@@ -458,6 +458,40 @@ def big_greek(art):
     return bool(GREEK_BIG.search(_norm(text)))
 
 
+GREEK_LATIN = dict(zip("αβγδεζηθικλμνξοπρσςτυφχψωάέήίόύώϊϋΐΰ",
+                       ["a", "v", "g", "d", "e", "z", "i", "th", "i", "k", "l", "m", "n", "x", "o", "p", "r", "s", "s",
+                        "t", "y", "f", "ch", "ps", "o", "a", "e", "i", "i", "o", "y", "o", "i", "y", "i", "y"]))
+
+
+def photo_name(art):
+    """Our own file name for a source photo: totalbasket-<headline in latin>-<date>."""
+    words = "".join(GREEK_LATIN.get(c, c) for c in art["title"].lower())
+    words = re.sub(r"[^a-z0-9]+", "-", unicodedata.normalize("NFD", words).encode("ascii", "ignore").decode()).strip("-")
+    return f"totalbasket-{words[:60].rstrip('-')}-{now():%Y%m%d-%H%M}"
+
+
+def source_photo(link):
+    """The source article's photo -> our 16:9 featured image file, or None (then the normal image chain)."""
+    from PIL import Image
+    import io
+    try:
+        raw = sources.page_photo(link)
+        if not raw:
+            return None
+        img = Image.open(io.BytesIO(raw)).convert("RGB")
+        if img.width < 600:
+            log("  source photo too small:", img.size)
+            return None
+        path = card.photo_card(tempfile.mktemp(suffix=".jpg"), img)
+        exif = Image.open(io.BytesIO(raw)).info.get("exif")
+        if exif:                            # the photographer's / agency's own credit data stays in the file
+            Image.open(path).save(path, "JPEG", quality=90, exif=exif)
+        return path
+    except Exception as ex:
+        log("  source photo failed:", ex)
+        return None
+
+
 def league_list():
     return "; ".join(f"{k} = {LEAGUES[k]['about']}" for k in sources.AUTO_LEAGUES)
 
@@ -750,6 +784,16 @@ def promote_top(published):
         log("2ndTOP:" if i == 0 else "3rdTOP:", p["title"])
 
 
+def promote_big(big):
+    """User (28/11/2026): of this run's stories about Panathinaikos/Olympiacos/PAOK/Aris/AEK the most important
+    goes to TOP (instead of 2ndTOP), the others stay 2ndTOP; the next run's best is the next TOP."""
+    if DRY_RUN or not big:
+        return
+    best = max(big, key=lambda p: p["importance"])
+    wp("POST", f"posts/{best['id']}", {"tags": [t for t in best["tags"] if t != TAG_2ND_TOP] + [TAG_TOP]})
+    log("TOP:", best["title"])
+
+
 def run():
     state = load_state()
     try:
@@ -774,6 +818,7 @@ def _run(state):
         return list(dict.fromkeys([p["title"] for p in site[league][:100 if league == "gbl" else 60]]
                                   + [p["title"] for p in site_all[:n]]))
     site_posts = site["nba"]
+    big = []                               # this run's big-5 Greek club stories from the auto feeds
     sources._badges.update(state.setdefault("badges", {}))
 
     def record(res, art, league="nba"):
@@ -1081,12 +1126,28 @@ def _run(state):
                     if checked != league:
                         log(f"  league corrected: {league} -> {checked}")
                         league = checked
-                    art["_top_tags"] = [TAG_TOP, TAG_2ND_TOP] if big_greek(art) else [TAG_3RD_TOP]
+                    # user (28/11/2026): one tag each; big-5 stories 2ndTOP now, the run's most important -> TOP (promote_big)
+                    art["_top_tags"] = [TAG_2ND_TOP] if big_greek(art) else [TAG_3RD_TOP]
+                    img = source_photo(item["link"])
+                    if img:
+                        log("  photo from the source article")
+                        res = publish(art, img, photo_name(art), league)
+                        n.update(done=True, post=res["id"])
+                        record(res, art, league)
+                        if art["_top_tags"] == [TAG_2ND_TOP]:
+                            big.append({"id": res["id"], "tags": res.get("tags", []), "title": art["title"],
+                                        "importance": int(art.get("importance") or 0)})
+                        posted += 1
+                        log("  ->", res.get("link"))
+                        continue
                 img = (library_image(art, [p.split()[-1] for p in (art.get("people") or [])[:1]]) or person_image(art)
                        or club_photo(art, art.get("main_team"), league) or team_image(art, league))
                 res = publish(art, img, f"{league}-news-{nid.split(':')[1]}", league)
                 n.update(done=True, post=res["id"])
                 record(res, art, league)
+                if art.get("_top_tags") == [TAG_2ND_TOP]:
+                    big.append({"id": res["id"], "tags": res.get("tags", []), "title": art["title"],
+                                "importance": int(art.get("importance") or 0)})
                 posted += 1
                 log("  ->", res.get("link"))
             except AuthError:
@@ -1097,6 +1158,7 @@ def _run(state):
 
     state["badges"] = dict(sources._badges)
     promote_top(published)
+    promote_big(big)
     log(f"done, {posted} article(s)")
 
 

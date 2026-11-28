@@ -130,9 +130,31 @@ def _text(s):
 BOILER = re.compile(r"(?i)προτιμώμενη πηγή|preferred source|google news|newsletter|ακολουθήστε (μας|το)")
 
 
+_pages = {}           # url -> html, so the text and the photo come from one page request
+
+
+def _page(url):
+    if url not in _pages:
+        _pages[url] = _fetch(url).decode("utf-8", "ignore")
+    return _pages[url]
+
+
+def page_photo(url):
+    """The article's own main photo (og:image), as bytes, or None. User (28/11/2026): for sdna / sport-fm /
+    basketnews articles use the source article's photo, saved under our own file name."""
+    m = re.search(r'<meta[^>]+property=["\']og:image["\'][^>]+content=["\']([^"\']+)', _page(url), re.I) or \
+        re.search(r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+property=["\']og:image["\']', _page(url), re.I)
+    if not m:
+        return None
+    src = html.unescape(m.group(1))
+    if "resources.sport-fm.gr" in src:          # sport-fm serves a resized copy; ask for a large one
+        src = re.sub(r"\?.*$", "", src) + "?w=1600"
+    return _fetch(urllib.parse.urljoin(url, src))
+
+
 def page_text(url):
     """Readable paragraphs of an article page (scripts, menus and short fragments dropped)."""
-    raw = _fetch(url).decode("utf-8", "ignore")
+    raw = _page(url)
     raw = re.sub(r"<(script|style|noscript|nav|header|footer|aside)[^>]*>.*?</\1>", " ", raw, flags=re.S | re.I)
     body = re.search(r"<article[^>]*>(.*?)</article>", raw, re.S | re.I)
     paras = [_text(p) for p in re.findall(r"<p[^>]*>(.*?)</p>", body.group(1) if body else raw, re.S | re.I)]
