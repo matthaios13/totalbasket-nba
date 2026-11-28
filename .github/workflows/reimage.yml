@@ -1,0 +1,25 @@
+name: Reimage posts (one-off)
+
+on:
+  workflow_dispatch:
+    inputs:
+      items:
+        description: 'JSON list of {"slug","src","top"?}'
+        required: true
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pillow "opencv-python-headless<5"
+      - run: sudo apt-get install -y -qq tesseract-ocr tesseract-ocr-ell >/dev/null
+      - env:
+          WP_USER: ${{ secrets.WP_USER }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+          ITEMS: ${{ inputs.items }}
+        run: python reimage.py

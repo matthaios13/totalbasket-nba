@@ -478,15 +478,15 @@ def source_photo(link):
         raw = sources.page_photo(link)
         if not raw:
             return None
+        mark = sources.photo_mark(raw, link)
+        if mark:
+            log("  source photo not used,", mark)
+            return None
         img = Image.open(io.BytesIO(raw)).convert("RGB")
         if img.width < 600:
             log("  source photo too small:", img.size)
             return None
-        path = card.photo_card(tempfile.mktemp(suffix=".jpg"), img)
-        exif = Image.open(io.BytesIO(raw)).info.get("exif")
-        if exif:                            # the photographer's / agency's own credit data stays in the file
-            Image.open(path).save(path, "JPEG", quality=90, exif=exif)
-        return path
+        return card.photo_card(tempfile.mktemp(suffix=".jpg"), img)
     except Exception as ex:
         log("  source photo failed:", ex)
         return None

@@ -38,6 +38,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install pillow "opencv-python-headless<5"
+      - run: sudo apt-get install -y -qq tesseract-ocr tesseract-ocr-ell >/dev/null   # text on source photos (agency/site marks)
       - run: npm install -g @anthropic-ai/claude-code
       - name: Write & publish
         env:

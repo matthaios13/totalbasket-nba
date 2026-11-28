@@ -130,6 +130,7 @@ def _text(s):
 BOILER = re.compile(r"(?i)προτιμώμενη πηγή|preferred source|google news|newsletter|ακολουθήστε (μας|το)")
 
 
+_photo_src = {}       # article url -> the photo url used
 _pages = {}           # url -> html, so the text and the photo come from one page request
 
 
@@ -142,6 +143,9 @@ def _page(url):
 def page_photo(url):
     """The article's own main photo (og:image), as bytes, or None. User (28/11/2026): for sdna / sport-fm /
     basketnews articles use the source article's photo, saved under our own file name."""
+    if url in _sitemap_photos:
+        _photo_src[url] = _sitemap_photos[url]
+        return _fetch(_sitemap_photos[url])
     m = re.search(r'<meta[^>]+property=["\']og:image["\'][^>]+content=["\']([^"\']+)', _page(url), re.I) or \
         re.search(r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+property=["\']og:image["\']', _page(url), re.I)
     if not m:
@@ -149,7 +153,79 @@ def page_photo(url):
     src = html.unescape(m.group(1))
     if "resources.sport-fm.gr" in src:          # sport-fm serves a resized copy; ask for a large one
         src = re.sub(r"\?.*$", "", src) + "?w=1600"
-    return _fetch(urllib.parse.urljoin(url, src))
+    _photo_src[url] = urllib.parse.urljoin(url, src)
+    return _fetch(_photo_src[url])
+
+
+# user (28/11/2026): a source photo that names an agency or a site (on the image, in its credit data or in the
+# credit next to it on the page) is NOT used; the article gets one of our own photos instead.
+MARKS = re.compile(r"(?i)©|\(c\)\s*\w|copyright|eurokinis|eyrokinis|ευρωκίνησ|ευρωκινησ|intime|ana-?mpa|απε-μπε|\bαπε\b|getty|reuters|"
+                   r"associated press|\bap\b|\bap\d{6,}|scanpix|\bgetty\w*|\bgi-\d|\bafp\b|\bepa\b|imago|shutterstock|imagn|usa today|nbae|alamy|sipa|panoramic|"
+                   r"ciamillo|lapresse|\befe\b|\bdpa\b|motion ?team|sportimage|aflo|icon sport|sdna|sport-?fm|bwin|basketnews|"
+                   r"gazzetta|sport24|novasports|contra\.gr|euroleague basketball|fiba|photo:|φωτο:|\w+\.(gr|com|net|lt)\b")
+
+
+def _meta_credit(raw):
+    """Credit / copyright / byline text inside the image file (EXIF + IPTC)."""
+    from PIL import Image, IptcImagePlugin
+    import io
+    img = Image.open(io.BytesIO(raw))
+    parts = []
+    try:
+        ex = img.getexif()
+        parts += [str(ex.get(t, "")) for t in (270, 315, 33432)]
+    except Exception:
+        pass
+    try:
+        iptc = IptcImagePlugin.getiptcinfo(img) or {}
+        for k in ((2, 80), (2, 110), (2, 115), (2, 116), (2, 120)):
+            v = iptc.get(k)
+            for x in (v if isinstance(v, list) else [v]):
+                if isinstance(x, bytes):
+                    parts.append(x.decode("utf-8", "ignore"))
+    except Exception:
+        pass
+    return " ".join(p for p in parts if p)
+
+
+def _page_credit(url):
+    """Photo credit lines on the source page ("Credit: AP - Scanpix", "Φωτογραφία: Intime") and the photo's file name
+    (sdna names agency photos e.g. samaras-intime.jpg). The site's own footer "© 2026 ..." does not count."""
+    bits = re.findall(r"(?i)(?:credits?|photo(?:graph)?|φωτογραφ[ίι]α|φωτο)\s*[:\-]\s*([^<\n]{2,60})", _page(url))
+    src = _photo_src.get(url, "")
+    return " ".join([_text(b) for b in bits] + [urllib.parse.unquote(src.rsplit("/", 1)[-1].split("?")[0])])[:2000]
+
+
+def _ocr(raw):
+    """Text printed on the image (whole frame + enlarged corners strips), via tesseract if installed."""
+    import io
+    import shutil
+    import subprocess
+    import tempfile
+    from PIL import Image
+    if not shutil.which("tesseract"):
+        return ""
+    img = Image.open(io.BytesIO(raw)).convert("L")
+    w, h = img.size
+    crops = [img, img.crop((0, int(h * .75), w, h)), img.crop((0, 0, w, int(h * .2)))]
+    out = []
+    for c in crops:
+        c = c.resize((c.width * 2, c.height * 2))
+        with tempfile.NamedTemporaryFile(suffix=".png") as f:
+            c.save(f.name)
+            r = subprocess.run(["tesseract", f.name, "-", "-l", "eng+ell", "--psm", "11"],
+                               capture_output=True, text=True, timeout=60)
+            out.append(r.stdout)
+    return " ".join(out)
+
+
+def photo_mark(raw, url):
+    """'' if the photo is clean, else what gave it away (agency / site name, ©, credit)."""
+    for where, text in (("file credit", _meta_credit(raw)), ("page credit", _page_credit(url)), ("on the image", _ocr(raw))):
+        m = MARKS.search(text or "")
+        if m:
+            return f"{where}: {m.group(0)!r}"
+    return ""
 
 
 def page_text(url):
@@ -166,7 +242,9 @@ def page_text(url):
 # leagues a "league": "auto" feed may file a story under (the rest of LEAGUES has its own feeds too)
 AUTO_LEAGUES = ["gbl", "el", "ec", "nba", "national", "bcl", "lba", "acb", "lnb", "bbl", "aba", "bsl", "lkl", "vtb", "isr", "sbl"]
 
-SM = {"sm": "http://www.sitemaps.org/schemas/sitemap/0.9", "news": "http://www.google.com/schemas/sitemap-news/0.9"}
+SM = {"sm": "http://www.sitemaps.org/schemas/sitemap/0.9", "news": "http://www.google.com/schemas/sitemap-news/0.9",
+      "image": "http://www.google.com/schemas/sitemap-image/1.1"}
+_sitemap_photos = {}  # article url -> the article photo listed in the sitemap (sdna: og:image carries the SDNA logo)
 
 
 def sitemap_items(feed):
@@ -182,6 +260,9 @@ def sitemap_items(feed):
         except ValueError:
             published = None
         hint = next((lg for frag, lg in (feed.get("url_league") or {}).items() if frag in link), "")
+        photo = (u.findtext("image:image/image:loc", "", SM) or "").strip()
+        if photo:
+            _sitemap_photos[link] = html.unescape(photo)
         yield {
             "id": feed["key"] + ":" + hashlib.sha1(link.encode()).hexdigest()[:16],
             "title": title, "link": link, "published": published,
