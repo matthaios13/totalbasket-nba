@@ -282,12 +282,16 @@ STYLE = """Είσαι συντάκτης του ελληνικού site μπάσ
 - main_team: η ομάδα που αφορά κυρίως το άρθρο, με το επίσημο λατινικό της όνομα (π.χ. "Real Madrid Baloncesto", "Olimpia Milano", "Paris Basketball"), αλλιώς "".
 - importance: 1-10 πόσο σημαντικό/ελκυστικό είναι για Έλληνα αναγνώστη (σούπερ σταρ, Έλληνες παίκτες, μεγάλες μεταγραφές = υψηλά).
 - excerpt: ο υπότιτλος/περίληψη, 1-2 προτάσεις με το βασικό γεγονός.
-- tagline: μία σύντομη πρόταση (έως 120 χαρακτήρες) που μπαίνει κάτω από τον τίτλο· συμπληρώνει τον τίτλο, δεν τον επαναλαμβάνει.
-- meta_description: για τη Google, 130-155 χαρακτήρες, με τα κύρια ονόματα (πρόσωπο, ομάδα, διοργάνωση) και το γεγονός, φυσικά γραμμένο.
+- seo_title: ο τίτλος για τη Google (Yoast), 45-60 χαρακτήρες, ΔΙΑΦΟΡΕΤΙΚΟΣ από τον "title": περιγραφικός και όχι πιασάρικος,
+  με το πλήρες όνομα του κύριου προσώπου/ομάδας και τη διοργάνωση μπροστά (π.χ. «Άρης: Στο μεταγραφικό ραντάρ ο Ίνοκ Τσικς για το EuroCup»).
+- tagline: μία σύντομη πρόταση (έως 120 χαρακτήρες) που μπαίνει κάτω από τον τίτλο· δίνει μια ΝΕΑ πληροφορία ή γωνία που δεν
+  υπάρχει ούτε στον τίτλο ούτε στο excerpt (π.χ. ένα στοιχείο, αριθμό ή συνέπεια).
+- meta_description: για τη Google, 130-155 χαρακτήρες, με τα κύρια ονόματα (πρόσωπο, ομάδα, διοργάνωση) και το γεγονός, φυσικά γραμμένο·
+  ΔΙΑΦΟΡΕΤΙΚΗ διατύπωση από title, seo_title, tagline και excerpt (καμία από αυτές δεν αντιγράφει άλλη).
 - tags: 3-6 ετικέτες στα ελληνικά όπως τις γράφει ο ελληνικός τύπος: τα πλήρη ονόματα των κύριων προσώπων (π.χ. «Γιάννης Αντετοκούνμπο»), οι ομάδες (π.χ. «Παναθηναϊκός», «Λέικερς») και η διοργάνωση αν ταιριάζει. Όχι γενικές λέξεις (π.χ. «μπάσκετ», «νίκη»).
 
 Απαντάς ΜΟΝΟ με ένα JSON αντικείμενο, χωρίς τίποτα άλλο:
-{"publish": true, "reason": "", "title": "...", "excerpt": "1-2 προτάσεις", "content": "<p ...>...</p>", "people": ["ελληνικά ονόματα των 1-4 κύριων προσώπων"], "photo_person": "", "photo_people": [], "tagline": "", "meta_description": "", "tags": [], "main_team": "", "importance": 5}"""
+{"publish": true, "reason": "", "title": "...", "excerpt": "1-2 προτάσεις", "content": "<p ...>...</p>", "people": ["ελληνικά ονόματα των 1-4 κύριων προσώπων"], "photo_person": "", "photo_people": [], "seo_title": "", "tagline": "", "meta_description": "", "tags": [], "main_team": "", "importance": 5}"""
 
 STATS_NOTE = """
 Τα δεκάλεπτα και οι γραμμές στατιστικών των ομάδων προστίθενται ΑΥΤΟΜΑΤΑ στο τέλος· μην τα γράψεις εσύ ως λίστα.
@@ -410,6 +414,39 @@ live/ενδιάμεσα σκορ, τηλεοπτικό πρόγραμμα, κα�
 {data}"""
 
 
+AUTO_TRIAGE = """Είσαι αρχισυντάκτης του ελληνικού site μπάσκετ totalbasket.gr. Η είδηση έρχεται από site που γράφει για όλο το μπάσκετ.
+Αποφάσισε ΜΟΝΟ από τίτλο (και περίληψη αν υπάρχει) αν αξίζει άρθρο και σε ποια ενότητα ανήκει.
+Ενότητες ("league"): {leagues}
+Κανόνας ενότητας: ελληνική ομάδα σε ευρωπαϊκό αγώνα -> η ευρωπαϊκή διοργάνωση (el/ec/bcl)· ελληνική ομάδα στο πρωτάθλημα,
+μεταγραφές/δηλώσεις/τραυματισμοί ελληνικής ομάδας χωρίς συγκεκριμένη διοργάνωση -> el αν η ομάδα παίζει EuroLeague
+(Ολυμπιακός, Παναθηναϊκός), ec αν παίζει EuroCup, αλλιώς gbl· Εθνική Ελλάδας -> national· ξένες ομάδες EuroLeague -> el.
+ΟΧΙ (publish=false) για: ενότητα εκτός λίστας (π.χ. NCAA, γυναικείο, εφηβικό, Elite League, κατώτερες κατηγορίες, ξένες εθνικές
+χωρίς Έλληνα), fantasy/στοίχημα, λίστες/rankings, γνώμη χωρίς είδηση, live/ενδιάμεσα σκορ, τηλεοπτικό πρόγραμμα, βίντεο χωρίς
+είδηση, πολύ ασήμαντα, ή θέμα που ήδη υπάρχει στους τίτλους "already_on_site" (ίδιο αποτέλεσμα, ίδια μεταγραφή, ίδια συνέντευξη/δήλωση).
+ΝΑΙ για δηλώσεις, τραυματισμούς, μεταγραφές/συμβόλαια/απολύσεις, ρεκόρ, τιμωρίες, οικονομικά συλλόγων, ειδήσεις για Έλληνες.
+Απαντάς ΜΟΝΟ JSON: {{"publish": true/false, "league": "κωδικός ενότητας ή \"\"", "reason": "σύντομα"}}
+
+ΔΕΔΟΜΕΝΑ:
+{data}"""
+
+GREEK_SOURCE_NOTE = """ΠΗΓΗ ΣΤΑ ΕΛΛΗΝΙΚΑ: το κείμενο είναι από άλλο ελληνικό site. Ξαναγράψε το άρθρο ΟΛΟΚΛΗΡΟ με δικά σου λόγια: άλλη εισαγωγή,
+άλλη σειρά και δομή παραγράφων, δικός σου τίτλος. Καμία πρόταση ή χαρακτηριστική φράση αυτούσια από την πηγή (μόνο οι δηλώσεις
+προσώπων μένουν ίδιες μέσα σε «»). Μην αντιγράφεις τον τίτλο της πηγής.
+Αν η πηγή παρουσιάζει την είδηση ως ΔΙΚΗ ΤΗΣ αποκλειστική πληροφορία (π.χ. «αποκλειστικό», «σύμφωνα με πληροφορίες του ...»),
+ανάφερέ το μία φορά στο κείμενο («όπως μεταδίδει το {source}»)· αλλιώς μην αναφέρεις το site."""
+
+SOURCE_NAMES = {"sdna": "SDNA", "sportfm": "bwinΣΠΟΡ FM", "basketnews": "BasketNews"}
+
+
+def auto_triage(headline, summary, on_site, hint=""):
+    """For feeds covering every competition: worth an article? and which league (one of sources.AUTO_LEAGUES)."""
+    leagues = "; ".join(f"{k} = {LEAGUES[k]['about']}" for k in sources.AUTO_LEAGUES)
+    data = {"headline": headline, "summary": (summary or "")[:700], "already_on_site": on_site[:300]}
+    if hint:
+        data["source_section"] = hint
+    return _claude(AUTO_TRIAGE.format(leagues=leagues, data=json.dumps(data, ensure_ascii=False, indent=1)), TRIAGE_MODEL)
+
+
 def triage(about, headline, summary, on_site, note=""):
     """Cheap first pass on headline + summary, so the expensive writer only sees likely articles."""
     data = json.dumps({"headline": headline, "summary": (summary or "")[:700],
@@ -517,8 +554,16 @@ def publish(art, image_path, slug_hint, league="nba"):
         "status": WP_STATUS, "categories": categories, "tags": tags,
         "featured_media": media["id"],
         # mu-plugin tb-bot-meta.php: Foxiz tagline under the title + Yoast meta description
+        # user (28/11/2026): SEO title, tagline and meta description each different (from the title and each other)
         "tb_bot_meta": {"tagline": _clip(art.get("tagline") or art.get("excerpt") or "", 160),
-                        "metadesc": _clip(art.get("meta_description") or art.get("excerpt") or "", 160)}})
+                        "metadesc": _clip(art.get("meta_description") or art.get("excerpt") or "", 160),
+                        "seotitle": seo_title(art)}})
+
+
+def seo_title(art):
+    """Yoast title: the writer's seo_title if it really differs from the headline, else "" (Yoast default)."""
+    t = _clip(art.get("seo_title") or "", 70)
+    return t if t and _norm(t) != _norm(art["title"]) else ""
 
 
 def _clip(text, n):
@@ -926,9 +971,15 @@ def _run(state):
             log("  ERROR", item["headline"], ex)
 
     # 3. other feeds: RealGM (NBA) and the Italian / Spanish / French leagues
+    def on_site_all():
+        """Duplicate check for multi-league feeds before the league is known: every league's latest titles."""
+        return list(dict.fromkeys([p["title"] for p in site_all[:200]]
+                                  + [p["title"] for lg in sources.AUTO_LEAGUES for p in site[lg][:40]]))
+
     for feed in ([] if GAMES_ONLY else sources.FEEDS):
+        auto = feed["league"] == "auto"
         league = feed["league"]
-        if ONLY and league not in ONLY:
+        if ONLY and not auto and league not in ONLY:
             continue
         try:
             feed_items = list(sources.items(feed))
@@ -945,14 +996,28 @@ def _run(state):
             if not n.get("done") and (not item["published"]
                                       or now() - item["published"] > dt.timedelta(hours=NEWS_MAX_AGE_HOURS)):
                 n["done"] = "too-old"
-            if n.get("done") or n["attempts"] >= MAX_ATTEMPTS or not budget(league) or judged >= (MAX_JUDGE or feed["max_judge"]):
+            if (n.get("done") or n["attempts"] >= MAX_ATTEMPTS or not (posted < TOTAL_POSTS if auto else budget(league))
+                    or judged >= (MAX_JUDGE or feed["max_judge"])):
                 continue
             judged += 1
             try:
                 n["attempts"] += 1
                 log(f"judging {feed['key']}:", item["title"])
-                pre = triage(LEAGUES[league]["about"], item["title"], item["summary"] or item["story"][:700],
-                             on_site(league), LEAGUES[league].get("note", ""))
+                if auto:
+                    pre = auto_triage(item["title"], item["summary"] or item["story"][:700], on_site_all(),
+                                      (item["cats"] or [""])[0])
+                    league = pre.get("league") or ""
+                    if pre.get("publish") and league not in sources.AUTO_LEAGUES:
+                        pre = {"publish": False, "reason": f"league {league!r} not covered"}
+                    elif pre.get("publish") and ((ONLY and league not in ONLY) or not budget(league)):
+                        n["attempts"] -= 1          # that league is full this run: try again next hour
+                        log("  later (league full):", league)
+                        continue
+                    if pre.get("publish"):
+                        log("  league:", league)
+                else:
+                    pre = triage(LEAGUES[league]["about"], item["title"], item["summary"] or item["story"][:700],
+                                 on_site(league), LEAGUES[league].get("note", ""))
                 if not pre.get("publish"):
                     n["done"] = "skipped: " + pre.get("reason", "")[:120]
                     log("  skipped (triage):", pre.get("reason"))
@@ -967,6 +1032,12 @@ def _run(state):
                 task = NEWS_TASK if league == "nba" else LEAGUE_TASK.format(about=LEAGUES[league]["about"])
                 if LEAGUES[league].get("note"):
                     task += "\n" + LEAGUES[league]["note"]
+                if feed["lang"] == "el":
+                    task += "\n" + GREEK_SOURCE_NOTE.format(source=SOURCE_NAMES.get(feed["key"], feed["key"]))
+                if len(facts["story"] or "") < 200:
+                    n["done"] = "skipped: no article text"
+                    log("  skipped: no article text")
+                    continue
                 art = ask_claude(task, facts)
                 if not art.get("publish"):
                     n["done"] = "skipped: " + art.get("reason", "")[:120]

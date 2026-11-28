@@ -1,5 +1,6 @@
 """News sources beyond ESPN: RSS feeds for the NBA (RealGM), the Italian, Spanish and French leagues and
 EuroLeague / EuroCup (Sportando), plus club badges (official EuroLeague API, else TheSportsDB)."""
+import datetime as dt
 import email.utils
 import hashlib
 import html
@@ -37,6 +38,17 @@ LEAGUES = {
     "gbl": {"category": 4, "categories": [4], "tag": 1544, "label": "STOIXIMAN GBL",
             "sportsdb": "Greek Basket League", "about": "ελληνικό πρωτάθλημα (Stoiximan GBL)",
             "note": "Μετράει κάθε είδηση για ελληνικές ομάδες της Stoiximan GBL, τους παίκτες και τους προπονητές τους (μεταγραφές, τραυματισμοί, τιμωρίες, δηλώσεις). Το site καλύπτει πολύ το ελληνικό μπάσκετ: έλεγξε προσεκτικά το already_on_site για ίδιο θέμα."},
+    # user (28/11/2026): Greek sites (sdna, sport-fm) and basketnews.com cover these too
+    "national": {"category": 141, "categories": [269, 141], "tag": 142, "label": "ΕΘΝΙΚΗ ΑΝΔΡΩΝ", "sportsdb": None,
+                 "about": "Εθνική ομάδα μπάσκετ ανδρών της Ελλάδας (προκριματικά, διοργανώσεις FIBA)"},
+    "aba": {"category": 272, "categories": [EUROPE_CATEGORY, 272], "tag": 341, "label": "ABA LIGA",
+            "sportsdb": "Adriatic ABA League", "about": "Αδριατική Λίγκα (ABA Liga)"},
+    "bsl": {"category": 127, "categories": [EUROPE_CATEGORY, 127], "tag": 128, "label": "BASKETBALL SUPER LIGI",
+            "sportsdb": "Turkish Basketball Super League", "about": "τουρκικό πρωτάθλημα (Basketball Super Ligi)"},
+    "lkl": {"category": 248, "categories": [EUROPE_CATEGORY, 248], "tag": 502, "label": "BETSAFE LKL",
+            "sportsdb": "Lithuanian LKL", "about": "λιθουανικό πρωτάθλημα (Betsafe LKL)"},
+    "bcl": {"category": 13, "categories": [13], "tag": 218, "label": "BCL", "sportsdb": None,
+            "about": "Basketball Champions League (FIBA)"},
     "el": {"category": 2, "categories": [2], "tag": 105, "label": "EUROLEAGUE", "sportsdb": None,
            "official": "E", "about": "EuroLeague",
            "note": "Μετράει ΚΑΘΕ είδηση για ομάδες, παίκτες ή προπονητές που συμμετέχουν στη διοργάνωση, ακόμα κι αν αφορά το εγχώριο πρωτάθλημά τους ή δηλώσεις τους."},
@@ -77,6 +89,16 @@ FEEDS = [
      "url": "https://www.sportando.basketball/category/europa/grecia/feed/"},
     {"key": "sportando-el", "league": "el", "lang": "it", "max_judge": 4,
      "url": "https://www.sportando.basketball/category/euroleague/feed/"},
+    # user (28/11/2026): basketball news also from sdna.gr, sport-fm.gr (Google News sitemaps: title + time,
+    # text read from the article page) and basketnews.com. These cover every competition, so "league": "auto"
+    # lets the triage step put each story in the right league (see AUTO_LEAGUES); url_league is a hint only.
+    {"key": "sdna", "league": "auto", "lang": "el", "max_judge": 6, "fetch_page": True, "kind": "sitemap",
+     "url": "https://www.sdna.gr/googlenews.xml", "only_url": r"sdna\.gr/mpasket/"},
+    {"key": "sportfm", "league": "auto", "lang": "el", "max_judge": 6, "fetch_page": True, "kind": "sitemap",
+     "url": "https://www.sport-fm.gr/sitemaps/news.xml", "only_url": r"sport-fm\.gr/article/basket/",
+     "url_league": {"/basket/nba/": "nba", "/basket/euroleague/": "el", "/basket/greece/": "gbl"}},
+    {"key": "basketnews", "league": "auto", "lang": "en", "max_judge": 6,
+     "url": "https://basketnews.com/news/rss"},
     {"key": "sportando-ec", "league": "ec", "lang": "it", "max_judge": 4,
      "url": "https://www.sportando.basketball/category/eurocup/feed/"},
 ]
@@ -104,18 +126,52 @@ def _text(s):
     return re.sub(r"[ \t]+", " ", re.sub(r"\n\s*\n+", "\n\n", s)).strip()
 
 
+# site furniture that sits in <p> tags (sdna: "add us as preferred source", newsletter / Google News prompts)
+BOILER = re.compile(r"(?i)προτιμώμενη πηγή|preferred source|google news|newsletter|ακολουθήστε (μας|το)")
+
+
 def page_text(url):
     """Readable paragraphs of an article page (scripts, menus and short fragments dropped)."""
     raw = _fetch(url).decode("utf-8", "ignore")
     raw = re.sub(r"<(script|style|noscript|nav|header|footer|aside)[^>]*>.*?</\1>", " ", raw, flags=re.S | re.I)
     body = re.search(r"<article[^>]*>(.*?)</article>", raw, re.S | re.I)
     paras = [_text(p) for p in re.findall(r"<p[^>]*>(.*?)</p>", body.group(1) if body else raw, re.S | re.I)]
-    paras = [p for p in paras if len(p) > 50 and "{" not in p and "function(" not in p]
+    paras = [p for p in paras if len(p) > 50 and "{" not in p and "function(" not in p
+             and not BOILER.search(p)]
     return "\n\n".join(paras)[:9000]
+
+
+# leagues a "league": "auto" feed may file a story under (the rest of LEAGUES has its own feeds too)
+AUTO_LEAGUES = ["gbl", "el", "ec", "nba", "national", "bcl", "lba", "acb", "lnb", "bbl", "aba", "bsl", "lkl", "vtb", "isr", "sbl"]
+
+SM = {"sm": "http://www.sitemaps.org/schemas/sitemap/0.9", "news": "http://www.google.com/schemas/sitemap-news/0.9"}
+
+
+def sitemap_items(feed):
+    """Google News sitemap: <url><loc> + news:title + news:publication_date; the text comes from the page."""
+    root = ET.fromstring(_fetch(feed["url"]))
+    for u in root.findall("sm:url", SM):
+        link = (u.findtext("sm:loc", "", SM) or "").strip()
+        if feed.get("only_url") and not re.search(feed["only_url"], link):
+            continue
+        title = _text(u.findtext("news:news/news:title", "", SM))
+        try:
+            published = dt.datetime.fromisoformat(u.findtext("news:news/news:publication_date", "", SM).strip())
+        except ValueError:
+            published = None
+        hint = next((lg for frag, lg in (feed.get("url_league") or {}).items() if frag in link), "")
+        yield {
+            "id": feed["key"] + ":" + hashlib.sha1(link.encode()).hexdigest()[:16],
+            "title": title, "link": link, "published": published,
+            "summary": "", "story": "", "cats": [hint] if hint else [],
+        }
 
 
 def items(feed):
     """New-style news items of one feed: dicts with id, title, link, published, summary, story, cats."""
+    if feed.get("kind") == "sitemap":
+        yield from sitemap_items(feed)
+        return
     root = ET.fromstring(_fetch(feed["url"]))
     for it in root.iter("item"):
         title = _text(it.findtext("title"))
@@ -125,7 +181,7 @@ def items(feed):
             continue
         guid = (it.findtext("guid") or link or title).strip()
         try:
-            published = email.utils.parsedate_to_datetime(it.findtext("pubDate"))
+            published = email.utils.parsedate_to_datetime((it.findtext("pubDate") or "").strip())
         except (TypeError, ValueError):
             published = None
         yield {
