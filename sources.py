@@ -146,6 +146,8 @@ def page_photo(url):
     if url in _sitemap_photos:
         _photo_src[url] = _sitemap_photos[url]
         return _fetch(_sitemap_photos[url])
+    if "sdna.gr" in url:                         # sdna's og:image always carries the SDNA logo: never use it
+        return None
     m = re.search(r'<meta[^>]+property=["\']og:image["\'][^>]+content=["\']([^"\']+)', _page(url), re.I) or \
         re.search(r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+property=["\']og:image["\']', _page(url), re.I)
     if not m:

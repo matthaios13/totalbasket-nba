@@ -10,6 +10,10 @@ import sources
 
 TOPS = {"TOP": bot.TAG_TOP, "2ND": bot.TAG_2ND_TOP, "3RD": bot.TAG_3RD_TOP}
 
+for feed in sources.FEEDS:              # sitemap feeds: learn each article's clean photo (sdna og:image has a logo)
+    if feed.get("kind") == "sitemap":
+        list(sources.items(feed))
+
 for it in json.loads(os.environ["ITEMS"]):
     post = bot.wp("GET", f"posts?slug={it['slug']}&context=edit&_fields=id,title,tags,featured_media")[0]
     title = post["title"]["raw"]
