@@ -452,7 +452,8 @@ GREEK_BIG = re.compile(r"\b(παναθηναικ\w*|ολυμπιακ\w*|παοκ
 
 def big_greek(art):
     """User (28/11/2026): stories about Panathinaikos, Olympiacos, PAOK, Aris or AEK -> TOP + 2ndTOP, the rest 3rdTOP."""
-    text = " ".join([art.get("title", ""), art.get("main_team", "")] + [t for t in (art.get("tags") or []) if isinstance(t, str)]
+    # not the tags: an NBA story that only mentions a PAOK offer must stay 3rdTOP (Porter, 28/11)
+    text = " ".join([art.get("title", ""), art.get("main_team", "")]
                     + [t for t in (art.get("greek_clubs") or []) if isinstance(t, str)])
     return bool(GREEK_BIG.search(_norm(text)))
 
@@ -1065,7 +1066,7 @@ def _run(state):
                     continue
                 if auto:
                     task += "\n" + LEAGUE_CHECK.format(league=league, leagues=league_list(), rules=AUTO_RULES)
-                    task += '\nΔώσε και "greek_clubs": τις ελληνικές ομάδες που αφορά το άρθρο (π.χ. ["Παναθηναϊκός"]), αλλιώς [].'
+                    task += '\nΔώσε και "greek_clubs": τις ελληνικές ομάδες που είναι το ΚΥΡΙΟ θέμα του άρθρου (π.χ. ["Παναθηναϊκός"]), αλλιώς []· όχι ομάδες που απλώς αναφέρονται (π.χ. παλιά ομάδα ή πρόταση που απορρίφθηκε).'
                 art = ask_claude(task, facts)
                 if not art.get("publish"):
                     n["done"] = "skipped: " + art.get("reason", "")[:120]
