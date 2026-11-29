@@ -9,24 +9,6 @@
    "seen": "2026-11-25T10:22:25.028738+00:00",
    "title": "Τέσσερα διπλά που μυρίζουν πλεονέκτημα έδρας"
   },
-  "https://www.trifillakia.gr/mpasket/article/25002/panathinaikos-horis-lesor-kai-mpantio-kontra-ston-kolosso-epistrefei-o": {
-   "seen": "2026-11-15T15:35:13.585514+00:00",
-   "skip": "duplicate"
-  },
-  "https://www.trifillakia.gr/mpasket/article/25006/200aris-o-sloykas-me-ton-panathinaiko-aktor": {
-   "seen": "2026-11-15T15:35:13.585714+00:00",
-   "skip": "duplicate"
-  },
-  "https://www.trifillakia.gr/mpasket/article/25008/panathinaikos-kolossos-78-73-niki-me-hamili-ptisi-prin-apo-ti-diavolovdomada": {
-   "post": 69936,
-   "seen": "2026-11-15T15:35:31.308899+00:00",
-   "title": "Ο Παναθηναϊκός πήρε το 78-73 στο T-Center με το βλέμμα στη διαβολοβδομάδα"
-  },
-  "https://www.trifillakia.gr/mpasket/article/25009/omprantovits-meta-to-panathinaikos-kolossos-den-tha-sholiaso-ta-teleytaia": {
-   "post": 69938,
-   "seen": "2026-11-15T15:35:44.943476+00:00",
-   "title": "Ομπράντοβιτς: «Για τα τελευταία πέντε λεπτά δεν χρειάζεται σχόλιο»"
-  },
   "https://www.trifillakia.gr/mpasket/article/25022/spanoylis-einai-poly-dyskolo-na-kerdiseis-olympiako-kai-panathinaiko": {
    "seen": "2026-11-16T00:16:57.274120+00:00",
    "skip": "duplicate"
@@ -251,6 +233,14 @@
   },
   "https://www.trifillakia.gr/mpasket/article/25396/ntatome-gia-omprantovits-megalosa-vlepontas-ton-ston-panathinaiko": {
    "seen": "2026-11-29T10:54:59.951889+00:00",
+   "skip": "duplicate"
+  },
+  "https://www.trifillakia.gr/mpasket/article/25408/panathinaikos-den-epitrepoyme-allo-ti-stohopoiisi-tis-dikaiosynis-i-apantisi": {
+   "seen": "2026-11-29T19:07:16.402577+00:00",
+   "skip": "duplicate"
+  },
+  "https://www.trifillakia.gr/mpasket/article/25410/petridis-provlima-i-apoysia-mitogloy-gia-ton-panathinaiko": {
+   "seen": "2026-11-29T19:07:16.402202+00:00",
    "skip": "duplicate"
   }
  }
