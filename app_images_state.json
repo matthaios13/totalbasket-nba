@@ -1247,6 +1247,86 @@
   "totalbasket:71878": {
    "at": "2026-11-29T09:29:59.845459+00:00",
    "pick": "face"
+  },
+  "totalbasket:71905": {
+   "at": "2026-11-29T18:22:07.917228+00:00",
+   "pick": "face"
+  },
+  "totalbasket:71907": {
+   "at": "2026-11-29T18:22:22.142316+00:00",
+   "pick": "Anadolu Efes S.K."
+  },
+  "totalbasket:71909": {
+   "at": "2026-11-29T18:22:14.211488+00:00",
+   "pick": "face"
+  },
+  "totalbasket:71911": {
+   "at": "2026-11-29T18:22:00.549849+00:00",
+   "pick": "Chicago Bulls"
+  },
+  "totalbasket:71916": {
+   "at": "2026-11-29T18:21:53.801480+00:00",
+   "pick": "Olympiacos B.C."
+  },
+  "totalbasket:71921": {
+   "at": "2026-11-29T18:21:48.896195+00:00",
+   "pick": "face"
+  },
+  "totalbasket:71922": {
+   "at": "2026-11-29T18:21:44.769639+00:00",
+   "pick": "face"
+  },
+  "totalbasket:71923": {
+   "at": "2026-11-29T18:21:40.700213+00:00",
+   "pick": "face"
+  },
+  "totalbasket:71924": {
+   "at": "2026-11-29T18:21:35.946338+00:00",
+   "pick": null
+  },
+  "totalbasket:71926": {
+   "at": "2026-11-29T18:21:32.046568+00:00",
+   "pick": "Olympiacos B.C."
+  },
+  "totalbasket:71929": {
+   "at": "2026-11-29T18:21:23.179309+00:00",
+   "pick": "face"
+  },
+  "totalbasket:71931": {
+   "at": "2026-11-29T18:21:13.803825+00:00",
+   "pick": "face"
+  },
+  "totalbasket:71933": {
+   "at": "2026-11-29T18:21:06.542047+00:00",
+   "pick": "AEK B.C."
+  },
+  "totalbasket:71935": {
+   "at": "2026-11-29T18:20:59.686400+00:00",
+   "pick": "Olympiacos B.C."
+  },
+  "totalbasket:71937": {
+   "at": "2026-11-29T18:20:52.733426+00:00",
+   "pick": "Olympiacos F.C."
+  },
+  "totalbasket:71942": {
+   "at": "2026-11-29T18:20:47.850878+00:00",
+   "pick": "Panathinaikos B.C."
+  },
+  "totalbasket:71946": {
+   "at": "2026-11-29T18:20:38.760656+00:00",
+   "pick": "face"
+  },
+  "totalbasket:71950": {
+   "at": "2026-11-29T18:20:35.390920+00:00",
+   "pick": null
+  },
+  "totalbasket:71957": {
+   "at": "2026-11-29T18:20:30.479506+00:00",
+   "pick": "Promitheas Patras B.C."
+  },
+  "totalbasket:71959": {
+   "at": "2026-11-29T18:20:24.814870+00:00",
+   "pick": "Olympiacos F.C."
   }
  },
  "media": {
@@ -1712,11 +1792,13 @@
   "totalbasket:totalbasket-p-demar-derozan.jpg": 68073,
   "totalbasket:totalbasket-p-derrick-jones-jr.jpg": 71354,
   "totalbasket:totalbasket-p-devin-booker-basketball-born-1991.jpg": 68506,
+  "totalbasket:totalbasket-p-dinos-mitoglou.jpg": 71970,
   "totalbasket:totalbasket-p-doc-rivers.jpg": 68602,
   "totalbasket:totalbasket-p-dogus-ozdemiroglu.jpg": 68550,
   "totalbasket:totalbasket-p-dragan-sakota.jpg": 68249,
   "totalbasket:totalbasket-p-duncan-robinson.jpg": 70282,
   "totalbasket:totalbasket-p-dwight-howard.jpg": 71879,
+  "totalbasket:totalbasket-p-dzanan-musa.jpg": 71976,
   "totalbasket:totalbasket-p-eli-ndiaye.jpg": 69941,
   "totalbasket:totalbasket-p-ergin-ataman.jpg": 71722,
   "totalbasket:totalbasket-p-evan-fournier.jpg": 69620,
@@ -1748,6 +1830,7 @@
   "totalbasket:totalbasket-p-kevin-porter-jr.jpg": 71210,
   "totalbasket:totalbasket-p-killian-hayes.jpg": 68213,
   "totalbasket:totalbasket-p-kostas-sloukas.jpg": 69943,
+  "totalbasket:totalbasket-p-kristaps-porzingis.jpg": 71971,
   "totalbasket:totalbasket-p-lamar-stevens.jpg": 68653,
   "totalbasket:totalbasket-p-landers-nolley.jpg": 71724,
   "totalbasket:totalbasket-p-lebron-james.jpg": 69992,
@@ -1783,6 +1866,7 @@
   "totalbasket:totalbasket-p-sani-becirovic.jpg": 69530,
   "totalbasket:totalbasket-p-sarunas-jasikevicius.jpg": 68210,
   "totalbasket:totalbasket-p-sergey-kushchenko.jpg": 71847,
+  "totalbasket:totalbasket-p-shai-gilgeous-alexander.jpg": 71977,
   "totalbasket:totalbasket-p-shane-larkin.jpg": 70280,
   "totalbasket:totalbasket-p-shavon-shields.jpg": 71324,
   "totalbasket:totalbasket-p-stephen-curry.jpg": 69319,
@@ -1790,6 +1874,7 @@
   "totalbasket:totalbasket-p-sylvain-francisco.jpg": 69775,
   "totalbasket:totalbasket-p-thomas-walkup.jpg": 69942,
   "totalbasket:totalbasket-p-tornike-shengelia.jpg": 68654,
+  "totalbasket:totalbasket-p-trae-young.jpg": 71965,
   "totalbasket:totalbasket-p-tre-jones.jpg": 70841,
   "totalbasket:totalbasket-p-tyler-dorsey.jpg": 68508,
   "totalbasket:totalbasket-p-tyrique-jones.jpg": 70919,
