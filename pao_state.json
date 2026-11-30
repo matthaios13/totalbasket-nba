@@ -9,15 +9,6 @@
    "seen": "2026-11-25T10:22:25.028738+00:00",
    "title": "Τέσσερα διπλά που μυρίζουν πλεονέκτημα έδρας"
   },
-  "https://www.trifillakia.gr/mpasket/article/25043/omprantovits-enopsei-virtoys-na-diatirisoyme-ti-sygkentrosi-mas-otan-kanoyme": {
-   "post": 70081,
-   "seen": "2026-11-16T17:21:40.033501+00:00",
-   "title": "Ομπράντοβιτς: «Παιχνίδι 40 λεπτών» στην Μπολόνια"
-  },
-  "https://www.trifillakia.gr/mpasket/article/25045/giampoysele-i-pio-talantoyha-omada-stin-opoia-epaixa-pote-o-panathinaikos": {
-   "seen": "2026-11-16T17:21:40.033685+00:00",
-   "skip": "duplicate"
-  },
   "https://www.trifillakia.gr/mpasket/article/25070/synehizei-na-min-vlepetai-o-panathinaikos-kai-nea-kaki-itta-sti-mpolonia": {
    "seen": "2026-11-18T01:13:19.773145+00:00",
    "skip": "Το αποτέλεσμα και η εικόνα του αγώνα Βίρτους – Παναθηναϊκός 84-79 καλύπτονται ήδη στο site με τα άρθρα «Βίρτους – Παναθηναϊκός 84-79: Νέα προβληματική εμφάνιση και ήττα στη Μπολόνια» και «Δεν τα κατάφ"
@@ -237,6 +228,42 @@
   },
   "https://www.trifillakia.gr/mpasket/article/25410/petridis-provlima-i-apoysia-mitogloy-gia-ton-panathinaiko": {
    "seen": "2026-11-29T19:07:16.402202+00:00",
+   "skip": "duplicate"
+  },
+  "https://www.trifillakia.gr/mpasket/article/25436/gkarmpahosa-to-apothimeno-moy-o-omprantovits": {
+   "seen": "2026-11-30T23:37:33.994032+00:00",
+   "skip": "old"
+  },
+  "https://www.trifillakia.gr/mpasket/article/25442/ntermpi-me-ton-olympiako-anoixe-i-propolisi-gia-toys-prasinoys": {
+   "seen": "2026-11-30T23:37:33.994044+00:00",
+   "skip": "old"
+  },
+  "https://www.trifillakia.gr/mpasket/article/25457/nea-epohi-stin-euroleague-24-omades-dyo-omiloi-kai-kalokairino-toyrnoya-apo-to": {
+   "seen": "2026-11-30T23:37:37.882402+00:00",
+   "skip": "Η είδηση υπάρχει ήδη στο site με τον τίτλο «EuroLeague: Στις 24 ομάδες από το 2027/28, με δύο περιφέρειες και Summer League», με τα ίδια γεγονότα (24 ομάδες, δύο περιφέρειες, Summer League)."
+  },
+  "https://www.trifillakia.gr/mpasket/article/25462/gia-triti-fora-pateras-o-lesor": {
+   "seen": "2026-11-30T23:37:37.883050+00:00",
+   "skip": "duplicate"
+  },
+  "https://www.trifillakia.gr/mpasket/article/25463/ekloges-stin-eok-ypopsifios-kai-o-manos-papadopoylos-treis-pleon-oi-monomahoi": {
+   "seen": "2026-11-30T23:37:41.492526+00:00",
+   "skip": "Η είδηση για την υποψηφιότητα του Μάνου Παπαδόπουλου στις εκλογές της ΕΟΚ υπάρχει ήδη στο site με τον τίτλο «Και ο Μάνος Παπαδόπουλος στη μάχη για την προεδρία της ΕΟΚ»."
+  },
+  "https://www.trifillakia.gr/mpasket/article/25464/epistrofi-sto-parke-gia-ton-panathinaiko-me-ton-sloyka-stohos-i-mpesiktas": {
+   "seen": "2026-11-30T23:37:45.634428+00:00",
+   "skip": "Η είδηση υπάρχει ήδη στο site με τον τίτλο «Παναθηναϊκός: Πίσω στη δουλειά για τη Μπεσίκτας, «παρών» ο Σλούκας». Το ίδιο θέμα και οι ίδιες πληροφορίες (επιστροφή στις προπονήσεις, παρουσία Σλούκα, απο"
+  },
+  "https://www.trifillakia.gr/mpasket/article/25465/panathinaikos-piso-sti-doyleia-gia-ti-mpesiktas-paron-o-sloykas": {
+   "seen": "2026-11-30T23:37:41.493048+00:00",
+   "skip": "duplicate"
+  },
+  "https://www.trifillakia.gr/mpasket/article/25466/ston-athlitiko-dikasti-to-metopo-panathinaikoy-olympiakoy": {
+   "seen": "2026-11-30T23:37:37.883918+00:00",
+   "skip": "duplicate"
+  },
+  "https://www.trifillakia.gr/mpasket/article/25467/ektos-2-3-evdomades-o-mitogloy-hanei-to-ntermpi-me-ton-olympiako": {
+   "seen": "2026-11-30T23:37:37.883510+00:00",
    "skip": "duplicate"
   }
  }

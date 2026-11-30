@@ -126,6 +126,10 @@
    "seen": "2026-11-20T22:36:40.821736+00:00",
    "title": "ΓΣ ΤΙΤΑΝΕΣ - 6η ΑΓΩΝΙΣΤΙΚΗ"
   },
+  "<88eb87541714a940929f6cdea21d0684@swift.generated>": {
+   "seen": "2026-11-30T23:38:41.103229+00:00",
+   "skip": "Το email είναι μόνο σύνδεσμος για κατέβασμα υλικού (Round 15 Game Kits) χωρίς είδηση ή κείμενο δελτίου."
+  },
   "<944116385.527464.1793987452715@mail.yahoo.com>": {
    "posts": [
     68603
@@ -144,6 +148,10 @@
   "<CA+r1L8Y68rfO4hsnf624ydVU6GWh4kZmasxDgSBcr2D9_Dx21A@mail.gmail.com>": {
    "seen": "2026-11-29T19:07:30.017821+00:00",
    "skip": "Το email περιέχει μόνο σύνδεσμο προς το άρθρο στο danaoi.gr, χωρίς κείμενο δελτίου στο σώμα, σε συνημμένο ή στο linked_article, οπότε δεν υπάρχει κείμενο για ανέβασμα."
+  },
+  "<CA+r1L8Y=TtLoskeKoP2yLbDbXNEm=wf611_mm17jUdNt+pPsJw@mail.gmail.com>": {
+   "seen": "2026-11-30T23:38:46.888650+00:00",
+   "skip": "Το email περιέχει μόνο έναν σύνδεσμο (URL) προς το άρθρο στο danaoi.gr, χωρίς κείμενο δελτίου στο σώμα, σε συνημμένο ή στο linked_article. Δεν υπάρχει κείμενο για να δημοσιευτεί."
   },
   "<CA+r1L8YCvAK1xh4yJjCETVzi0YKUfDawwo=ocNSnQqLtuzoXnw@mail.gmail.com>": {
    "seen": "2026-11-28T21:14:25.154193+00:00",
@@ -376,6 +384,17 @@
   "<d1a105389dcbe9bdf7476c3496bdcef5@swift.generated>": {
    "seen": "2026-11-16T17:21:59.651151+00:00",
    "skip": "Το email περιέχει μόνο σύνδεσμο για κατέβασμα υλικού (Game Kits Αγωνιστικής 12) χωρίς είδηση προς δημοσίευση."
+  },
+  "<da74d57b49f5b11aaaf296dc2530b34c@swift.generated>": {
+   "seen": "2026-11-30T23:38:44.233392+00:00",
+   "skip": "Η ίδια είδηση υπάρχει ήδη στο site: το άρθρο «EuroLeague: Στις 24 ομάδες από το 2027/28, με δύο περιφέρειες και Summer League» καλύπτει την ίδια συνεδρίαση του Δ.Σ. της ECA (format 24 ομάδων και Summe"
+  },
+  "<de1fa85c6bfd3edfb21eb8e5ba36f913@swift.generated>": {
+   "posts": [
+    72257
+   ],
+   "seen": "2026-11-30T23:38:38.903023+00:00",
+   "title": "EB Press Release: Yahoo Sports Network Becomes U.S. Home for EuroLeague"
   },
   "<f6e73dc9e068a0f5f8e273a9a37f68f1@swift.generated>": {
    "seen": "2026-11-27T13:43:24.417956+00:00",
