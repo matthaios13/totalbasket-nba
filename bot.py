@@ -430,10 +430,32 @@ AUTO_TRIAGE = """Είσαι αρχισυντάκτης του ελληνικού
 GREEK_SOURCE_NOTE = """ΠΗΓΗ ΣΤΑ ΕΛΛΗΝΙΚΑ: το κείμενο είναι από άλλο ελληνικό site. Ξαναγράψε το άρθρο ΟΛΟΚΛΗΡΟ με δικά σου λόγια: άλλη εισαγωγή,
 άλλη σειρά και δομή παραγράφων, δικός σου τίτλος. Καμία πρόταση ή χαρακτηριστική φράση αυτούσια από την πηγή (μόνο οι δηλώσεις
 προσώπων μένουν ίδιες μέσα σε «»). Μην αντιγράφεις τον τίτλο της πηγής.
-Αν η πηγή παρουσιάζει την είδηση ως ΔΙΚΗ ΤΗΣ αποκλειστική πληροφορία (π.χ. «αποκλειστικό», «σύμφωνα με πληροφορίες του ...»),
-ανάφερέ το μία φορά στο κείμενο («όπως μεταδίδει το {source}»)· αλλιώς μην αναφέρεις το site."""
+ΑΠΑΓΟΡΕΥΕΤΑΙ (κανόνας χρήστη 01/12): αν το άρθρο είναι συνέντευξη/δηλώσεις που πήρε το ίδιο το {source} (π.χ. «μίλησε στο {source}», ερωταπαντήσεις), ή ρεπορτάζ/αποκλειστική είδηση δημοσιογράφου του {source} (υπογραφή συντάκτη, «πληροφορίες του {source}», scoop, π.χ. ο Πετρίδης), γύρνα {{"publish": false, "reason": "source interview"}}."""
 
 SOURCE_NAMES = {"sdna": "SDNA", "sportfm": "bwinΣΠΟΡ FM", "basketnews": "BasketNews"}
+
+# user (01/12/2026): never publish exclusive interviews done by sdna / sport-fm / basketnews (legal risk)
+INTERVIEW_RE = re.compile(
+    r"συνέντευξ|συνεντευξ|μίλησε στο|μιλησε στο|μίλησε στον|μίλησε στην|μιλά στο|μιλά στον|μιλά στην|"
+    r"μιλάει στο|μιλάει στον|μιλάει στην|αποκλειστικά στο|αποκλειστικά στον|αποκλειστική δήλωση|"
+    r"στο «?(?:sdna|sport-?fm|bwin)|interview|exclusive|q&a|q & a|sits down with|speaks to basketnews|told basketnews|"
+    r"in an interview|talks to basketnews|speaking to basketnews", re.I)
+INTERVIEW_SOURCES = ("sdna", "sportfm", "basketnews")
+# user (01/12/2026): also no own reportage / scoops by these sites' journalists (e.g. Πετρίδης)
+SCOOP_RE = re.compile(
+    r"πετρίδ|petrid|ρεπορτάζ|ρεπόρτερ|reporter|σύμφωνα με πληροφορίες (?:του|της|των) ?(?:sdna|sport-?fm|bwin|basketnews)|"
+    r"(?:αποκαλύπτει|αποκάλυψε|πληροφορείται|έμαθε|μαθαίνει|ενημερώθηκε)[^.]{0,40}(?:το |ο )?(?:sdna|sport-?fm|basketnews)|"
+    r"(?:sdna|sport-?fm|basketnews)[^.]{0,30}(?:αποκαλύπτει|αποκάλυψε|πληροφορείται|έμαθε|μαθαίνει)|"
+    r"reports? (?:to|for|by) basketnews|basketnews (?:has learned|reports|understands|can reveal)|"
+    r"learned by basketnews|according to basketnews", re.I)
+
+def is_source_interview(feed, item):
+    """True when a sdna / sport-fm / basketnews item is (or looks like) their own interview."""
+    if feed["key"] not in INTERVIEW_SOURCES:
+        return False
+    hay = " ".join([item.get("title") or "", item.get("summary") or "", " ".join(item.get("cats") or []),
+                    str(item.get("link") or item.get("url") or ""), (item.get("story") or "")[:600]])
+    return bool(INTERVIEW_RE.search(hay) or SCOOP_RE.search(hay))
 
 
 AUTO_RULES = """Κανόνας ενότητας: ελληνική ομάδα σε ευρωπαϊκό αγώνα -> η ευρωπαϊκή διοργάνωση (el/ec/bcl)· ελληνική ομάδα στο πρωτάθλημα,
@@ -1069,6 +1091,10 @@ def _run(state):
                 n["done"] = "too-old"
             if (n.get("done") or n["attempts"] >= MAX_ATTEMPTS or not (posted < TOTAL_POSTS if auto else budget(league))
                     or judged >= (MAX_JUDGE or feed["max_judge"])):
+                continue
+            if is_source_interview(feed, item):
+                n["done"] = "skipped: source interview/scoop (user rule 01/12)"
+                log(f"  skipped (interview rule) {feed['key']}:", item["title"])
                 continue
             judged += 1
             try:
