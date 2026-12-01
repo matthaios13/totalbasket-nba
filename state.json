@@ -1661,6 +1661,11 @@
    "done": "skipped: Το θέμα υπάρχει ήδη στους τίτλους: «Σάι Γκίλτζιους-Αλεξάντερ: «Δεν είμαστε τόσο καλοί όσο παλιότερα»».",
    "seen": "2026-11-29T12:17:32.140170+00:00"
   },
+  "basketnews:11483ef9558feec7": {
+   "attempts": 1,
+   "done": "skipped: Πρόκειται για άρθρο γνώμης αρθρογράφου (\"What everyone is missing\") για ένα viral βίντεο, με κείμενο κομμένο και χωρίς ν",
+   "seen": "2026-12-01T16:06:38.097612+00:00"
+  },
   "basketnews:19c102c7f0cb75f9": {
    "attempts": 1,
    "done": true,
@@ -2141,6 +2146,12 @@
    "attempts": 1,
    "done": "skipped: Το θέμα της επιστροφής του ΜακΚίσικ στον Ολυμπιακό καλύπτεται ήδη στους τίτλους («Έτοιμος να επιστρέψει στον Ολυμπιακό ο",
    "seen": "2026-11-29T18:17:24.647243+00:00"
+  },
+  "basketnews:f8b8f7812046052f": {
+   "attempts": 1,
+   "done": true,
+   "post": 72397,
+   "seen": "2026-12-01T16:06:38.097612+00:00"
   },
   "basketnews:fac1c725d510b7c2": {
    "attempts": 1,
@@ -2773,6 +2784,11 @@
    "done": "too-old",
    "seen": "2026-11-28T11:17:27.340653+00:00"
   },
+  "marca-acb:3c46495751bf8f9d": {
+   "attempts": 0,
+   "done": "too-old",
+   "seen": "2026-12-01T16:06:38.097612+00:00"
+  },
   "marca-acb:3d5cdab991d66bc3": {
    "attempts": 0,
    "done": "too-old",
@@ -3088,7 +3104,8 @@
    "seen": "2026-11-19T08:17:20.852829+00:00"
   },
   "realgm:2aeee98617e51d9a": {
-   "attempts": 0,
+   "attempts": 1,
+   "done": "skipped: Πρόκειται για τηλεοπτικό πρόγραμμα/ώρα έναρξης αγώνα του NCAA (κολεγιακό μπάσκετ), όχι NBA ή είδηση για Έλληνες. Εκτός θ",
    "seen": "2026-12-01T14:17:29.005478+00:00"
   },
   "realgm:2c6fb3adf80e3fe6": {
@@ -3124,7 +3141,8 @@
    "seen": "2026-11-29T16:17:27.732483+00:00"
   },
   "realgm:31e4517ea916dfbd": {
-   "attempts": 0,
+   "attempts": 1,
+   "done": "skipped: Πρόκειται για προεπισκόπηση πανεπιστημιακού μπάσκετ (NCAAM), εκτός θέματος NBA, και για πληροφορίες τηλεοπτικού καναλιού",
    "seen": "2026-12-01T14:17:29.005478+00:00"
   },
   "realgm:31f4b93953bafa38": {
@@ -3193,7 +3211,8 @@
    "seen": "2026-11-29T02:17:26.158189+00:00"
   },
   "realgm:3cda8b332916e695": {
-   "attempts": 0,
+   "attempts": 1,
+   "done": "skipped: Πρόκειται για προεπισκόπηση πανεπιστημιακού μπάσκετ (NCAAM) και οδηγό τηλεθέασης/streaming, όχι για NBA. Η ενότητα είναι",
    "seen": "2026-12-01T14:17:29.005478+00:00"
   },
   "realgm:3eb7befa14a5624e": {
@@ -3618,7 +3637,8 @@
    "seen": "2026-11-23T14:19:35.144040+00:00"
   },
   "realgm:c437fb6349e42d33": {
-   "attempts": 0,
+   "attempts": 1,
+   "done": "skipped: Το θέμα είναι πρόγραμμα αγώνα NCAA (college), όχι NBA, και πρόκειται για τηλεοπτική πληροφορία/ροή (TV channel, live str",
    "seen": "2026-12-01T14:17:29.005478+00:00"
   },
   "realgm:c63febd9b4254323": {
@@ -3984,6 +4004,12 @@
    "done": "skipped: Το θέμα (ο Σίλβερ για πιο σύντομα ματς στο NBA) υπάρχει ήδη στους τίτλους του site.",
    "seen": "2026-12-01T10:17:44.422435+00:00"
   },
+  "sdna:2519bde020abcd99": {
+   "attempts": 1,
+   "done": true,
+   "post": 72396,
+   "seen": "2026-12-01T16:06:38.097612+00:00"
+  },
   "sdna:2617eab73e0a63bf": {
    "attempts": 1,
    "done": "skipped: Η είδηση είναι περίληψη του αγώνα Χόρνετς - Ουίζαρντς με πρωταγωνιστή τον Κόμπι Γουάιτ (32 πόντοι). Το θέμα υπάρχει ήδη ",
@@ -4121,6 +4147,12 @@
    "done": "skipped: Προώθηση εκπομπής/podcast χωρίς συγκεκριμένη είδηση ή γεγονός.",
    "seen": "2026-11-30T19:17:29.313080+00:00"
   },
+  "sdna:3fc2222666ae9423": {
+   "attempts": 1,
+   "done": true,
+   "post": 72394,
+   "seen": "2026-12-01T16:06:38.097612+00:00"
+  },
   "sdna:3fd42606fc730381": {
    "attempts": 1,
    "done": "skipped: Η δήλωση του Ράιλι για την απόκτηση του Αντετοκούνμπο υπάρχει ήδη στους τίτλους του site (already_on_site).",
@@ -4149,6 +4181,11 @@
    "attempts": 1,
    "done": "skipped: Το θέμα της δυσαρέσκειας του Λαβίν στο Σακραμέντο καλύπτεται ήδη στο site με το «Λαβίν: «Ψέμα ό,τι γράφτηκε» για τη δυσα",
    "seen": "2026-11-29T14:17:23.439506+00:00"
+  },
+  "sdna:4510936857b715d3": {
+   "attempts": 1,
+   "done": "skipped: Το ίδιο θέμα (δηλώσεις Μαριάνοβιτς στο podcast, «Ο Σαρούνας με έκανε να νιώσω πρωταθλητής») υπάρχει ήδη στο site",
+   "seen": "2026-12-01T16:06:38.097612+00:00"
   },
   "sdna:454361208e136656": {
    "attempts": 1,
@@ -5095,10 +5132,55 @@
    "post": 71875,
    "seen": "2026-11-29T08:52:04.411722+00:00"
   },
+  "sportando-de:31b56fdbb67afa65": {
+   "attempts": 0,
+   "done": "too-old",
+   "seen": "2026-12-01T16:06:38.097612+00:00"
+  },
+  "sportando-de:45c62ed466d0b5fc": {
+   "attempts": 0,
+   "done": "too-old",
+   "seen": "2026-12-01T16:06:38.097612+00:00"
+  },
+  "sportando-de:5b170ed765ab3cae": {
+   "attempts": 0,
+   "done": "too-old",
+   "seen": "2026-12-01T16:06:38.097612+00:00"
+  },
+  "sportando-de:5ffebb9cc09230aa": {
+   "attempts": 0,
+   "done": "too-old",
+   "seen": "2026-12-01T16:06:38.097612+00:00"
+  },
+  "sportando-de:8289af107502df0a": {
+   "attempts": 0,
+   "done": "too-old",
+   "seen": "2026-12-01T16:06:38.097612+00:00"
+  },
+  "sportando-de:a035eead7cd9b4c1": {
+   "attempts": 0,
+   "done": "too-old",
+   "seen": "2026-12-01T16:06:38.097612+00:00"
+  },
   "sportando-de:adc267502ebf2588": {
    "attempts": 1,
    "done": "skipped: Ασήμαντη φήμη/ρεπορτάζ αγοράς για έναν ρολίστα του Κέμνιτς χωρίς επιβεβαίωση ή ουσιαστική είδηση (δεν υπάρχει ανακοίνωση",
    "seen": "2026-11-19T10:17:21.720826+00:00"
+  },
+  "sportando-de:b19745f55b67e574": {
+   "attempts": 0,
+   "done": "too-old",
+   "seen": "2026-12-01T16:06:38.097612+00:00"
+  },
+  "sportando-de:d3471e72e84e05b7": {
+   "attempts": 0,
+   "done": "too-old",
+   "seen": "2026-12-01T16:06:38.097612+00:00"
+  },
+  "sportando-de:f75014d0c6ffdf30": {
+   "attempts": 0,
+   "done": "too-old",
+   "seen": "2026-12-01T16:06:38.097612+00:00"
   },
   "sportando-ec:01fe4d72c28b24f8": {
    "attempts": 1,
@@ -6431,10 +6513,20 @@
    "done": "too-old",
    "seen": "2026-11-28T11:17:27.340653+00:00"
   },
+  "sportando-il:0f8357e27a5d5fbe": {
+   "attempts": 0,
+   "done": "too-old",
+   "seen": "2026-12-01T16:06:38.097612+00:00"
+  },
   "sportando-il:5e5fb3751df252b5": {
    "attempts": 0,
    "done": "too-old",
    "seen": "2026-11-28T11:17:27.340653+00:00"
+  },
+  "sportando-il:66096a035421ba69": {
+   "attempts": 0,
+   "done": "too-old",
+   "seen": "2026-12-01T16:06:38.097612+00:00"
   },
   "sportando-il:74b52a04730ac811": {
    "attempts": 1,
@@ -6460,10 +6552,115 @@
    "post": 71901,
    "seen": "2026-11-29T11:17:22.230143+00:00"
   },
+  "sportando-il:b3883431bdf65ebd": {
+   "attempts": 0,
+   "done": "too-old",
+   "seen": "2026-12-01T16:06:38.097612+00:00"
+  },
+  "sportando-il:e546810e3a245e85": {
+   "attempts": 0,
+   "done": "too-old",
+   "seen": "2026-12-01T16:06:38.097612+00:00"
+  },
   "sportando-il:f48ef737f6fd2b50": {
    "attempts": 0,
    "done": "too-old",
    "seen": "2026-11-28T11:17:27.340653+00:00"
+  },
+  "sportando-ru:0eecded55f5a2e50": {
+   "attempts": 0,
+   "done": "too-old",
+   "seen": "2026-12-01T16:06:38.097612+00:00"
+  },
+  "sportando-ru:1f4e52434790792b": {
+   "attempts": 0,
+   "done": "too-old",
+   "seen": "2026-12-01T16:06:38.097612+00:00"
+  },
+  "sportando-ru:49ba4ea3703f7b59": {
+   "attempts": 0,
+   "done": "too-old",
+   "seen": "2026-12-01T16:06:38.097612+00:00"
+  },
+  "sportando-ru:5288046f838a1d11": {
+   "attempts": 0,
+   "done": "too-old",
+   "seen": "2026-12-01T16:06:38.097612+00:00"
+  },
+  "sportando-ru:669e92f1248c0545": {
+   "attempts": 0,
+   "done": "too-old",
+   "seen": "2026-12-01T16:06:38.097612+00:00"
+  },
+  "sportando-ru:79da2cbee4260293": {
+   "attempts": 0,
+   "done": "too-old",
+   "seen": "2026-12-01T16:06:38.097612+00:00"
+  },
+  "sportando-ru:7b19a9eb285e0e75": {
+   "attempts": 0,
+   "done": "too-old",
+   "seen": "2026-12-01T16:06:38.097612+00:00"
+  },
+  "sportando-ru:95d698bfbcda6512": {
+   "attempts": 0,
+   "done": "too-old",
+   "seen": "2026-12-01T16:06:38.097612+00:00"
+  },
+  "sportando-ru:baf0d48d6a159bce": {
+   "attempts": 0,
+   "done": "too-old",
+   "seen": "2026-12-01T16:06:38.097612+00:00"
+  },
+  "sportando-ru:e02c12bb501d2430": {
+   "attempts": 0,
+   "done": "too-old",
+   "seen": "2026-12-01T16:06:38.097612+00:00"
+  },
+  "sportando-uk:0c94f85f50e99983": {
+   "attempts": 0,
+   "done": "too-old",
+   "seen": "2026-12-01T16:06:38.097612+00:00"
+  },
+  "sportando-uk:1104f20d8729babd": {
+   "attempts": 0,
+   "done": "too-old",
+   "seen": "2026-12-01T16:06:38.097612+00:00"
+  },
+  "sportando-uk:35e074b7665db66a": {
+   "attempts": 0,
+   "done": "too-old",
+   "seen": "2026-12-01T16:06:38.097612+00:00"
+  },
+  "sportando-uk:568662b329429482": {
+   "attempts": 0,
+   "done": "too-old",
+   "seen": "2026-12-01T16:06:38.097612+00:00"
+  },
+  "sportando-uk:5bf6bc35916694a1": {
+   "attempts": 0,
+   "done": "too-old",
+   "seen": "2026-12-01T16:06:38.097612+00:00"
+  },
+  "sportando-uk:922e49d8a8a42175": {
+   "attempts": 0,
+   "done": "too-old",
+   "seen": "2026-12-01T16:06:38.097612+00:00"
+  },
+  "sportando-uk:960cf20e26a9b934": {
+   "attempts": 0,
+   "done": "too-old",
+   "seen": "2026-12-01T16:06:38.097612+00:00"
+  },
+  "sportando-uk:cd35788468306dbf": {
+   "attempts": 0,
+   "done": "too-old",
+   "seen": "2026-12-01T16:06:38.097612+00:00"
+  },
+  "sportando-uk:ea2b521084cd90b6": {
+   "attempts": 0,
+   "done": "too-old",
+   "seen": "2026-12-01T16:06:38.097612+00:00"
   },
   "sportando-uk:f7633f81c4e051ed": {
    "attempts": 1,
