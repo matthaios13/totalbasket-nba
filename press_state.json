@@ -204,6 +204,10 @@
    "seen": "2026-11-28T13:30:14.793380+00:00",
    "skip": "Το email περιέχει μόνο έναν σύνδεσμο (danaoi.gr) χωρίς κείμενο δελτίου στο σώμα, σε συνημμένο ή στο linked_article, οπότε δεν υπάρχει κείμενο για ανέβασμα."
   },
+  "<CA+r1L8aVTVnAP0fWiBMcXYnHCHZxnC-_K87tVqSnqZg1Vx-uPw@mail.gmail.com>": {
+   "seen": "2026-12-04T08:59:58.303026+00:00",
+   "skip": "Το email περιέχει μόνο έναν σύνδεσμο προς το site της ομάδας, χωρίς κείμενο δελτίου στο σώμα, σε συνημμένο ή στο linked_article. Δεν υπάρχει κείμενο για να ανεβεί ως άρθρο."
+  },
   "<CA+r1L8abZBRQk-iDWT9uZ81g7kSwy8Z6z3Yg4f2SOJdC5AVXew@mail.gmail.com>": {
    "seen": "2026-11-16T17:21:57.532213+00:00",
    "skip": "Το email περιέχει μόνο έναν σύνδεσμο προς το site του αποστολέα, χωρίς κείμενο δελτίου ή ανακοίνωσης (ούτε στο σώμα, ούτε σε συνημμένο, ούτε σε linked_article). Δεν υπάρχει είδηση προς δημοσίευση."
@@ -239,10 +243,6 @@
   "<CA+r1L8beZ-B2tNtWv2g+Ru7oa5ymr9y0PkL+b2uVXOpYR=e1qg@mail.gmail.com>": {
    "seen": "2026-11-08T18:42:46.145894+00:00",
    "skip": "Το email περιέχει μόνο σύνδεσμο (https://danaoi.gr/2026/11/itta-gia-ton-danao-trikalon-ston-volo/) χωρίς κείμενο δελτίου στο σώμα, σε συνημμένο ή στο linked_article, οπότε δεν υπάρχει περιεχόμενο για "
-  },
-  "<CA+r1L8biBC6i+cnpxNDFgj3XjJFe3ScW4Ztd5Aibr-AxHPw76Q@mail.gmail.com>": {
-   "seen": "2026-11-03T18:47:33.272253+00:00",
-   "skip": "Το email περιέχει μόνο σύνδεσμο (https://danaoi.gr/...) χωρίς κείμενο δελτίου στο σώμα, σε συνημμένο ή στο linked_article. Δεν υπάρχει κείμενο προς δημοσίευση."
   },
   "<CAN2Nxh19NF=n9MzZ_fRdVf3qZV54nnPyrxxyEs_MNUzxw661Ng@mail.gmail.com>": {
    "seen": "2026-11-27T13:43:24.417857+00:00",
