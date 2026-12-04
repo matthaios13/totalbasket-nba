@@ -5,11 +5,6 @@
    "seen": "2026-11-25T10:22:25.028738+00:00",
    "title": "Τέσσερα διπλά που μυρίζουν πλεονέκτημα έδρας"
   },
-  "https://www.trifillakia.gr/mpasket/article/25137/giannakopoylos-nea-paremvasi-gia-tin-eok-poios-ypopsifios-synantithike-me-gm": {
-   "post": 70825,
-   "seen": "2026-11-20T16:01:36.522294+00:00",
-   "title": "Νέο μήνυμα Γιαννακόπουλου για τις εκλογές της ΕΟΚ"
-  },
   "https://www.trifillakia.gr/mpasket/article/25148/neo-minyma-giannakopoyloy-gia-tis-ekloges-tis-eok": {
    "seen": "2026-11-20T22:36:00.504164+00:00",
    "skip": "old"
@@ -198,6 +193,14 @@
   "https://www.trifillakia.gr/mpasket/article/25549/alimpigievits-ena-apo-ta-megalytera-favori-tis-euroleague-o-panathinaikos": {
    "seen": "2026-12-04T08:59:30.870808+00:00",
    "skip": "old"
+  },
+  "https://www.trifillakia.gr/mpasket/article/25560/euroleague-pote-oloklironontai-oi-metagrafes-ta-dyo-deadlines": {
+   "seen": "2026-12-04T17:52:19.523520+00:00",
+   "skip": "old"
+  },
+  "https://www.trifillakia.gr/mpasket/article/25569/ektos-12adas-o-kalaitzakis-stin-konstantinoypoli": {
+   "seen": "2026-12-04T17:52:19.523831+00:00",
+   "skip": "duplicate"
   }
  }
 }
