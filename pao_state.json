@@ -5,10 +5,6 @@
    "seen": "2026-11-25T10:22:25.028738+00:00",
    "title": "Τέσσερα διπλά που μυρίζουν πλεονέκτημα έδρας"
   },
-  "https://www.trifillakia.gr/mpasket/article/25148/neo-minyma-giannakopoyloy-gia-tis-ekloges-tis-eok": {
-   "seen": "2026-11-20T22:36:00.504164+00:00",
-   "skip": "old"
-  },
   "https://www.trifillakia.gr/mpasket/article/25170/panathinaikos-maroysi-85-72-epaggelmatiki-niki-me-rogkavopoylo-protagonisti": {
    "seen": "2026-11-23T21:58:59.541041+00:00",
    "skip": "old"
@@ -200,6 +196,46 @@
   },
   "https://www.trifillakia.gr/mpasket/article/25569/ektos-12adas-o-kalaitzakis-stin-konstantinoypoli": {
    "seen": "2026-12-04T17:52:19.523831+00:00",
+   "skip": "duplicate"
+  },
+  "https://www.trifillakia.gr/mpasket/article/25577/o-giatros-toy-panathinaikoy-poy-edose-aera-ston-mpirsen": {
+   "seen": "2026-12-05T00:50:27.728493+00:00",
+   "skip": "duplicate"
+  },
+  "https://www.trifillakia.gr/mpasket/article/25578/petropolemos-stin-konstantinoypoli-meta-to-diplo-toy-panathinaikoy": {
+   "seen": "2026-12-05T00:50:27.728150+00:00",
+   "skip": "duplicate"
+  },
+  "https://www.trifillakia.gr/mpasket/article/25579/mpesiktas-panathinaikos-72-84-i-amyna-efere-to-trito-seri-diplo": {
+   "seen": "2026-12-05T00:50:27.727759+00:00",
+   "skip": "duplicate"
+  },
+  "https://www.trifillakia.gr/mpasket/article/25580/omprantovits-itan-paidi-moy-sti-fenermpahtse-ta-logia-gia-ton-mpirsen": {
+   "seen": "2026-12-05T00:50:27.727288+00:00",
+   "skip": "duplicate"
+  },
+  "https://www.trifillakia.gr/mpasket/article/25581/mpesiktas-panathinaikos-stigmes-agonias-me-ton-traymatismo-toy-mpirsen": {
+   "seen": "2026-12-05T00:50:27.726746+00:00",
+   "skip": "duplicate"
+  },
+  "https://www.trifillakia.gr/mpasket/article/25584/hol-rok-paihnidi-to-ntermpi-me-ton-panathinaiko": {
+   "seen": "2026-12-05T00:50:27.729020+00:00",
+   "skip": "duplicate"
+  },
+  "https://www.trifillakia.gr/mpasket/article/25585/i-vathmologia-tis-euroleague-meta-ta-dipla-olympiakoy-kai-panathinaikoy": {
+   "seen": "2026-12-05T00:50:27.728818+00:00",
+   "skip": "duplicate"
+  },
+  "https://www.trifillakia.gr/mpasket/article/25586/miler-makintair-proehei-to-mats-tis-kyriakis-prin-apo-to-ntermpi-me-ton": {
+   "seen": "2026-12-05T00:50:27.729281+00:00",
+   "skip": "duplicate"
+  },
+  "https://www.trifillakia.gr/mpasket/article/25587/mpesiktas-gia-mpirsen-metaferthike-sto-nosokomeio-se-pliri-diaygeia": {
+   "seen": "2026-12-05T00:50:27.729150+00:00",
+   "skip": "duplicate"
+  },
+  "https://www.trifillakia.gr/mpasket/article/25588/alimpigievits-eihan-perissoteri-atomiki-poiotita": {
+   "seen": "2026-12-05T00:50:27.729334+00:00",
    "skip": "duplicate"
   }
  }

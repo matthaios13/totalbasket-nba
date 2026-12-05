@@ -220,6 +220,10 @@
    "seen": "2026-11-05T20:48:15.298962+00:00",
    "skip": "Το email περιέχει μόνο σύνδεσμο (URL) χωρίς κείμενο δελτίου τύπου, χωρίς συνημμένο και χωρίς περιεχόμενο στο linked_article, οπότε δεν υπάρχει κείμενο προς δημοσίευση."
   },
+  "<CA+r1L8ao4U=NcYZO7iX-DmEqGja473_TT8HtRwMw1xsZrtfsvQ@mail.gmail.com>": {
+   "seen": "2026-12-05T00:50:41.609651+00:00",
+   "skip": "Το email περιέχει μόνο σύνδεσμο (https://danaoi.gr/...) χωρίς κείμενο δελτίου στο σώμα, σε συνημμένο ή στο linked_article. Δεν υπάρχει κείμενο για να ανεβεί ως άρθρο."
+  },
   "<CA+r1L8ar81C-VXsoy1HwYRXtOVgX0GvSUoZy9+yE8nmG6tu7Tg@mail.gmail.com>": {
    "seen": "2026-11-23T21:59:14.400951+00:00",
    "skip": "old"
@@ -231,10 +235,6 @@
   "<CA+r1L8b169bXEfaXsj-=F2D+DbzVieFcQy0tWgg-HLcw12kJtQ@mail.gmail.com>": {
    "seen": "2026-11-25T01:33:19.376156+00:00",
    "skip": "Το email περιέχει μόνο έναν σύνδεσμο προς το άρθρο του danaoi.gr, χωρίς κείμενο δελτίου στο σώμα, σε συνημμένο ή στο linked_article. Δεν υπάρχει κείμενο ανακοίνωσης για να αναρτηθεί."
-  },
-  "<CA+r1L8b8OOovx8Zgjb=Dwun1Qq3D-SVmch7cPX+0X4eAFyCBcw@mail.gmail.com>": {
-   "seen": "2026-11-04T19:33:13.688528+00:00",
-   "skip": "Το email περιέχει μόνο έναν σύνδεσμο (URL) χωρίς κείμενο δελτίου, χωρίς συνημμένα και χωρίς linked_article, οπότε δεν υπάρχει κείμενο για δημοσίευση."
   },
   "<CA+r1L8bBRRvQFPPsGX_p3u=HC6NhbLa-8nwH9bVGx5d-8OZTxw@mail.gmail.com>": {
    "seen": "2026-11-10T16:49:45.368466+00:00",
