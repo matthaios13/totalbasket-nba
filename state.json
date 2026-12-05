@@ -45,18 +45,6 @@
   "lnb|sig strasbourg": "https://r2.thesportsdb.com/images/media/team/badge/1opi561726732886.png"
  },
  "games": {
-  "401909309": {
-   "attempts": 1,
-   "done": true,
-   "post": 70946,
-   "seen": "2026-11-21T04:17:28.774064+00:00"
-  },
-  "401909310": {
-   "attempts": 1,
-   "done": true,
-   "post": 70948,
-   "seen": "2026-11-21T04:17:28.774064+00:00"
-  },
   "401909311": {
    "attempts": 1,
    "done": true,
@@ -781,11 +769,6 @@
    "done": "skipped: Λίστα/ranking (rookie rankings) χωρίς είδηση, άρα εκτός πολιτικής της ενότητας.",
    "seen": "2026-11-24T12:17:19.944230+00:00"
   },
-  "50546191": {
-   "attempts": 1,
-   "done": "skipped: Το θέμα έχει ήδη καλυφθεί: ο Χάρντεν με 51 πόντους και το ιστορικό ρεκόρ στη νίκη των Καβαλίερς υπάρχει ήδη στους τίτλου",
-   "seen": "2026-11-21T04:17:28.774064+00:00"
-  },
   "50550017": {
    "attempts": 0,
    "done": "too-old",
@@ -1460,6 +1443,12 @@
    "post": 73246,
    "seen": "2026-12-05T02:17:25.585431+00:00"
   },
+  "50689282": {
+   "attempts": 1,
+   "done": true,
+   "post": 73270,
+   "seen": "2026-12-05T04:17:26.135298+00:00"
+  },
   "basketnews:0110dc96db5634cf": {
    "attempts": 1,
    "done": true,
@@ -1839,6 +1828,12 @@
    "done": true,
    "post": 73028,
    "seen": "2026-12-04T12:17:21.699025+00:00"
+  },
+  "basketnews:46b8fee67d930d6d": {
+   "attempts": 1,
+   "done": true,
+   "post": 73272,
+   "seen": "2026-12-05T04:17:26.135298+00:00"
   },
   "basketnews:46e5e9735772bdbc": {
    "attempts": 1,
@@ -2282,6 +2277,11 @@
    "post": 72243,
    "seen": "2026-11-30T22:17:25.592316+00:00"
   },
+  "basketnews:a2003ec07d4f9ad9": {
+   "attempts": 0,
+   "done": "skipped: source interview/scoop (user rule 01/12)",
+   "seen": "2026-12-05T04:17:26.135298+00:00"
+  },
   "basketnews:a4083e8633e12c35": {
    "attempts": 1,
    "done": "skipped: Ξένη εθνική (Τσεχία) χωρίς Έλληνα παίκτη ή προπονητή· η ενότητα δεν ανήκει στη λίστα.",
@@ -2426,6 +2426,11 @@
    "attempts": 1,
    "done": "skipped: Το θέμα (η άρνηση των Νικς να επισκεφθούν τον Λευκό Οίκο και η αντιπαράθεση με τους NYT) υπάρχει ήδη στους τίτλους: «Οι ",
    "seen": "2026-11-30T20:17:25.150451+00:00"
+  },
+  "basketnews:c2f7bdbb78c83963": {
+   "attempts": 0,
+   "done": "skipped: source interview/scoop (user rule 01/12)",
+   "seen": "2026-12-05T04:17:26.135298+00:00"
   },
   "basketnews:c4fb3121571cdd51": {
    "attempts": 1,
