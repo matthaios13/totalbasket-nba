@@ -948,6 +948,50 @@
    "at": "2026-12-04T08:43:56.062028+00:00",
    "pick": "face"
   },
+  "bala24:93329": {
+   "at": "2026-12-05T00:25:09.233655+00:00",
+   "pick": "face"
+  },
+  "bala24:93332": {
+   "at": "2026-12-05T00:25:03.813920+00:00",
+   "pick": "Asteras Tripolis F.C."
+  },
+  "bala24:93335": {
+   "at": "2026-12-05T00:24:59.415394+00:00",
+   "pick": "OFI Crete F.C."
+  },
+  "bala24:93337": {
+   "at": "2026-12-05T00:23:16.764363+00:00",
+   "pick": "Heart of Midlothian F.C."
+  },
+  "bala24:93339": {
+   "at": "2026-12-05T00:23:24.442129+00:00",
+   "pick": "Olympiacos F.C. B"
+  },
+  "bala24:93342": {
+   "at": "2026-12-05T00:23:12.383302+00:00",
+   "pick": null
+  },
+  "bala24:93344": {
+   "at": "2026-12-05T00:23:07.503673+00:00",
+   "pick": null
+  },
+  "bala24:93348": {
+   "at": "2026-12-05T00:23:03.040608+00:00",
+   "pick": "PAOK FC"
+  },
+  "bala24:93351": {
+   "at": "2026-12-05T00:22:56.932123+00:00",
+   "pick": "face"
+  },
+  "bala24:93353": {
+   "at": "2026-12-05T00:22:51.979250+00:00",
+   "pick": "Asteras Tripolis F.C."
+  },
+  "bala24:93355": {
+   "at": "2026-12-05T00:22:46.064471+00:00",
+   "pick": "Kalamata F.C."
+  },
   "bala24:93359": {
    "at": "2026-12-04T17:33:18.869149+00:00",
    "pick": "FCSB"
@@ -1047,6 +1091,62 @@
   "bala24:93473": {
    "at": "2026-12-04T17:31:07.871877+00:00",
    "pick": "face"
+  },
+  "bala24:93481": {
+   "at": "2026-12-05T00:22:37.394192+00:00",
+   "pick": "face"
+  },
+  "bala24:93486": {
+   "at": "2026-12-05T00:22:34.310635+00:00",
+   "pick": null
+  },
+  "bala24:93492": {
+   "at": "2026-12-05T00:22:29.081809+00:00",
+   "pick": "face"
+  },
+  "bala24:93495": {
+   "at": "2026-12-05T00:22:10.848574+00:00",
+   "pick": "face"
+  },
+  "bala24:93497": {
+   "at": "2026-12-05T00:22:21.423724+00:00",
+   "pick": "OFI Crete F.C."
+  },
+  "bala24:93501": {
+   "at": "2026-12-05T00:22:16.922842+00:00",
+   "pick": "Panathinaikos FC"
+  },
+  "bala24:93505": {
+   "at": "2026-12-05T00:21:57.228103+00:00",
+   "pick": "face"
+  },
+  "bala24:93506": {
+   "at": "2026-12-05T00:22:04.517839+00:00",
+   "pick": null
+  },
+  "bala24:93512": {
+   "at": "2026-12-05T00:20:19.339107+00:00",
+   "pick": "face"
+  },
+  "bala24:93516": {
+   "at": "2026-12-05T00:20:14.505838+00:00",
+   "pick": null
+  },
+  "bala24:93518": {
+   "at": "2026-12-05T00:20:10.239766+00:00",
+   "pick": "Swansea City A.F.C."
+  },
+  "bala24:93523": {
+   "at": "2026-12-05T00:20:02.854467+00:00",
+   "pick": "Asteras Tripolis FC"
+  },
+  "bala24:93527": {
+   "at": "2026-12-05T00:19:55.487865+00:00",
+   "pick": "face"
+  },
+  "bala24:93530": {
+   "at": "2026-12-05T00:19:49.793765+00:00",
+   "pick": "PAOK FC"
   },
   "totalbasket:71579": {
    "at": "2026-11-28T12:29:44.357634+00:00",
@@ -1883,6 +1983,106 @@
   "totalbasket:73089": {
    "at": "2026-12-04T17:28:17.976249+00:00",
    "pick": "face"
+  },
+  "totalbasket:73127": {
+   "at": "2026-12-05T00:19:28.954759+00:00",
+   "pick": "PAOK FC"
+  },
+  "totalbasket:73137": {
+   "at": "2026-12-05T00:19:42.883725+00:00",
+   "pick": null
+  },
+  "totalbasket:73139": {
+   "at": "2026-12-05T00:19:39.204511+00:00",
+   "pick": "face"
+  },
+  "totalbasket:73141": {
+   "at": "2026-12-05T00:19:34.777674+00:00",
+   "pick": "face"
+  },
+  "totalbasket:73145": {
+   "at": "2026-12-05T00:19:21.275948+00:00",
+   "pick": "face"
+  },
+  "totalbasket:73147": {
+   "at": "2026-12-05T00:17:32.360027+00:00",
+   "pick": "Olympiacos B.C."
+  },
+  "totalbasket:73154": {
+   "at": "2026-12-05T00:17:44.662420+00:00",
+   "pick": "face"
+  },
+  "totalbasket:73158": {
+   "at": "2026-12-05T00:17:38.154225+00:00",
+   "pick": "PAOK FC"
+  },
+  "totalbasket:73161": {
+   "at": "2026-12-05T00:17:25.875192+00:00",
+   "pick": "face"
+  },
+  "totalbasket:73168": {
+   "at": "2026-12-05T00:17:11.564894+00:00",
+   "pick": "face"
+  },
+  "totalbasket:73171": {
+   "at": "2026-12-05T00:17:05.900656+00:00",
+   "pick": "face"
+  },
+  "totalbasket:73173": {
+   "at": "2026-12-05T00:16:58.920542+00:00",
+   "pick": "face"
+  },
+  "totalbasket:73180": {
+   "at": "2026-12-05T00:16:52.540509+00:00",
+   "pick": "Panathinaikos B.C."
+  },
+  "totalbasket:73182": {
+   "at": "2026-12-05T00:16:47.927306+00:00",
+   "pick": "face"
+  },
+  "totalbasket:73186": {
+   "at": "2026-12-05T00:16:41.193641+00:00",
+   "pick": "face"
+  },
+  "totalbasket:73188": {
+   "at": "2026-12-05T00:16:34.216568+00:00",
+   "pick": "Olympiacos B.C."
+  },
+  "totalbasket:73190": {
+   "at": "2026-12-05T00:16:28.650575+00:00",
+   "pick": "Olympiacos B.C."
+  },
+  "totalbasket:73194": {
+   "at": "2026-12-05T00:15:54.363633+00:00",
+   "pick": null
+  },
+  "totalbasket:73196": {
+   "at": "2026-12-05T00:15:48.268173+00:00",
+   "pick": "Olympiacos B.C."
+  },
+  "totalbasket:73198": {
+   "at": "2026-12-05T00:15:44.032597+00:00",
+   "pick": "Olympiacos B.C."
+  },
+  "totalbasket:73201": {
+   "at": "2026-12-05T00:15:36.734304+00:00",
+   "pick": "face"
+  },
+  "totalbasket:73212": {
+   "at": "2026-12-05T00:15:30.396658+00:00",
+   "pick": "face"
+  },
+  "totalbasket:73214": {
+   "at": "2026-12-05T00:15:24.533486+00:00",
+   "pick": "Olympiacos B.C."
+  },
+  "totalbasket:73215": {
+   "at": "2026-12-05T00:15:18.681543+00:00",
+   "pick": "Olympiacos B.C."
+  },
+  "totalbasket:73217": {
+   "at": "2026-12-05T00:15:11.719799+00:00",
+   "pick": "face"
   }
  },
  "media": {
@@ -1979,6 +2179,7 @@
   "bala24:bala24-c-galatasaray-s-k-v2.jpg": 84621,
   "bala24:bala24-c-gaziantep-f-k-v2.jpg": 87866,
   "bala24:bala24-c-hamburger-sv-v2.jpg": 85086,
+  "bala24:bala24-c-heart-of-midlothian-f-c-v2.jpg": 93537,
   "bala24:bala24-c-hibernian-f-c-v2.jpg": 86931,
   "bala24:bala24-c-hull-city-a-f-c-v2.jpg": 85861,
   "bala24:bala24-c-if-brommapojkarna-v2.jpg": 86956,
@@ -2097,6 +2298,7 @@
   "bala24:bala24-p-aitor-cantalapiedra.jpg": 89426,
   "bala24:bala24-p-aleksander-ceferin.jpg": 86685,
   "bala24:bala24-p-alex-baena.jpg": 87381,
+  "bala24:bala24-p-alexandros-katranis.jpg": 93534,
   "bala24:bala24-p-alexis-mac-allister.jpg": 88816,
   "bala24:bala24-p-alisson-becker.jpg": 85088,
   "bala24:bala24-p-alphonso-davies.jpg": 88482,
@@ -2173,6 +2375,7 @@
   "bala24:bala24-p-gregor-kobel.jpg": 86996,
   "bala24:bala24-p-gvidas-gineitis.jpg": 87864,
   "bala24:bala24-p-hajime-moriyasu.jpg": 87692,
+  "bala24:bala24-p-hansi-flick.jpg": 93533,
   "bala24:bala24-p-harry-kane.jpg": 85013,
   "bala24:bala24-p-igor-paixao.jpg": 92303,
   "bala24:bala24-p-imanol-alguacil.jpg": 84863,
@@ -2207,12 +2410,14 @@
   "bala24:bala24-p-layvin-kurzawa.jpg": 88818,
   "bala24:bala24-p-leon-bailey.jpg": 89171,
   "bala24:bala24-p-levi-garcia.jpg": 85749,
+  "bala24:bala24-p-lewis-hall.jpg": 93536,
   "bala24:bala24-p-lionel-messi.jpg": 85553,
   "bala24:bala24-p-lionel-scaloni.jpg": 87307,
   "bala24:bala24-p-lorenzo-pirola.jpg": 91957,
   "bala24:bala24-p-luca-williams-barnett.jpg": 91159,
   "bala24:bala24-p-lucas-bergvall.jpg": 93324,
   "bala24:bala24-p-lula-da-silva.jpg": 86462,
+  "bala24:bala24-p-malo-gusto.jpg": 93535,
   "bala24:bala24-p-manuel-neuer.jpg": 86453,
   "bala24:bala24-p-marko-arnautovic.jpg": 86419,
   "bala24:bala24-p-martin-hongla.jpg": 89727,
@@ -2369,6 +2574,7 @@
   "totalbasket:totalbasket-c-virtus-bologna-v2.jpg": 69560,
   "totalbasket:totalbasket-c-virtus-roma-v2.jpg": 72353,
   "totalbasket:totalbasket-c-zalgiris-kaunas-v2.jpg": 69320,
+  "totalbasket:totalbasket-p-adam-mokoka.jpg": 73235,
   "totalbasket:totalbasket-p-alberto-abalde.jpg": 71849,
   "totalbasket:totalbasket-p-alex-mumbru.jpg": 70682,
   "totalbasket:totalbasket-p-alexandros-samodurov.jpg": 68732,
@@ -2424,6 +2630,7 @@
   "totalbasket:totalbasket-p-jonas-valanciunas.jpg": 69643,
   "totalbasket:totalbasket-p-jordan-loyd.jpg": 70921,
   "totalbasket:totalbasket-p-jorge-garbajosa.jpg": 72132,
+  "totalbasket:totalbasket-p-josh-hart.jpg": 73225,
   "totalbasket:totalbasket-p-juancho-hernangomez.jpg": 71723,
   "totalbasket:totalbasket-p-justin-robinson-basketball-born-1995.jpg": 69993,
   "totalbasket:totalbasket-p-jusuf-nurkic.jpg": 71800,
@@ -2450,6 +2657,7 @@
   "totalbasket:totalbasket-p-mathias-lessort.jpg": 68295,
   "totalbasket:totalbasket-p-matisse-thybulle.jpg": 72832,
   "totalbasket:totalbasket-p-matt-morgan-basketball.jpg": 68293,
+  "totalbasket:totalbasket-p-metecan-birsen.jpg": 73223,
   "totalbasket:totalbasket-p-mfiondu-kabengele.jpg": 70677,
   "totalbasket:totalbasket-p-michael-porter-jr.jpg": 71418,
   "totalbasket:totalbasket-p-mitchell-robinson.jpg": 71799,
