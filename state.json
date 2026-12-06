@@ -10491,7 +10491,9 @@
    "seen": "2026-12-02T21:17:28.676814+00:00"
   },
   "sportando:1878ac4ce66a8cec": {
-   "attempts": 0,
+   "attempts": 1,
+   "done": true,
+   "post": 73671,
    "seen": "2026-12-06T23:17:25.252231+00:00"
   },
   "sportando:18fe612214eac109": {
@@ -10727,7 +10729,9 @@
    "seen": "2026-12-03T18:17:22.803324+00:00"
   },
   "sportando:40b5f05fd30d63ed": {
-   "attempts": 0,
+   "attempts": 1,
+   "done": true,
+   "post": 73673,
    "seen": "2026-12-06T23:17:25.252231+00:00"
   },
   "sportando:40bd14b1c782a0d7": {
@@ -11619,7 +11623,9 @@
    "seen": "2026-12-06T12:17:26.237952+00:00"
   },
   "sportando:ed63bf2ce862d431": {
-   "attempts": 0,
+   "attempts": 1,
+   "done": true,
+   "post": 73674,
    "seen": "2026-12-06T23:17:25.252231+00:00"
   },
   "sportando:ed6caa6515280a4b": {
