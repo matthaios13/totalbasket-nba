@@ -2816,6 +2816,11 @@
    "post": 72397,
    "seen": "2026-12-01T16:06:38.097612+00:00"
   },
+  "basketnews:fa23e53129e1c2f4": {
+   "attempts": 0,
+   "done": "skipped: source interview/scoop (user rule 01/12)",
+   "seen": "2026-12-06T08:17:24.584284+00:00"
+  },
   "basketnews:fa3bc9afba7e8fd3": {
    "attempts": 1,
    "done": "skipped: Το ίδιο αποτέλεσμα (Λέικερς-Πέλικανς, 45 πόντοι και triple-double του Ντόντσιτς) υπάρχει ήδη στους τίτλους already_on_si",
@@ -7095,6 +7100,12 @@
    "post": 73180,
    "seen": "2026-12-04T20:17:34.358408+00:00"
   },
+  "sdna:b58961e5bc8cc996": {
+   "attempts": 1,
+   "done": true,
+   "post": 73465,
+   "seen": "2026-12-06T08:17:24.584284+00:00"
+  },
   "sdna:b5a97fb57b45a2a1": {
    "attempts": 1,
    "done": true,
@@ -9642,6 +9653,11 @@
    "attempts": 0,
    "done": "too-old",
    "seen": "2026-11-28T11:17:27.340653+00:00"
+  },
+  "sportando-il:603a23c4100261ac": {
+   "attempts": 1,
+   "done": "skipped: Το γεγονός (οπαδός που σπρώχνει τον Μπράιαντ στο Χάποελ Τελ Αβίβ - Νες Ζιόνα) υπάρχει ήδη στους τίτλους του site: «Έντασ",
+   "seen": "2026-12-06T08:17:24.584284+00:00"
   },
   "sportando-il:66096a035421ba69": {
    "attempts": 0,
