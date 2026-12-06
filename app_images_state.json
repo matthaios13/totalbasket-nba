@@ -1076,9 +1076,37 @@
    "at": "2026-12-05T17:35:43.518401+00:00",
    "pick": "face"
   },
+  "bala24:93683": {
+   "at": "2026-12-06T04:20:52.705301+00:00",
+   "pick": "face"
+  },
+  "bala24:93690": {
+   "at": "2026-12-06T04:20:41.286753+00:00",
+   "pick": "AEK Athens F.C."
+  },
+  "bala24:93691": {
+   "at": "2026-12-06T04:20:45.486304+00:00",
+   "pick": "Kalamata F.C."
+  },
   "bala24:93697": {
    "at": "2026-12-05T23:30:58.895326+00:00",
    "pick": "Rio Ave F.C."
+  },
+  "bala24:93701": {
+   "at": "2026-12-06T04:20:36.433825+00:00",
+   "pick": "face"
+  },
+  "bala24:93706": {
+   "at": "2026-12-06T04:20:32.839237+00:00",
+   "pick": "Inter Milan"
+  },
+  "bala24:93707": {
+   "at": "2026-12-06T04:20:26.256222+00:00",
+   "pick": "face"
+  },
+  "bala24:93712": {
+   "at": "2026-12-06T04:20:22.044933+00:00",
+   "pick": "Nottingham Forest F.C."
   },
   "bala24:93715": {
    "at": "2026-12-05T23:32:44.749724+00:00",
@@ -1175,38 +1203,6 @@
   "bala24:93804": {
    "at": "2026-12-05T23:30:41.778850+00:00",
    "pick": "SSC Napoli"
-  },
-  "totalbasket:71807": {
-   "at": "2026-11-29T01:42:33.098244+00:00",
-   "pick": null
-  },
-  "totalbasket:71809": {
-   "at": "2026-11-29T01:42:27.185079+00:00",
-   "pick": "face"
-  },
-  "totalbasket:71811": {
-   "at": "2026-11-29T01:42:19.293642+00:00",
-   "pick": "face"
-  },
-  "totalbasket:71813": {
-   "at": "2026-11-29T01:42:10.254125+00:00",
-   "pick": "face"
-  },
-  "totalbasket:71815": {
-   "at": "2026-11-29T01:42:04.300746+00:00",
-   "pick": "face"
-  },
-  "totalbasket:71817": {
-   "at": "2026-11-29T01:41:59.960810+00:00",
-   "pick": null
-  },
-  "totalbasket:71819": {
-   "at": "2026-11-29T01:41:57.043296+00:00",
-   "pick": null
-  },
-  "totalbasket:71833": {
-   "at": "2026-11-29T01:41:50.939648+00:00",
-   "pick": "Joventut Badalona"
   },
   "totalbasket:71873": {
    "at": "2026-11-29T09:30:21.270213+00:00",
@@ -2171,6 +2167,22 @@
   "totalbasket:73417": {
    "at": "2026-12-05T23:29:31.970184+00:00",
    "pick": "Karditsa B.C."
+  },
+  "totalbasket:73431": {
+   "at": "2026-12-06T04:20:14.504956+00:00",
+   "pick": "face"
+  },
+  "totalbasket:73433": {
+   "at": "2026-12-06T04:20:08.594895+00:00",
+   "pick": "face"
+  },
+  "totalbasket:73434": {
+   "at": "2026-12-06T04:20:03.921000+00:00",
+   "pick": null
+  },
+  "totalbasket:73436": {
+   "at": "2026-12-06T04:19:59.496516+00:00",
+   "pick": "Peristeri B.C."
   }
  },
  "media": {
@@ -2799,6 +2811,7 @@
   "totalbasket:totalbasket-p-tyler-dorsey.jpg": 68508,
   "totalbasket:totalbasket-p-tyrese-maxey.jpg": 73096,
   "totalbasket:totalbasket-p-tyrique-jones.jpg": 70919,
+  "totalbasket:totalbasket-p-vanja-marinkovic.jpg": 73447,
   "totalbasket:totalbasket-p-vasilije-micic.jpg": 68207,
   "totalbasket:totalbasket-p-vassilis-spanoulis.jpg": 68294,
   "totalbasket:totalbasket-p-victor-wembanyama.jpg": 68195,
