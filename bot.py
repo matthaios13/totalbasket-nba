@@ -319,20 +319,46 @@ STANDINGS_TASK = """Γράψε άρθρο για τη βαθμολογία τη�
 TEAM_NAMES = """Δώσε το ελληνικό όνομα κάθε ομάδας μπάσκετ όπως το γράφει ο ελληνικός αθλητικός τύπος (π.χ. "Panathinaikos AKTOR Athens":
 "Παναθηναϊκός", "Armani Olimpia Milan": "Αρμάνι Μιλάνο", "Real Madrid": "Ρεάλ Μαδρίτης", "Aris Thessaloniki": "Άρης",
 "Bahcesehir College Istanbul": "Μπαχτσεσεχίρ", "Maxima Roma": "Μάξιμα Ρόμα", "Roma Basketball": "Ρόμα"). Σύντομα, με σωστό τονισμό,
-δύο διαφορετικές ομάδες ΠΟΤΕ με το ίδιο όνομα, χωρίς χορηγικά ονόματα, μόνο ελληνικοί χαρακτήρες.
+δύο διαφορετικές ομάδες ΠΟΤΕ με το ίδιο όνομα, χωρίς χορηγικά ονόματα (εξαίρεση: η Doxa Lefkada = «Δόξα Λευκάδας Elabet»), μόνο ελληνικοί χαρακτήρες.
 Απαντάς ΜΟΝΟ JSON: {{"<όνομα>": "<ελληνικά>", ...}}
 
 ΟΜΑΔΕΣ:
 {names}"""
 
 
+# Επίσημο όνομα (χορηγικό) της ομάδας της Stoiximan GBL, user 07/12/2026: «Δόξα Λευκάδας Elabet» παντού.
+DOXA = "Δόξα Λευκάδας Elabet"
+_DOXA_RE = re.compile(r"(?<![\w])(Δόξα|Δόξας|Δοξα|Δοξας|ΔΟΞΑ|ΔΟΞΑΣ)(\s+(?:Λευκάδας|Λευκαδας|ΛΕΥΚΑΔΑΣ))(?!\s+(?i:elabet))", re.I)
+_DOXA_LAT = re.compile(r"\bDoxa(?:\s+Lefkada(?:s)?)?(?:\s+B\.?C\.?)?\b(?!\s+Elabet)", re.I)
+
+
+def fix_club_names(text):
+    """«Δόξα Λευκάδας» -> «Δόξα Λευκάδας Elabet» (also genitive «Δόξας Λευκάδας»); never doubled."""
+    if not isinstance(text, str) or not text:
+        return text
+    return _DOXA_RE.sub(lambda m: m.group(1) + m.group(2) + " Elabet", text)
+
+
+def fix_art_names(art):
+    for k in ("title", "excerpt", "content", "tagline", "meta_description", "seo_title"):
+        if k in art:
+            art[k] = fix_club_names(art[k])
+    for k in ("tags", "people", "_teams"):
+        if isinstance(art.get(k), list):
+            art[k] = [fix_club_names(t) for t in art[k]]
+    return art
+
+
 def greek_team_names(names, cache):
     """Greek club names, asked once per club and kept in state.json."""
+    for n in names:
+        if re.search(r"(?i)doxa\s+lefkad", n or ""):
+            cache[n] = DOXA
     missing = [n for n in dict.fromkeys(names) if n not in cache]
     if missing:
         got = _claude(TEAM_NAMES.format(names="\n".join(missing)), MODEL)
         cache.update({n: got[n] for n in missing if isinstance(got.get(n), str) and not MIXED_SCRIPT.search(got[n])})
-    return {n: cache.get(n, n) for n in names}
+    return {n: fix_club_names(cache.get(n, n)) for n in names}
 
 
 def stats_block(facts, art, team_name=lambda t: t["name_gr"]):
@@ -621,6 +647,7 @@ def publish(art, image_path, slug_hint, league="nba"):
                 "Content-Type": "image/jpeg",
                 "Content-Disposition": f'attachment; filename="{slug_hint}.jpg"'})
         wp("POST", f"media/{media['id']}", {"alt_text": art["title"], "caption": art.get("_caption", "")})
+    fix_art_names(art)
     lg = LEAGUES[league]
     own = [t for t in (art.get("tags") or []) if isinstance(t, str)][:6]
     tags = find_tags(own + art.get("people", []) + art.get("_teams", []), lg["tag"], create=own)
