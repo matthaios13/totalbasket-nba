@@ -206,18 +206,6 @@
    "post": 73450,
    "seen": "2026-12-06T06:17:21.557471+00:00"
   },
-  "401910044": {
-   "attempts": 1,
-   "done": true,
-   "post": 71242,
-   "seen": "2026-11-24T06:17:19.233004+00:00"
-  },
-  "401910045": {
-   "attempts": 1,
-   "done": true,
-   "post": 71244,
-   "seen": "2026-11-24T06:17:19.233004+00:00"
-  },
   "401910046": {
    "attempts": 1,
    "done": true,
@@ -1428,6 +1416,11 @@
    "done": true,
    "post": 71894,
    "seen": "2026-11-29T10:17:25.478546+00:00"
+  },
+  "basketnews:032eff1ff6b14396": {
+   "attempts": 0,
+   "done": "skipped: source interview/scoop (user rule 01/12)",
+   "seen": "2026-12-08T06:17:27.969593+00:00"
   },
   "basketnews:03aecf67f4a62ea2": {
    "attempts": 1,
@@ -3171,6 +3164,11 @@
    "done": "too-old",
    "seen": "2026-11-25T15:17:24.152098+00:00"
   },
+  "bebasket:3d1c1faee1378262": {
+   "attempts": 0,
+   "done": "too-old",
+   "seen": "2026-12-08T06:17:27.969593+00:00"
+  },
   "bebasket:46defe28a728f171": {
    "attempts": 0,
    "done": "too-old",
@@ -4056,11 +4054,6 @@
    "attempts": 1,
    "done": "skipped: Τηλεοπτικό πρόγραμμα/οδηγός παρακολούθησης (live stream & TV schedule), όχι είδηση.",
    "seen": "2026-12-01T17:17:29.483423+00:00"
-  },
-  "realgm:178187d6d0f4ecbe": {
-   "attempts": 1,
-   "done": "skipped: Η είδηση αφορά δέσμευση εφήβου recruit (κλάση 2027) στο κολεγιακό UNC, δηλαδή εφηβικό/κολεγιακό επίπεδο και όχι NBA. Δεν",
-   "seen": "2026-11-24T06:17:19.233004+00:00"
   },
   "realgm:1a624a4e10570f80": {
    "attempts": 3,
@@ -14410,6 +14403,11 @@
    "done": true,
    "post": 72609,
    "seen": "2026-12-02T14:17:31.249644+00:00"
+  },
+  "sportfm:dfe655d3f6d75d3c": {
+   "attempts": 1,
+   "done": "skipped: Ίδια μεταγραφή του Πουλακίδα στους Κλίβελαντ υπάρχει ήδη στους τίτλους already_on_site.",
+   "seen": "2026-12-08T06:17:27.969593+00:00"
   },
   "sportfm:e128b7afbf815602": {
    "attempts": 1,
