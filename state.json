@@ -2015,6 +2015,12 @@
    "done": "skipped: source interview/scoop (user rule 01/12)",
    "seen": "2026-12-01T18:18:29.361303+00:00"
   },
+  "basketnews:50d6c4d7e0b873a5": {
+   "attempts": 1,
+   "done": true,
+   "post": 73907,
+   "seen": "2026-12-08T02:17:34.184219+00:00"
+  },
   "basketnews:51182a17f7562a67": {
    "attempts": 0,
    "done": "skipped: source interview/scoop (user rule 01/12)",
@@ -2302,6 +2308,12 @@
    "done": true,
    "post": 72510,
    "seen": "2026-12-02T08:17:24.963391+00:00"
+  },
+  "basketnews:7b3159c96085a7d5": {
+   "attempts": 1,
+   "done": true,
+   "post": 73909,
+   "seen": "2026-12-08T02:17:34.184219+00:00"
   },
   "basketnews:7b4bfe96bceb582d": {
    "attempts": 1,
@@ -3691,6 +3703,11 @@
    "done": "too-old",
    "seen": "2026-12-07T17:17:25.125287+00:00"
   },
+  "marca-acb:01161b528a004854": {
+   "attempts": 0,
+   "done": "too-old",
+   "seen": "2026-12-08T02:17:34.184219+00:00"
+  },
   "marca-acb:0116b5b25a9bb784": {
    "attempts": 0,
    "done": "too-old",
@@ -4885,6 +4902,12 @@
   "realgm:bb0b87ad1a72ac65": {
    "attempts": 0,
    "seen": "2026-12-01T16:17:25.365493+00:00"
+  },
+  "realgm:bcaaf1691d7a1b18": {
+   "attempts": 1,
+   "done": true,
+   "post": 73906,
+   "seen": "2026-12-08T02:17:34.184219+00:00"
   },
   "realgm:c09e329633e413df": {
    "attempts": 1,
@@ -8162,6 +8185,11 @@
    "attempts": 1,
    "done": "skipped: Διπλότυπο: η δήλωση του Θανάση Αντετοκούνμπο για τη διαθεσιμότητά του στην Εθνική υπάρχει ήδη στους τίτλους already_on_s",
    "seen": "2026-11-29T20:17:58.377999+00:00"
+  },
+  "sdna:cd575c493e177437": {
+   "attempts": 1,
+   "done": "skipped: Ίδια είδηση με τον τίτλο «Ο Μάικλ Τζόρνταν χάρισε 20 εκατ. δολάρια στους παλιούς του συναδέλφους» που ήδη υπάρχει στο si",
+   "seen": "2026-12-08T02:17:34.184219+00:00"
   },
   "sdna:cd7a64202003f5d6": {
    "attempts": 1,
