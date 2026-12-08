@@ -5,10 +5,6 @@
    "seen": "2026-11-25T10:22:25.028738+00:00",
    "title": "Τέσσερα διπλά που μυρίζουν πλεονέκτημα έδρας"
   },
-  "https://www.trifillakia.gr/mpasket/article/25259/almpert-ehoyme-oli-tin-empistosyni-toy-kosmoy-prin-apo-ton-panathinaiko": {
-   "seen": "2026-11-24T05:52:34.433856+00:00",
-   "skip": "duplicate"
-  },
   "https://www.trifillakia.gr/mpasket/article/25265/dikaiosi-gia-ton-panathinaiko-sto-asead-epistrefoyn-oi-dyo-vathmoi-svinei-kai": {
    "post": 71280,
    "seen": "2026-11-24T17:28:05.115236+00:00",
@@ -281,6 +277,31 @@
   "https://www.trifillakia.gr/mpasket/article/25646/tzozef-anypomono-gia-to-mats-me-toys-prasinoys": {
    "seen": "2026-12-06T22:53:58.583148+00:00",
    "skip": "duplicate"
+  },
+  "https://www.trifillakia.gr/mpasket/article/25674/james-gist-sto-total-guests-eimai-panta-panathinaikos-i-apokleistiki": {
+   "seen": "2026-12-08T16:30:39.960190+00:00",
+   "skip": "old"
+  },
+  "https://www.trifillakia.gr/mpasket/article/25684/vrike-kai-o-delimpaltadakis-pio-antikeimeniki-ti-diaitisia-tis-pentaetias": {
+   "post": 74050,
+   "seen": "2026-12-08T16:30:52.159584+00:00",
+   "title": "Δελημπαλταδάκης: «Πιο αντικειμενική η διαιτησία της τελευταίας πενταετίας»"
+  },
+  "https://www.trifillakia.gr/mpasket/article/25685/giannakopoylos-kai-ataman-xana-mazi-se-deipno-stin-athina": {
+   "seen": "2026-12-08T16:30:52.160758+00:00",
+   "skip": "duplicate"
+  },
+  "https://www.trifillakia.gr/mpasket/article/25687/o-kontos-apantise-ston-delimpaltadaki-fysikos-synehistis": {
+   "seen": "2026-12-08T16:30:52.162248+00:00",
+   "skip": "duplicate"
+  },
+  "https://www.trifillakia.gr/mpasket/article/25691/kontos-kata-delimpaltadaki-fysikos-synehistis-tis-proigoymenis-dioikisis": {
+   "seen": "2026-12-08T16:30:52.161608+00:00",
+   "skip": "duplicate"
+  },
+  "https://www.trifillakia.gr/mpasket/article/25692/synantisi-manoy-papadopoyloy-me-ton-vroytsi-gia-to-mellon-toy-mpasket": {
+   "seen": "2026-12-08T16:30:55.746913+00:00",
+   "skip": "Η είδηση υπάρχει ήδη στο site με τον τίτλο «Παπαδόπουλος – Βρούτσης: Συνάντηση για το μέλλον του ελληνικού μπάσκετ» (ίδιο θέμα, ίδια γεγονότα, χωρίς νέα εξέλιξη)."
   }
  }
 }
