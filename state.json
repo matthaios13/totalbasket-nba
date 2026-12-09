@@ -1594,6 +1594,11 @@
    "done": "skipped: Η είδηση αφορά τον Φινλανδό Miikka Muurinen, που παίζει στο NCAA (Arkansas Razorbacks). Η ενότητα είναι εκτός λίστας και",
    "seen": "2026-12-04T17:59:54.947360+00:00"
   },
+  "basketnews:15045bcd0652b44d": {
+   "attempts": 0,
+   "done": "skipped: source interview/scoop (user rule 01/12)",
+   "seen": "2026-12-09T05:17:26.120625+00:00"
+  },
   "basketnews:155210273a3fdfa1": {
    "attempts": 1,
    "done": "skipped: Το ίδιο γεγονός (Τόμπσον πέρασε τον Άλεν στην 3η θέση των τριπόντων) υπάρχει ήδη στους τίτλους: «Ο Τόμπσον πέρασε τον Άλ",
