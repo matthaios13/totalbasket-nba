@@ -5,39 +5,6 @@
    "seen": "2026-11-25T10:22:25.028738+00:00",
    "title": "Τέσσερα διπλά που μυρίζουν πλεονέκτημα έδρας"
   },
-  "https://www.trifillakia.gr/mpasket/article/25265/dikaiosi-gia-ton-panathinaiko-sto-asead-epistrefoyn-oi-dyo-vathmoi-svinei-kai": {
-   "post": 71280,
-   "seen": "2026-11-24T17:28:05.115236+00:00",
-   "title": "Το ΑΣΕΑΔ γύρισε τους δύο βαθμούς στον Παναθηναϊκό και ακύρωσε το πρόστιμο"
-  },
-  "https://www.trifillakia.gr/mpasket/article/25273/i-nea-vathmologia-tis-stoiximan-gbl-sti-2i-thesi-o-panathinaikos-piso-mono-apo": {
-   "seen": "2026-11-24T17:28:10.883330+00:00",
-   "skip": "Το θέμα καλύπτεται ήδη στο site με τον τίτλο «Το ΑΣΕΑΔ γύρισε τους δύο βαθμούς στον Παναθηναϊκό και ακύρωσε το πρόστιμο». Το άρθρο που δόθηκε επαναλαμβάνει τα ίδια γεγονότα (δικαίωση στο ΑΣΕΑΔ, επιστρ"
-  },
-  "https://www.trifillakia.gr/mpasket/article/25274/injury-report-eyroligkas-oi-apoysies-sta-exi-mats-tis-14is-agonistikis": {
-   "seen": "2026-11-24T17:28:10.883704+00:00",
-   "skip": "duplicate"
-  },
-  "https://www.trifillakia.gr/mpasket/article/25278/to-apithano-buzzer-beater-toy-naitzel-heiz-nteivis-poy-pagose-ti-valenthia-vid": {
-   "seen": "2026-11-25T01:32:09.330847+00:00",
-   "skip": "duplicate"
-  },
-  "https://www.trifillakia.gr/mpasket/article/25279/valenthia-panathinaikos-83-86-o-heiz-nteivis-htypise-xana-stin-ekpnoi-kai": {
-   "seen": "2026-11-25T01:32:09.330646+00:00",
-   "skip": "duplicate"
-  },
-  "https://www.trifillakia.gr/mpasket/article/25280/exallos-omprantovits-sto-buzzer-beater-toy-heiz-nteivis-o-panigyrismos-poy": {
-   "seen": "2026-11-25T01:32:13.962357+00:00",
-   "skip": "Το θέμα καλύπτεται ήδη στο totalbasket: υπάρχουν το ρεπορτάζ του αγώνα Βαλένθια – Παναθηναϊκός 83-86, το βίντεο με το buzzer beater του Χέιζ-Ντέιβις και οι δηλώσεις του Ομπράντοβιτς. Το πρωτότυπο προσ"
-  },
-  "https://www.trifillakia.gr/mpasket/article/25281/panathinaikos-o-omprantovits-gia-to-buzzer-beater-toy-heiz-nteivis-i-tyhi-itan": {
-   "seen": "2026-11-25T01:32:09.331079+00:00",
-   "skip": "duplicate"
-  },
-  "https://www.trifillakia.gr/mpasket/article/25282/i-vathmologia-tis-euroleague-meta-ti-niki-toy-panathinaikoy-sti-valenthia": {
-   "seen": "2026-11-25T01:32:13.962496+00:00",
-   "skip": "duplicate"
-  },
   "https://www.trifillakia.gr/mpasket/article/25288/ta-highlights-apo-ti-niki-toy-panathinaikoy-sti-valenthia-vid": {
    "seen": "2026-11-25T10:22:25.029292+00:00",
    "skip": "duplicate"
@@ -302,6 +269,14 @@
   "https://www.trifillakia.gr/mpasket/article/25692/synantisi-manoy-papadopoyloy-me-ton-vroytsi-gia-to-mellon-toy-mpasket": {
    "seen": "2026-12-08T16:30:55.746913+00:00",
    "skip": "Η είδηση υπάρχει ήδη στο site με τον τίτλο «Παπαδόπουλος – Βρούτσης: Συνάντηση για το μέλλον του ελληνικού μπάσκετ» (ίδιο θέμα, ίδια γεγονότα, χωρίς νέα εξέλιξη)."
+  },
+  "https://www.trifillakia.gr/mpasket/article/25693/panathinaikos-aktor-stis-15-dekemvrioy-i-paroysiasi-tis-epeteiakis-fanelas-gia": {
+   "seen": "2026-12-09T02:03:37.015344+00:00",
+   "skip": "old"
+  },
+  "https://www.trifillakia.gr/mpasket/article/25694/o-manos-papadopoylos-paroysiase-to-psifodeltio-toy-gia-tis-ekloges-tis-eok": {
+   "seen": "2026-12-09T02:03:37.015358+00:00",
+   "skip": "old"
   }
  }
 }
