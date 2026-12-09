@@ -1,14 +1,5 @@
 {
  "items": {
-  "https://www.trifillakia.gr/blogs/mat/25285/apo-ton-toyrista-me-agapi-xana": {
-   "post": 71385,
-   "seen": "2026-11-25T10:22:25.028738+00:00",
-   "title": "Τέσσερα διπλά που μυρίζουν πλεονέκτημα έδρας"
-  },
-  "https://www.trifillakia.gr/mpasket/article/25288/ta-highlights-apo-ti-niki-toy-panathinaikoy-sti-valenthia-vid": {
-   "seen": "2026-11-25T10:22:25.029292+00:00",
-   "skip": "duplicate"
-  },
   "https://www.trifillakia.gr/mpasket/article/25294/tessera-dipla-poy-myrizoyn-pleonektima-edras": {
    "seen": "2026-11-25T20:05:48.466440+00:00",
    "skip": "old"
@@ -277,6 +268,14 @@
   "https://www.trifillakia.gr/mpasket/article/25694/o-manos-papadopoylos-paroysiase-to-psifodeltio-toy-gia-tis-ekloges-tis-eok": {
    "seen": "2026-12-09T02:03:37.015358+00:00",
    "skip": "old"
+  },
+  "https://www.trifillakia.gr/mpasket/article/25700/ataman-parameno-filathlos-toy-panathinaikoy-stin-athina-gia-to-aek-galatasarai": {
+   "seen": "2026-12-09T14:39:42.621126+00:00",
+   "skip": "Η είδηση υπάρχει ήδη στο site με τον τίτλο «Αταμάν: «Παραμένω φίλαθλος του Παναθηναϊκού – Είμαι προπονητής της καλύτερης ομάδας στην Ευρώπη»!» (ίδιο θέμα, ίδιες δηλώσεις, χωρίς νέα εξέλιξη)."
+  },
+  "https://www.trifillakia.gr/mpasket/article/25704/mpraoyn-to-karma-gyrnaei-panta-piso-epithesi-se-panathinaiko-kai-armani": {
+   "seen": "2026-12-09T14:39:48.392945+00:00",
+   "skip": "Το θέμα είναι ήδη στο site: το άρθρο «Αιχμές Λορένζο Μπράουν σε Αταμάν: “Σε δύο λεπτά συμμετοχής μου έλεγε δεν κάνω τίποτα…”» καλύπτει την ίδια συνέντευξη του Μπράουν στο ynet, με τα ίδια γεγονότα και"
   }
  }
 }
