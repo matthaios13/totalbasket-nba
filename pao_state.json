@@ -1,13 +1,5 @@
 {
  "items": {
-  "https://www.trifillakia.gr/mpasket/article/25311/i-anakoinosi-toy-olympiakoy-gia-tin-athoosi-toy-panathinaikoy-apo-ton-asead": {
-   "seen": "2026-11-26T12:12:37.319880+00:00",
-   "skip": "duplicate"
-  },
-  "https://www.trifillakia.gr/mpasket/article/25313/ta-dakrya-haras-ton-paidion-gkrant-kai-nan-gia-to-buzzer-beater-toy-heis": {
-   "seen": "2026-11-26T21:51:15.355231+00:00",
-   "skip": "old"
-  },
   "https://www.trifillakia.gr/mpasket/article/25359/kataggelia-stin-euroleague-kata-toy-olympiakoy-gia-pano-kai-yvristika": {
    "seen": "2026-11-27T22:36:56.257100+00:00",
    "skip": "old"
@@ -272,6 +264,46 @@
   "https://www.trifillakia.gr/mpasket/article/25722/anoihto-to-tameio-gia-to-panathinaikos-aktor-iraklis": {
    "seen": "2026-12-10T05:37:43.596059+00:00",
    "skip": "old"
+  },
+  "https://www.trifillakia.gr/mpasket/article/25743/symfonia-panathinaikoy-me-ntiara-alla-i-virtoys-den-to-koynaei": {
+   "seen": "2026-12-10T22:23:28.511457+00:00",
+   "skip": "old"
+  },
+  "https://www.trifillakia.gr/mpasket/article/25745/o-tairik-tzooyns-einai-etoimos-gia-to-ntermpi": {
+   "seen": "2026-12-10T22:23:28.511472+00:00",
+   "skip": "old"
+  },
+  "https://www.trifillakia.gr/mpasket/article/25747/omprantovits-prin-to-ntermpi-na-elegxoyme-ta-synaisthimata-mas-einai-ena": {
+   "seen": "2026-12-10T22:23:28.511476+00:00",
+   "skip": "old"
+  },
+  "https://www.trifillakia.gr/mpasket/article/25748/hoyantso-ernangkometh-prin-to-ntermpi-den-fovomaste-kanenan-tha-einai-enas": {
+   "seen": "2026-12-10T22:23:28.511480+00:00",
+   "skip": "old"
+  },
+  "https://www.trifillakia.gr/mpasket/article/25749/ntermpi-aionion-horis-mitogloy-kai-mantzoyka-o-panathinaikos": {
+   "seen": "2026-12-10T22:23:28.511488+00:00",
+   "skip": "old"
+  },
+  "https://www.trifillakia.gr/mpasket/article/25752/papanikolaoy-oi-mikres-leptomereies-krinoyn-ta-ntermpi": {
+   "seen": "2026-12-10T22:23:28.511484+00:00",
+   "skip": "old"
+  },
+  "https://www.trifillakia.gr/mpasket/article/25758/xekinise-i-propolisi-gia-to-panathinaikos-erythros-asteras": {
+   "seen": "2026-12-10T22:23:28.511491+00:00",
+   "skip": "old"
+  },
+  "https://www.trifillakia.gr/mpasket/article/25759/tzeims-gkist-o-panathinaikos-einai-kommati-moy-kai-eimai-kommati-toy": {
+   "seen": "2026-12-10T22:23:28.511494+00:00",
+   "skip": "old"
+  },
+  "https://www.trifillakia.gr/mpasket/article/25762/rogkavopoylos-tha-paroyme-ti-niki-kai-tha-to-apodeixoyme": {
+   "seen": "2026-12-10T22:23:28.512270+00:00",
+   "skip": "duplicate"
+  },
+  "https://www.trifillakia.gr/mpasket/article/25770/ataman-o-vezenkof-itan-poly-konta-ston-panathinaiko-ton-pira-tilefono": {
+   "seen": "2026-12-10T22:23:28.512838+00:00",
+   "skip": "duplicate"
   }
  }
 }
