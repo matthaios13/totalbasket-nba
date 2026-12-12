@@ -1,21 +1,5 @@
 {
  "items": {
-  "https://www.trifillakia.gr/mpasket/article/25359/kataggelia-stin-euroleague-kata-toy-olympiakoy-gia-pano-kai-yvristika": {
-   "seen": "2026-11-27T22:36:56.257100+00:00",
-   "skip": "old"
-  },
-  "https://www.trifillakia.gr/mpasket/article/25360/fransisko-miso-na-hano-den-koimithika-meta-tin-itta-apo-ti-virtoys": {
-   "seen": "2026-11-28T04:12:14.648979+00:00",
-   "skip": "old"
-  },
-  "https://www.trifillakia.gr/mpasket/article/25362/ekane-to-gta-6-kataprasino-to-epiko-vinteo-me-to-buzzer-beater-sti-valenthia": {
-   "seen": "2026-11-28T04:12:14.648995+00:00",
-   "skip": "old"
-  },
-  "https://www.trifillakia.gr/mpasket/article/25366/dipli-kataggelia-ston-esake-sto-stohastro-olympiakos-kai-mpartzokas": {
-   "seen": "2026-11-28T04:12:14.648998+00:00",
-   "skip": "old"
-  },
   "https://www.trifillakia.gr/mpasket/article/25396/ntatome-gia-omprantovits-megalosa-vlepontas-ton-ston-panathinaiko": {
    "seen": "2026-11-29T10:54:59.951889+00:00",
    "skip": "duplicate"
@@ -321,6 +305,46 @@
   "https://www.trifillakia.gr/mpasket/article/25783/omprantovits-na-elegxoyme-ta-synaisthimata-mas-prin-to-ntermpi-me-ton": {
    "seen": "2026-12-11T11:44:34.802776+00:00",
    "skip": "old"
+  },
+  "https://www.trifillakia.gr/mpasket/article/25817/kamperidis-eimaste-akoma-arketa-makria-apo-to-tavani-mas": {
+   "seen": "2026-12-12T05:44:16.835378+00:00",
+   "skip": "duplicate"
+  },
+  "https://www.trifillakia.gr/mpasket/article/25818/mpongka-o-omprantovits-mas-ekane-dynati-omilia-sta-apodytiria": {
+   "seen": "2026-12-12T05:44:16.834815+00:00",
+   "skip": "duplicate"
+  },
+  "https://www.trifillakia.gr/mpasket/article/25819/to-valte-ti-lezanta-toy-panathinaikoy-me-diamantidi-nikolas-kai-alverti": {
+   "seen": "2026-12-12T05:44:16.834232+00:00",
+   "skip": "duplicate"
+  },
+  "https://www.trifillakia.gr/mpasket/article/25822/mazi-san-ena-i-apantisi-toy-montero-meta-to-ntermpi": {
+   "seen": "2026-12-12T05:44:16.836427+00:00",
+   "skip": "duplicate"
+  },
+  "https://www.trifillakia.gr/mpasket/article/25823/giampoysele-kapoies-meres-ta-soyt-mpainoyn-kapoies-ohi": {
+   "seen": "2026-12-12T05:44:16.835905+00:00",
+   "skip": "duplicate"
+  },
+  "https://www.trifillakia.gr/mpasket/article/25824/o-heis-nteivis-trolare-toys-opadoys-toy-olympiakoy-meinete-dynatoi-agoria": {
+   "seen": "2026-12-12T05:44:16.837429+00:00",
+   "skip": "duplicate"
+  },
+  "https://www.trifillakia.gr/mpasket/article/25825/foyrnie-meta-to-ntermpi-mono-mesa-apo-ton-pono-sfyrilatoymaste": {
+   "seen": "2026-12-12T05:44:16.836984+00:00",
+   "skip": "duplicate"
+  },
+  "https://www.trifillakia.gr/mpasket/article/25827/fransisko-valame-piesi-stin-amyna-sto-deytero-imihrono": {
+   "seen": "2026-12-12T05:44:16.837967+00:00",
+   "skip": "duplicate"
+  },
+  "https://www.trifillakia.gr/mpasket/article/25828/entzai-etsi-einai-to-mpasket-prepei-na-sikotheis-to-minyma-meta-tin-itta-apo": {
+   "seen": "2026-12-12T05:44:16.837761+00:00",
+   "skip": "duplicate"
+  },
+  "https://www.trifillakia.gr/mpasket/article/25833/o-sloykas-perase-ton-spanoyli-kai-mpike-stin-tetrada-ton-skorer-tis-eyroligkas": {
+   "seen": "2026-12-12T05:44:16.838102+00:00",
+   "skip": "duplicate"
   }
  }
 }
