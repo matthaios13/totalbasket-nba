@@ -11,7 +11,9 @@
   "acb|ucam murcia": "",
   "acb|valencia basket": "https://r2.thesportsdb.com/images/media/team/badge/9qyc231536398868.png",
   "bbl|bayern munich": "",
+  "bbl|syntainics mbc": "https://r2.thesportsdb.com/images/media/team/badge/y4h9ox1714562760.png",
   "isr|hapoel jerusalem": "",
+  "isr|ironi ness ziona": "https://r2.thesportsdb.com/images/media/team/badge/35o1ms1737280437.png",
   "lba|apu udine": "https://r2.thesportsdb.com/images/media/team/badge/o64a4v1713952899.png",
   "lba|aquila basket trento": "",
   "lba|bc roma": "https://r2.thesportsdb.com/images/media/team/badge/or58891786176745.png",
@@ -3144,6 +3146,11 @@
    "done": "skipped: Ίδιο θέμα με τον τίτλο on-site «Άδεια η Φιλαδέλφεια κόντρα στους Νάγκετς: Εκτός Εμπίντ και Μπράουν, αμφίβολος ο Λεμπρόν»",
    "seen": "2026-12-02T22:17:24.386782+00:00"
   },
+  "basketnews:98b18d05cc213dd7": {
+   "attempts": 1,
+   "done": "skipped: Το θέμα (ήττα των Σπερς στον τελικό του NBA Cup από τους Σέλτικς) υπάρχει ήδη στο site από πολλαπλούς τίτλους. Το νέο στ",
+   "seen": "2026-12-12T10:17:25.451382+00:00"
+  },
   "basketnews:99fa6ed3aeb70581": {
    "attempts": 1,
    "done": "skipped: Το αποτέλεσμα του αγώνα Τρέιλ Μπλέιζερς - Γκρίζλις ήδη καλύπτεται στους τίτλους already_on_site (\"Οι Γκρίζλις στα ημιτελ",
@@ -3453,6 +3460,11 @@
    "post": 72733,
    "seen": "2026-12-03T01:17:24.228733+00:00"
   },
+  "basketnews:bdb531c6113f3aaf": {
+   "attempts": 0,
+   "done": "skipped: source interview/scoop (user rule 01/12)",
+   "seen": "2026-12-12T10:17:25.451382+00:00"
+  },
   "basketnews:be5c7cf1184b7bce": {
    "attempts": 3,
    "seen": "2026-12-03T13:17:32.409523+00:00"
@@ -3634,6 +3646,11 @@
    "done": "skipped: source interview/scoop (user rule 01/12)",
    "seen": "2026-12-01T23:17:50.854148+00:00"
   },
+  "basketnews:d1f6531ebec7f6b6": {
+   "attempts": 0,
+   "done": "skipped: source interview/scoop (user rule 01/12)",
+   "seen": "2026-12-12T10:17:25.451382+00:00"
+  },
   "basketnews:d26f609283d5e5d5": {
    "attempts": 1,
    "done": "skipped: Ποινική υπόθεση του γιου του Dwyane Wade, που δεν είναι παίκτης ή μέλος ομάδας μπάσκετ. Δεν αφορά ελληνική ομάδα, Έλληνα",
@@ -3703,6 +3720,12 @@
    "done": true,
    "post": 73727,
    "seen": "2026-12-07T07:17:36.063483+00:00"
+  },
+  "basketnews:db2c564ac67a7447": {
+   "attempts": 1,
+   "done": true,
+   "post": 74942,
+   "seen": "2026-12-12T10:17:25.451382+00:00"
   },
   "basketnews:db470747cd0a4939": {
    "attempts": 0,
@@ -4118,6 +4141,11 @@
    "attempts": 0,
    "done": "too-old",
    "seen": "2026-12-04T19:17:27.111485+00:00"
+  },
+  "bebasket:396b97cf24706852": {
+   "attempts": 0,
+   "done": "too-old",
+   "seen": "2026-12-12T10:17:25.451382+00:00"
   },
   "bebasket:3d1c1faee1378262": {
    "attempts": 0,
@@ -7115,6 +7143,11 @@
    "done": "skipped: Ο τίτλος είναι μόνο ονόματα ομάδων χωρίς σκορ ή είδηση, άρα μοιάζει με πρόγραμμα αγώνα ή live θέμα. Δεν υπάρχει περίληψη",
    "seen": "2026-12-04T01:20:15.216989+00:00"
   },
+  "sdna:212774d5dcbd749f": {
+   "attempts": 1,
+   "done": "skipped: Προωθητική εκδήλωση του Ολυμπιακού (Family Sunday Games) χωρίς αθλητική είδηση, πολύ ασήμαντο για άρθρο.",
+   "seen": "2026-12-12T10:17:25.451382+00:00"
+  },
   "sdna:22337ee5e91a8353": {
    "attempts": 1,
    "done": "skipped: Λίστα/ranking (Top-10 της 15ης αγωνιστικής), όχι είδηση",
@@ -8090,6 +8123,12 @@
    "done": "skipped: Γυναικείο Eurocup (εκτός ενοτήτων) και δελτίο live streaming χωρίς είδηση.",
    "seen": "2026-12-03T17:17:31.409269+00:00"
   },
+  "sdna:4e4eedec410f09c2": {
+   "attempts": 1,
+   "done": true,
+   "post": 74941,
+   "seen": "2026-12-12T10:17:25.451382+00:00"
+  },
   "sdna:4e92613a2b2d9962": {
    "attempts": 1,
    "done": "skipped: Ο τίτλος είναι μόνο ονόματα ομάδων χωρίς είδηση, δήλωση ή αποτέλεσμα. Μοιάζει με πρόγραμμα αγώνα και δεν έχει περίληψη.",
@@ -8710,6 +8749,11 @@
    "post": 72709,
    "seen": "2026-12-02T22:17:24.386782+00:00"
   },
+  "sdna:6f81e9cdc150cacd": {
+   "attempts": 1,
+   "done": "skipped: Ο τίτλος είναι γενικός και δεν αναφέρει ομάδα, παίκτη ή διοργάνωση, ενώ η περίληψη είναι κενή. Δεν μπορεί να προσδιοριστ",
+   "seen": "2026-12-12T10:17:25.451382+00:00"
+  },
   "sdna:6fb2eb7223738558": {
    "attempts": 1,
    "done": "skipped: Το ίδιο θέμα καλύπτεται ήδη: υπάρχει άρθρο «Πρόστιμο 1.000 ευρώ στον Παναθηναϊκό για το σύνθημα κατά του Τσιμπούρη» στο ",
@@ -9181,6 +9225,12 @@
    "attempts": 1,
    "done": "skipped: Η συνέντευξη αφορά τον Α.Σ. Παπάγου της Elite League (2η κατηγορία), όχι την πρώτη κατηγορία της Stoiximan GBL.",
    "seen": "2026-12-08T18:17:28.530334+00:00"
+  },
+  "sdna:8435a30d06facfba": {
+   "attempts": 1,
+   "done": true,
+   "post": 74939,
+   "seen": "2026-12-12T10:17:25.451382+00:00"
   },
   "sdna:844de72835ad6afa": {
    "attempts": 1,
@@ -11402,6 +11452,12 @@
    "done": "skipped: Τίτλος χωρίς περίληψη και χωρίς είδηση, μόνο ονόματα ομάδων για αγώνα NBA. Μοιάζει με απλή αναφορά αγώνα ή ενδιάμεσο σκο",
    "seen": "2026-11-29T22:17:30.857868+00:00"
   },
+  "sdna:e997b54898abe8df": {
+   "attempts": 1,
+   "done": true,
+   "post": 74937,
+   "seen": "2026-12-12T10:17:25.451382+00:00"
+  },
   "sdna:e9a79e11051f611a": {
    "attempts": 1,
    "done": "skipped: Ο αγώνας Κλίπερς-Πέλικανς υπάρχει ήδη στους τίτλους (\"Οι Πέλικανς πήραν το 105-104 στο φινάλε από τους Κλίπερς\")· ο τίτλ",
@@ -11903,6 +11959,12 @@
    "attempts": 0,
    "done": "too-old",
    "seen": "2026-12-01T16:06:38.097612+00:00"
+  },
+  "sportando-de:7ba39373b4803eeb": {
+   "attempts": 1,
+   "done": true,
+   "post": 74933,
+   "seen": "2026-12-12T10:17:25.451382+00:00"
   },
   "sportando-de:8289af107502df0a": {
    "attempts": 0,
@@ -13984,6 +14046,12 @@
    "done": "skipped: Το θέμα για τον Λατζέι Τζόουνς και τη Χάποελ Τελ Αβίβ υπάρχει ήδη στον τίτλο «Η Χάποελ Τελ Αβίβ κυνηγά άμεσα τον Λατζέι ",
    "seen": "2026-12-08T22:17:41.297070+00:00"
   },
+  "sportando-il:4df5db44bd488fc9": {
+   "attempts": 1,
+   "done": true,
+   "post": 74935,
+   "seen": "2026-12-12T10:17:25.451382+00:00"
+  },
   "sportando-il:5e5fb3751df252b5": {
    "attempts": 0,
    "done": "too-old",
@@ -14425,6 +14493,12 @@
    "done": true,
    "post": 71662,
    "seen": "2026-11-28T11:17:27.340653+00:00"
+  },
+  "sportando:22ebbbb621706bc4": {
+   "attempts": 1,
+   "done": true,
+   "post": 74931,
+   "seen": "2026-12-12T10:17:25.451382+00:00"
   },
   "sportando:23972fe4b8ffdd8a": {
    "attempts": 1,
