@@ -1,5 +1,9 @@
 {
  "items": {
+  "<02d54420345aecb71388108046a6a2ce@swift.generated>": {
+   "seen": "2026-12-13T09:33:40.520180+00:00",
+   "skip": "Η είδηση υπάρχει ήδη στο site: το άρθρο «Ο Ράιτ MVP της 16ης αγωνιστικής της EuroLeague για τρίτη φορά σε τέσσερις εβδομάδες» καλύπτει τον ίδιο MVP της ίδιας αγωνιστικής."
+  },
   "<07113ee98e18d31117d783397c9ab13f@swift.generated>": {
    "seen": "2026-12-08T04:56:38.239928+00:00",
    "skip": "Το email περιέχει μόνο σύνδεσμο για κατέβασμα των game kits της 9ης αγωνιστικής του BKT EuroCup, χωρίς είδηση ή κείμενο δελτίου προς δημοσίευση."
@@ -120,6 +124,10 @@
   "<CA+r1L8YCvAK1xh4yJjCETVzi0YKUfDawwo=ocNSnQqLtuzoXnw@mail.gmail.com>": {
    "seen": "2026-11-28T21:14:25.154193+00:00",
    "skip": "Το email περιέχει μόνο έναν σύνδεσμο προς το άρθρο στο danaoi.gr, χωρίς κείμενο δελτίου στο σώμα, σε συνημμένο ή στο linked_article. Δεν υπάρχει κείμενο να αναρτηθεί."
+  },
+  "<CA+r1L8YOo5MZe_JjjYp42_41f4eRR70qk-nQvZj9iyT5oB91ZQ@mail.gmail.com>": {
+   "seen": "2026-12-13T09:33:42.587450+00:00",
+   "skip": "Το email περιέχει μόνο σύνδεσμο προς το άρθρο της ιστοσελίδας του Δαναού Τρικάλων, χωρίς κείμενο δελτίου στο σώμα, σε συνημμένο ή στο linked_article."
   },
   "<CA+r1L8YRNK-C98vup+bt6+0bgKKOhV3a-3GhaeKTE8g+rMsmzg@mail.gmail.com>": {
    "seen": "2026-11-20T16:02:24.008729+00:00",
@@ -263,13 +271,6 @@
     70827
    ],
    "seen": "2026-11-20T16:02:19.432387+00:00",
-   "title": "Γ.Σ. Σοφάδων ΒΙΚΟΣ COLA - Δελτίο Τύπου"
-  },
-  "<CAN2Nxh3fk=7tp+14GprZnBqxcEa363jmB8Aw-UCq+mvwhSbC7A@mail.gmail.com>": {
-   "posts": [
-    69671
-   ],
-   "seen": "2026-11-13T07:09:46.772838+00:00",
    "title": "Γ.Σ. Σοφάδων ΒΙΚΟΣ COLA - Δελτίο Τύπου"
   },
   "<CAN2Nxh3jCgVi_zo_J_KmAaGehTk3=kjR25HruQ6Bg3-EEjxk8A@mail.gmail.com>": {
