@@ -7,9 +7,11 @@ import bot
 
 SUFFIX = re.compile(r"\s*%%sep%%\s*%%sitename%%\s*$")
 since = (dt.datetime.utcnow() - dt.timedelta(days=8)).strftime("%Y-%m-%dT%H:%M:%S")
-posts = bot.wp("GET", f"posts?author=10&after={since}&per_page=100&context=edit&_fields=id,title,excerpt,content,tb_bot_meta")
+posts = bot.wp("GET", f"posts?after={since}&per_page=100&context=edit&_fields=id,author,title,excerpt,content,tb_bot_meta")
 changed = 0
 for p in posts:
+    if p.get("author") != 10:        # only the newsroom account (bot + manual), never the editors' own posts
+        continue
     m = p.get("tb_bot_meta") or {}
     seo = SUFFIX.sub("", m.get("seotitle") or "")
     old = {"title": p["title"]["raw"], "excerpt": p["excerpt"]["raw"], "content": p["content"]["raw"],
