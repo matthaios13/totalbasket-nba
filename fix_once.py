@@ -7,7 +7,15 @@ import bot
 
 SUFFIX = re.compile(r"\s*%%sep%%\s*%%sitename%%\s*$")
 since = (dt.datetime.utcnow() - dt.timedelta(days=8)).strftime("%Y-%m-%dT%H:%M:%S")
-posts = bot.wp("GET", f"posts?after={since}&per_page=100&context=edit&_fields=id,author,title,excerpt,content,tb_bot_meta")
+posts = []
+for page in range(1, 12):
+    try:
+        got = bot.wp("GET", f"posts?after={since}&per_page=100&page={page}&context=edit&_fields=id,author,title,excerpt,content,tb_bot_meta")
+    except RuntimeError:         # page beyond the last one
+        break
+    posts += got
+    if len(got) < 100:
+        break
 changed = 0
 for p in posts:
     if p.get("author") != 10:        # only the newsroom account (bot + manual), never the editors' own posts
