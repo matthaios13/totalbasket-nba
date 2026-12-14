@@ -1,17 +1,5 @@
 {
  "items": {
-  "https://www.trifillakia.gr/mpasket/article/25396/ntatome-gia-omprantovits-megalosa-vlepontas-ton-ston-panathinaiko": {
-   "seen": "2026-11-29T10:54:59.951889+00:00",
-   "skip": "duplicate"
-  },
-  "https://www.trifillakia.gr/mpasket/article/25408/panathinaikos-den-epitrepoyme-allo-ti-stohopoiisi-tis-dikaiosynis-i-apantisi": {
-   "seen": "2026-11-29T19:07:16.402577+00:00",
-   "skip": "duplicate"
-  },
-  "https://www.trifillakia.gr/mpasket/article/25410/petridis-provlima-i-apoysia-mitogloy-gia-ton-panathinaiko": {
-   "seen": "2026-11-29T19:07:16.402202+00:00",
-   "skip": "duplicate"
-  },
   "https://www.trifillakia.gr/mpasket/article/25436/gkarmpahosa-to-apothimeno-moy-o-omprantovits": {
    "seen": "2026-11-30T23:37:33.994032+00:00",
    "skip": "old"
@@ -381,6 +369,42 @@
   "https://www.trifillakia.gr/mpasket/article/25860/fransisko-o-omprantovits-moy-milise-molis-15-20-deyterolepta": {
    "seen": "2026-12-13T09:33:11.482840+00:00",
    "skip": "old"
+  },
+  "https://www.trifillakia.gr/mpasket/article/25871/panathinaikos-aktor-iraklis-gia-to-5o-seri-kai-me-to-vlemma-stin-koryfi": {
+   "seen": "2026-12-14T01:17:36.736128+00:00",
+   "skip": "old"
+  },
+  "https://www.trifillakia.gr/mpasket/article/25876/horis-nan-kai-heis-nteivis-o-panathinaikos-kontra-ston-irakli": {
+   "seen": "2026-12-14T01:17:36.736142+00:00",
+   "skip": "old"
+  },
+  "https://www.trifillakia.gr/mpasket/article/25881/kai-o-lesor-ektos-kontra-ston-irakli": {
+   "seen": "2026-12-14T01:17:36.736147+00:00",
+   "skip": "old"
+  },
+  "https://www.trifillakia.gr/mpasket/article/25882/o-fransisko-ekrine-to-mats-o-panathinaikos-nikise-100-93-ton-irakli-sto-t": {
+   "seen": "2026-12-14T01:17:36.736152+00:00",
+   "skip": "old"
+  },
+  "https://www.trifillakia.gr/mpasket/article/25884/fransisko-den-eprepe-na-kerdisoyme-etsi-alla-deixame-haraktira": {
+   "seen": "2026-12-14T01:17:36.736156+00:00",
+   "skip": "old"
+  },
+  "https://www.trifillakia.gr/mpasket/article/25889/omprantovits-ta-logia-toy-gia-fransisko-lesor-kai-ti-thesi-5": {
+   "seen": "2026-12-14T01:17:36.736166+00:00",
+   "skip": "old"
+  },
+  "https://www.trifillakia.gr/mpasket/article/25890/loykits-prepei-na-fygoyme-apo-edo-me-to-kefali-psila-ti-eipe-gia-ton": {
+   "seen": "2026-12-14T01:17:36.736182+00:00",
+   "skip": "old"
+  },
+  "https://www.trifillakia.gr/mpasket/article/25891/omprantovits-fransisko-na-ehei-22-pontoys-heiristike-exairetika-to-paihnidi": {
+   "seen": "2026-12-14T01:17:36.736174+00:00",
+   "skip": "old"
+  },
+  "https://www.trifillakia.gr/mpasket/article/25908/exallos-o-omprantovits-gia-to-faoyl-ston-kalaitzaki": {
+   "seen": "2026-12-14T01:17:36.736521+00:00",
+   "skip": "duplicate"
   }
  }
 }
