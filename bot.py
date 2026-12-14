@@ -280,6 +280,7 @@ STYLE = """Είσαι συντάκτης του ελληνικού site μπάσ
 - photo_person: αν το άρθρο αφορά κυρίως ΕΝΑ πρόσωπο (παίκτη/προπονητή/στέλεχος), το πλήρες όνομά του στα ΑΓΓΛΙΚΑ (π.χ. "Joel Embiid"), αλλιώς "".
 - photo_people: τα πλήρη ονόματα στα ΑΓΓΛΙΚΑ (όπως στη Wikipedia) των 1-3 πιο σημαντικών προσώπων του άρθρου, το σημαντικότερο πρώτο (για τη φωτογραφία).
 - main_team: η ομάδα που αφορά κυρίως το άρθρο, με το επίσημο λατινικό της όνομα (π.χ. "Real Madrid Baloncesto", "Olimpia Milano", "Paris Basketball"), αλλιώς "".
+- Η ομάδα της Stoiximan GBL «Δόξα Λευκάδας» γράφεται ΠΑΝΤΑ με το χορηγικό της όνομα «Δόξα Λευκάδας Elabet» (γενική: «της Δόξας Λευκάδας Elabet»), στον τίτλο, στον υπότιτλο, στο tagline, στη meta description και στο κείμενο. Ποτέ μόνο «Λευκάδα», «Λευκάδας» ή «Δόξα» για την ομάδα.
 - importance: 1-10 πόσο σημαντικό/ελκυστικό είναι για Έλληνα αναγνώστη (σούπερ σταρ, Έλληνες παίκτες, μεγάλες μεταγραφές = υψηλά).
 - excerpt: ο υπότιτλος/περίληψη, 1-2 προτάσεις με το βασικό γεγονός.
 - seo_title: ο τίτλος για τη Google (Yoast), 45-60 χαρακτήρες, ΔΙΑΦΟΡΕΤΙΚΟΣ από τον "title": περιγραφικός και όχι πιασάρικος,
@@ -339,6 +340,23 @@ def fix_club_names(text):
     return _DOXA_RE.sub(lambda m: m.group(1) + m.group(2) + " Elabet", text)
 
 
+# «της Λευκάδας» / «η Λευκάδα» για την ομάδα, χωρίς «Δόξα»: 14/12/2026 ο τίτλος της κάρτας Instagram έλεγε «ήττα της
+# Λευκάδας» ενώ το κείμενο «Δόξας Λευκάδας Elabet». Ισχύει μόνο όταν το άρθρο έχει ήδη το πλήρες όνομα της ομάδας
+# (αλλιώς μπορεί να είναι το νησί) και μόνο στα πεδία που φαίνονται σε κάρτες / Google.
+_DOXA_FULL = re.compile(r"Δόξας?\s+Λευκάδας\s+Elabet", re.I)
+_DOXA_SHORT = re.compile(r"(?<![\w])(της|τη|την|η)\s+Λευκάδας?(?![\w])", re.I)
+
+
+def fix_club_short_names(art):
+    if not any(isinstance(art.get(k), str) and _DOXA_FULL.search(art[k]) for k in ("title", "excerpt", "content")):
+        return art
+    sub = lambda m: m.group(0).split()[0] + (" Δόξας" if m.group(1).lower() == "της" else " Δόξα") + " Λευκάδας Elabet"
+    for k in ("title", "excerpt", "tagline", "meta_description", "seo_title"):
+        if isinstance(art.get(k), str):
+            art[k] = _DOXA_SHORT.sub(sub, art[k])
+    return art
+
+
 def fix_art_names(art):
     for k in ("title", "excerpt", "content", "tagline", "meta_description", "seo_title"):
         if k in art:
@@ -346,7 +364,7 @@ def fix_art_names(art):
     for k in ("tags", "people", "_teams"):
         if isinstance(art.get(k), list):
             art[k] = [fix_club_names(t) for t in art[k]]
-    return art
+    return fix_club_short_names(art)
 
 
 def greek_team_names(names, cache):
