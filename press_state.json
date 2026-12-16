@@ -37,6 +37,10 @@
    "seen": "2026-12-10T22:24:27.396309+00:00",
    "title": "ΓΣ ΤΙΤΑΝΕΣ 9η ΑΓΩΝΙΣΤΙΚΗ"
   },
+  "<22b3ab5c8b51a0735a1f19c2d1f3864b@swift.generated>": {
+   "seen": "2026-12-16T06:26:35.983968+00:00",
+   "skip": "old"
+  },
   "<368f097287c9f5c9f16832bb89dfd731@swift.generated>": {
    "seen": "2026-11-23T21:59:14.400751+00:00",
    "skip": "old"
@@ -151,17 +155,9 @@
    "seen": "2026-12-03T16:27:44.298476+00:00",
    "skip": "Το email περιέχει μόνο έναν σύνδεσμο (https://danaoi.gr/...) χωρίς κείμενο δελτίου στο σώμα, χωρίς συνημμένο και χωρίς linked_article. Δεν υπάρχει κείμενο για να ανεβάσω ως άρθρο."
   },
-  "<CA+r1L8Zne0pDOWvaDCp_cMYCzkA=WzSVMQwcCNYf-ghFVEepCQ@mail.gmail.com>": {
-   "seen": "2026-11-15T20:32:10.850190+00:00",
-   "skip": "Το email περιέχει μόνο σύνδεσμο προς το άρθρο της ιστοσελίδας, χωρίς κείμενο δελτίου στο σώμα, σε συνημμένο ή στο linked_article, οπότε δεν υπάρχει κείμενο για ανέβασμα."
-  },
   "<CA+r1L8ZppnGm6kEB5OpXj+iOwDj-kLpVkz6=p8+gq9mi+u9jXQ@mail.gmail.com>": {
    "seen": "2026-12-02T13:46:38.707869+00:00",
    "skip": "Το email περιέχει μόνο σύνδεσμο προς το άρθρο στο site του αποστολέα, χωρίς κείμενο δελτίου στο σώμα, σε συνημμένο ή στο linked_article. Δεν υπάρχει κείμενο για να ανεβεί."
-  },
-  "<CA+r1L8ZrZ=khw85=JSEcG6pAArnRA15foSeu3m_gb8ZTwR12Eg@mail.gmail.com>": {
-   "seen": "2026-11-15T20:32:08.557687+00:00",
-   "skip": "Το email περιέχει μόνο σύνδεσμο προς το άρθρο στο danaoi.gr, χωρίς κείμενο δελτίου στο σώμα, σε συνημμένο ή στο linked_article, οπότε δεν υπάρχει κείμενο να ανέβει."
   },
   "<CA+r1L8Zxa8iSqt2s_sRn_hGTnN-mrKnCbehfYJyHyLAxfEdh=w@mail.gmail.com>": {
    "seen": "2026-11-16T17:22:02.120133+00:00",
@@ -227,6 +223,13 @@
     74886
    ],
    "seen": "2026-12-12T05:45:07.683632+00:00",
+   "title": "Γ.Σ. Σοφάδων ΒΙΚΟΣ COLA - Δελτίο Τύπου"
+  },
+  "<CAN2Nxh0rTV124FVkK5dq6YqnkdJi3J8NR81XYJJXd8kb=DwY+A@mail.gmail.com>": {
+   "posts": [
+    75806
+   ],
+   "seen": "2026-12-16T06:27:12.380664+00:00",
    "title": "Γ.Σ. Σοφάδων ΒΙΚΟΣ COLA - Δελτίο Τύπου"
   },
   "<CAN2Nxh19NF=n9MzZ_fRdVf3qZV54nnPyrxxyEs_MNUzxw661Ng@mail.gmail.com>": {
@@ -296,6 +299,10 @@
    "seen": "2026-11-30T23:38:38.903023+00:00",
    "title": "EB Press Release: Yahoo Sports Network Becomes U.S. Home for EuroLeague"
   },
+  "<f10a39f50be4400c4270128281b1365f@swift.generated>": {
+   "seen": "2026-12-16T06:26:38.234940+00:00",
+   "skip": "Το email είναι μόνο σύνδεσμος για κατέβασμα υλικού (Game Kits του BKT EuroCup, 10ος γύρος) χωρίς κείμενο είδησης· το υπόλοιπο είναι το τυποποιημένο κείμενο παρουσίασης του αποστολέα."
+  },
   "<f6e73dc9e068a0f5f8e273a9a37f68f1@swift.generated>": {
    "seen": "2026-11-27T13:43:24.417956+00:00",
    "skip": "old"
@@ -303,6 +310,10 @@
   "<fccd3189cd02c7ebec4586415b1e2939@swift.generated>": {
    "seen": "2026-12-08T04:56:36.372094+00:00",
    "skip": "Το email είναι μόνο σύνδεσμος για κατέβασμα υλικού (Game Kits Αγωνιστικής 16) χωρίς είδηση ή κείμενο δελτίου."
+  },
+  "<ff92c52b287643f54b511d941eaeca64@swift.generated>": {
+   "seen": "2026-12-16T06:26:35.983869+00:00",
+   "skip": "old"
   }
  }
 }
