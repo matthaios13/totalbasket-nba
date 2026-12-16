@@ -421,6 +421,34 @@
   "https://www.trifillakia.gr/mpasket/article/25991/i-vathmologia-tis-euroleague-meta-ti-niki-toy-olympiakoy-sto-parisi": {
    "seen": "2026-12-16T06:26:25.086707+00:00",
    "skip": "old"
+  },
+  "https://www.trifillakia.gr/mpasket/article/25993/apenanti-ston-erythro-astera-me-tin-epeteiaki-fanela-o-panathinaikos": {
+   "seen": "2026-12-16T23:31:20.156716+00:00",
+   "skip": "old"
+  },
+  "https://www.trifillakia.gr/mpasket/article/25997/simera-stin-tileorasi-i-epeteiaki-ekdilosi-1996-beginning-legacy": {
+   "seen": "2026-12-16T23:31:20.156735+00:00",
+   "skip": "old"
+  },
+  "https://www.trifillakia.gr/mpasket/article/26006/me-tin-epeteiaki-fanela-o-panathinaikos-apenanti-ston-erythro-astera": {
+   "seen": "2026-12-16T23:31:20.156731+00:00",
+   "skip": "old"
+  },
+  "https://www.trifillakia.gr/mpasket/article/26017/injury-report-euroleague-oi-apoysies-sta-tria-mats-poy-kleinoyn-tin-17i": {
+   "seen": "2026-12-16T23:31:20.157774+00:00",
+   "skip": "duplicate"
+  },
+  "https://www.trifillakia.gr/mpasket/article/26022/olympiakos-gia-panathinaiko-ta-logia-ehoyn-sterepsei-meta-tis-nees-kataggelies": {
+   "seen": "2026-12-16T23:31:20.158506+00:00",
+   "skip": "duplicate"
+  },
+  "https://www.trifillakia.gr/mpasket/article/26029/i-vathmologia-tis-euroleague-meta-tin-itta-toy-panathinaikoy-apo-ton-erythro": {
+   "seen": "2026-12-16T23:31:20.159534+00:00",
+   "skip": "duplicate"
+  },
+  "https://www.trifillakia.gr/mpasket/article/26030/panathinaikos-erythros-asteras-91-103-o-tzooyns-skotose-to-oaka": {
+   "seen": "2026-12-16T23:31:20.159070+00:00",
+   "skip": "duplicate"
   }
  }
 }
