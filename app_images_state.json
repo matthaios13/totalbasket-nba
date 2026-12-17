@@ -4,106 +4,6 @@
    "at": "2026-12-15T17:11:28.860205+00:00",
    "pick": null
   },
-  "bala24:94564": {
-   "at": "2026-12-10T07:11:20.688046+00:00",
-   "pick": "Agios Nikolaos F.C."
-  },
-  "bala24:94608": {
-   "at": "2026-12-10T07:13:45.588513+00:00",
-   "pick": "PAOK FC"
-  },
-  "bala24:94635": {
-   "at": "2026-12-10T07:13:53.140897+00:00",
-   "pick": null
-  },
-  "bala24:94637": {
-   "at": "2026-12-10T07:14:14.382297+00:00",
-   "pick": "Olympiacos F.C."
-  },
-  "bala24:94642": {
-   "at": "2026-12-10T07:14:05.413458+00:00",
-   "pick": "Panathinaikos F.C."
-  },
-  "bala24:94644": {
-   "at": "2026-12-10T07:13:59.438346+00:00",
-   "pick": "face"
-  },
-  "bala24:94649": {
-   "at": "2026-12-10T07:13:36.310562+00:00",
-   "pick": "face"
-  },
-  "bala24:94650": {
-   "at": "2026-12-10T07:13:41.606349+00:00",
-   "pick": null
-  },
-  "bala24:94656": {
-   "at": "2026-12-10T07:12:54.043716+00:00",
-   "pick": "AEK Athens F.C."
-  },
-  "bala24:94658": {
-   "at": "2026-12-10T07:13:32.080066+00:00",
-   "pick": "OFI Crete F.C."
-  },
-  "bala24:94660": {
-   "at": "2026-12-10T07:13:14.900746+00:00",
-   "pick": "Shakhtar Donetsk"
-  },
-  "bala24:94662": {
-   "at": "2026-12-10T07:13:26.150319+00:00",
-   "pick": "Arsenal F.C."
-  },
-  "bala24:94666": {
-   "at": "2026-12-10T07:13:06.422032+00:00",
-   "pick": "face"
-  },
-  "bala24:94672": {
-   "at": "2026-12-10T07:13:01.179486+00:00",
-   "pick": "face"
-  },
-  "bala24:94677": {
-   "at": "2026-12-10T07:12:48.270642+00:00",
-   "pick": "Aris Thessaloniki F.C."
-  },
-  "bala24:94686": {
-   "at": "2026-12-10T07:12:41.984127+00:00",
-   "pick": "face"
-  },
-  "bala24:94687": {
-   "at": "2026-12-10T07:12:36.802704+00:00",
-   "pick": "FC Porto"
-  },
-  "bala24:94692": {
-   "at": "2026-12-10T07:12:27.140325+00:00",
-   "pick": "RC Lens"
-  },
-  "bala24:94694": {
-   "at": "2026-12-10T07:12:19.352422+00:00",
-   "pick": "AEK Athens F.C."
-  },
-  "bala24:94695": {
-   "at": "2026-12-10T07:11:43.348692+00:00",
-   "pick": "face"
-  },
-  "bala24:94697": {
-   "at": "2026-12-10T07:12:01.694417+00:00",
-   "pick": "Athletic Club"
-  },
-  "bala24:94698": {
-   "at": "2026-12-10T07:11:51.291713+00:00",
-   "pick": "face"
-  },
-  "bala24:94706": {
-   "at": "2026-12-10T07:11:35.554627+00:00",
-   "pick": "face"
-  },
-  "bala24:94719": {
-   "at": "2026-12-10T07:11:27.694145+00:00",
-   "pick": "Real Madrid CF"
-  },
-  "bala24:94727": {
-   "at": "2026-12-10T07:11:07.110964+00:00",
-   "pick": "FC Steaua București"
-  },
   "bala24:94901": {
    "at": "2026-12-11T00:49:15.968888+00:00",
    "pick": "Panathinaikos F.C."
@@ -896,81 +796,105 @@
    "at": "2026-12-16T08:12:47.200447+00:00",
    "pick": "Arsenal F.C."
   },
-  "totalbasket:74295": {
-   "at": "2026-12-10T07:10:59.313167+00:00",
-   "pick": "face"
-  },
-  "totalbasket:74297": {
-   "at": "2026-12-10T07:10:52.273079+00:00",
+  "bala24:96220": {
+   "at": "2026-12-17T07:54:58.712344+00:00",
    "pick": null
   },
-  "totalbasket:74299": {
-   "at": "2026-12-10T07:10:44.920158+00:00",
-   "pick": "Promitheas Patras B.C."
-  },
-  "totalbasket:74301": {
-   "at": "2026-12-10T07:10:39.657911+00:00",
+  "bala24:96222": {
+   "at": "2026-12-17T07:54:55.802619+00:00",
    "pick": null
   },
-  "totalbasket:74320": {
-   "at": "2026-12-10T07:10:34.617091+00:00",
+  "bala24:96227": {
+   "at": "2026-12-17T07:54:45.018188+00:00",
+   "pick": "Atromitos F.C."
+  },
+  "bala24:96231": {
+   "at": "2026-12-17T07:54:34.145057+00:00",
+   "pick": "Panathinaikos F.C."
+  },
+  "bala24:96235": {
+   "at": "2026-12-17T07:54:22.128214+00:00",
+   "pick": "face"
+  },
+  "bala24:96240": {
+   "at": "2026-12-17T07:54:12.824437+00:00",
+   "pick": "Olympiacos B.C."
+  },
+  "bala24:96243": {
+   "at": "2026-12-17T07:54:02.308023+00:00",
+   "pick": "OFI Crete F.C."
+  },
+  "bala24:96249": {
+   "at": "2026-12-17T07:53:51.533767+00:00",
+   "pick": "face"
+  },
+  "bala24:96253": {
+   "at": "2026-12-17T07:53:38.126366+00:00",
+   "pick": "AEK Athens F.C."
+  },
+  "bala24:96257": {
+   "at": "2026-12-17T07:53:27.122158+00:00",
+   "pick": "AEK Athens F.C."
+  },
+  "bala24:96262": {
+   "at": "2026-12-17T07:53:15.537756+00:00",
+   "pick": "AEK Athens F.C."
+  },
+  "bala24:96266": {
+   "at": "2026-12-17T07:53:00.085311+00:00",
+   "pick": "face"
+  },
+  "bala24:96270": {
+   "at": "2026-12-17T07:52:48.680671+00:00",
+   "pick": "AEK Athens F.C."
+  },
+  "bala24:96275": {
+   "at": "2026-12-17T07:52:35.198149+00:00",
+   "pick": "AEK Athens F.C."
+  },
+  "bala24:96277": {
+   "at": "2026-12-17T07:52:31.717449+00:00",
    "pick": null
   },
-  "totalbasket:74322": {
-   "at": "2026-12-10T07:10:29.172883+00:00",
-   "pick": "Aris B.C."
+  "bala24:96281": {
+   "at": "2026-12-17T07:52:26.039529+00:00",
+   "pick": "AEK Athens F.C."
   },
-  "totalbasket:74331": {
-   "at": "2026-12-10T07:10:21.840323+00:00",
-   "pick": "AEK B.C."
+  "bala24:96284": {
+   "at": "2026-12-17T07:52:13.482284+00:00",
+   "pick": "Panathinaikos F.C."
   },
-  "totalbasket:74341": {
-   "at": "2026-12-10T07:10:10.747261+00:00",
-   "pick": "Kolossos Rhodes B.C."
+  "bala24:96287": {
+   "at": "2026-12-17T07:51:56.497688+00:00",
+   "pick": "Sporting CP"
   },
-  "totalbasket:74343": {
-   "at": "2026-12-10T07:10:05.041995+00:00",
+  "bala24:96289": {
+   "at": "2026-12-17T07:51:46.085722+00:00",
+   "pick": "Sporting CP"
+  },
+  "bala24:96292": {
+   "at": "2026-12-17T07:51:36.117425+00:00",
+   "pick": "Liverpool FC"
+  },
+  "bala24:96297": {
+   "at": "2026-12-17T07:51:15.772219+00:00",
+   "pick": "AEK Athens F.C."
+  },
+  "bala24:96301": {
+   "at": "2026-12-17T07:51:12.584007+00:00",
    "pick": null
   },
-  "totalbasket:74347": {
-   "at": "2026-12-10T07:09:56.916387+00:00",
-   "pick": "face"
+  "bala24:96305": {
+   "at": "2026-12-17T07:50:57.232272+00:00",
+   "pick": "Panathinaikos F.C."
   },
-  "totalbasket:74349": {
-   "at": "2026-12-10T07:09:51.392858+00:00",
-   "pick": "PAOK B.C."
+  "bala24:96308": {
+   "at": "2026-12-17T07:50:51.800730+00:00",
+   "pick": null
   },
-  "totalbasket:74353": {
-   "at": "2026-12-10T07:09:46.198481+00:00",
-   "pick": "Aris B.C."
-  },
-  "totalbasket:74356": {
-   "at": "2026-12-10T07:09:41.307544+00:00",
-   "pick": "AEK B.C."
-  },
-  "totalbasket:74358": {
-   "at": "2026-12-10T07:09:31.746278+00:00",
-   "pick": "face"
-  },
-  "totalbasket:74361": {
-   "at": "2026-12-10T07:09:24.909772+00:00",
-   "pick": "Aris B.C."
-  },
-  "totalbasket:74367": {
-   "at": "2026-12-10T07:09:18.356995+00:00",
-   "pick": "face"
-  },
-  "totalbasket:74370": {
-   "at": "2026-12-10T07:09:11.780297+00:00",
-   "pick": "face"
-  },
-  "totalbasket:74375": {
-   "at": "2026-12-10T07:09:07.908783+00:00",
-   "pick": "face"
-  },
-  "totalbasket:74380": {
-   "at": "2026-12-10T07:08:58.980267+00:00",
-   "pick": "BC Rytas"
+  "bala24:96311": {
+   "at": "2026-12-17T07:50:37.777431+00:00",
+   "pick": "Olympiacos F.C."
   },
   "totalbasket:74470": {
    "at": "2026-12-11T00:47:01.808469+00:00",
@@ -1795,6 +1719,106 @@
   "totalbasket:75806": {
    "at": "2026-12-16T08:10:24.363297+00:00",
    "pick": null
+  },
+  "totalbasket:75955": {
+   "at": "2026-12-17T07:50:30.829769+00:00",
+   "pick": "face"
+  },
+  "totalbasket:75958": {
+   "at": "2026-12-17T07:50:27.175288+00:00",
+   "pick": "Panathinaikos B.C."
+  },
+  "totalbasket:75960": {
+   "at": "2026-12-17T07:50:23.017531+00:00",
+   "pick": null
+  },
+  "totalbasket:75962": {
+   "at": "2026-12-17T07:50:18.414046+00:00",
+   "pick": "face"
+  },
+  "totalbasket:75964": {
+   "at": "2026-12-17T07:50:13.812422+00:00",
+   "pick": null
+  },
+  "totalbasket:75966": {
+   "at": "2026-12-17T07:50:08.589218+00:00",
+   "pick": "face"
+  },
+  "totalbasket:75968": {
+   "at": "2026-12-17T07:50:04.198115+00:00",
+   "pick": "face"
+  },
+  "totalbasket:75985": {
+   "at": "2026-12-17T07:49:58.886489+00:00",
+   "pick": null
+  },
+  "totalbasket:75988": {
+   "at": "2026-12-17T07:49:55.107084+00:00",
+   "pick": "Panathinaikos B.C."
+  },
+  "totalbasket:75990": {
+   "at": "2026-12-17T07:49:49.597702+00:00",
+   "pick": "face"
+  },
+  "totalbasket:75995": {
+   "at": "2026-12-17T07:49:46.659272+00:00",
+   "pick": "face"
+  },
+  "totalbasket:75997": {
+   "at": "2026-12-17T07:49:43.718381+00:00",
+   "pick": "Panathinaikos B.C."
+  },
+  "totalbasket:76000": {
+   "at": "2026-12-17T07:49:39.299848+00:00",
+   "pick": "face"
+  },
+  "totalbasket:76007": {
+   "at": "2026-12-17T07:49:35.078275+00:00",
+   "pick": null
+  },
+  "totalbasket:76020": {
+   "at": "2026-12-17T07:49:28.248392+00:00",
+   "pick": "face"
+  },
+  "totalbasket:76022": {
+   "at": "2026-12-17T07:49:23.179322+00:00",
+   "pick": "face"
+  },
+  "totalbasket:76024": {
+   "at": "2026-12-17T07:49:17.640705+00:00",
+   "pick": "face"
+  },
+  "totalbasket:76026": {
+   "at": "2026-12-17T07:49:12.790273+00:00",
+   "pick": "Real Madrid CF"
+  },
+  "totalbasket:76028": {
+   "at": "2026-12-17T07:49:07.848791+00:00",
+   "pick": "Panathinaikos B.C."
+  },
+  "totalbasket:76031": {
+   "at": "2026-12-17T07:49:02.312061+00:00",
+   "pick": "face"
+  },
+  "totalbasket:76048": {
+   "at": "2026-12-17T07:48:59.572111+00:00",
+   "pick": "face"
+  },
+  "totalbasket:76050": {
+   "at": "2026-12-17T07:48:56.859595+00:00",
+   "pick": null
+  },
+  "totalbasket:76057": {
+   "at": "2026-12-17T07:48:52.826359+00:00",
+   "pick": "face"
+  },
+  "totalbasket:76059": {
+   "at": "2026-12-17T07:48:48.746365+00:00",
+   "pick": "face"
+  },
+  "totalbasket:76060": {
+   "at": "2026-12-17T07:48:43.282768+00:00",
+   "pick": "face"
   }
  },
  "media": {
@@ -2364,6 +2388,7 @@
   "totalbasket:totalbasket-c-promitheas-patras-b-c-v2.jpg": 68206,
   "totalbasket:totalbasket-c-proteas-voula-b-c-v2.jpg": 71422,
   "totalbasket:totalbasket-c-real-madrid-baloncesto-v2.jpg": 68209,
+  "totalbasket:totalbasket-c-real-madrid-cf-v2.jpg": 76066,
   "totalbasket:totalbasket-c-reyer-venezia-v2.jpg": 68215,
   "totalbasket:totalbasket-c-saski-baskonia-v2.jpg": 68214,
   "totalbasket:totalbasket-c-toronto-raptors-v2.jpg": 73811,
@@ -2428,7 +2453,9 @@
   "totalbasket:totalbasket-p-elijah-bryant.jpg": 72822,
   "totalbasket:totalbasket-p-elijah-childs.jpg": 75812,
   "totalbasket:totalbasket-p-ergin-ataman.jpg": 71722,
+  "totalbasket:totalbasket-p-erik-spoelstra.jpg": 76062,
   "totalbasket:totalbasket-p-evan-fournier.jpg": 69620,
+  "totalbasket:totalbasket-p-evan-mobley.jpg": 76072,
   "totalbasket:totalbasket-p-facundo-campazzo.jpg": 68071,
   "totalbasket:totalbasket-p-filip-petrusev.jpg": 69457,
   "totalbasket:totalbasket-p-frank-bartley.jpg": 70448,
@@ -2463,6 +2490,7 @@
   "totalbasket:totalbasket-p-justin-robinson-basketball-born-1995.jpg": 69993,
   "totalbasket:totalbasket-p-jusuf-nurkic.jpg": 71800,
   "totalbasket:totalbasket-p-keenan-evans.jpg": 73700,
+  "totalbasket:totalbasket-p-kelly-oubre-jr.jpg": 76070,
   "totalbasket:totalbasket-p-kendrick-nunn.jpg": 68275,
   "totalbasket:totalbasket-p-kenneth-faried.jpg": 68496,
   "totalbasket:totalbasket-p-kevarrius-hayes.jpg": 75816,
@@ -2511,6 +2539,7 @@
   "totalbasket:totalbasket-p-nikos-rogkavopoulos.jpg": 69677,
   "totalbasket:totalbasket-p-ognjen-dobric.jpg": 75635,
   "totalbasket:totalbasket-p-omer-kutluay.jpg": 75645,
+  "totalbasket:totalbasket-p-omer-yurtseven.jpg": 76068,
   "totalbasket:totalbasket-p-omiros-netzipoglou.jpg": 73287,
   "totalbasket:totalbasket-p-onuralp-bitim.jpg": 68856,
   "totalbasket:totalbasket-p-pablo-laso.jpg": 71487,
