@@ -4,18 +4,6 @@
    "seen": "2026-12-16T06:26:25.086704+00:00",
    "skip": "old"
   },
-  "https://www.trifillakia.gr/mpasket/article/25518/oyte-eisitirio-gia-to-ntermpi-sold-out-to-panathinaikos-olympiakos": {
-   "seen": "2026-12-03T16:27:16.447055+00:00",
-   "skip": "old"
-  },
-  "https://www.trifillakia.gr/mpasket/article/25538/nea-dikastiki-niki-gia-ton-panathinaiko-epistrefoyn-sto-trifylli-peripoy": {
-   "seen": "2026-12-03T16:27:16.447841+00:00",
-   "skip": "duplicate"
-  },
-  "https://www.trifillakia.gr/mpasket/article/25542/me-kalaitzaki-kai-sloyka-stin-konstantinoypoli-o-panathinaikos": {
-   "seen": "2026-12-03T16:27:16.448097+00:00",
-   "skip": "duplicate"
-  },
   "https://www.trifillakia.gr/mpasket/article/25544/gkrant-den-yparhei-pagida-prin-apo-ti-mpesiktas": {
    "seen": "2026-12-04T08:59:30.870793+00:00",
    "skip": "old"
@@ -484,6 +472,14 @@
   },
   "https://www.trifillakia.gr/mpasket/article/26042/oi-diaitites-sta-olympiakos-partizan-kai-mpagern-panathinaikos": {
    "seen": "2026-12-17T10:25:59.302336+00:00",
+   "skip": "duplicate"
+  },
+  "https://www.trifillakia.gr/mpasket/article/26046/prostima-apo-tin-euroleague-se-panathinaiko-kai-olympiako-gia-yvristika": {
+   "seen": "2026-12-17T16:52:26.948967+00:00",
+   "skip": "old"
+  },
+  "https://www.trifillakia.gr/mpasket/article/26048/panathinaikos-horis-heiz-nteivis-sto-monaho-amfivolos-o-fransisko": {
+   "seen": "2026-12-17T16:52:26.949382+00:00",
    "skip": "duplicate"
   }
  }
