@@ -4,14 +4,6 @@
    "seen": "2026-12-16T06:26:25.086704+00:00",
    "skip": "old"
   },
-  "https://www.trifillakia.gr/mpasket/article/25560/euroleague-pote-oloklironontai-oi-metagrafes-ta-dyo-deadlines": {
-   "seen": "2026-12-04T17:52:19.523520+00:00",
-   "skip": "old"
-  },
-  "https://www.trifillakia.gr/mpasket/article/25569/ektos-12adas-o-kalaitzakis-stin-konstantinoypoli": {
-   "seen": "2026-12-04T17:52:19.523831+00:00",
-   "skip": "duplicate"
-  },
   "https://www.trifillakia.gr/mpasket/article/25577/o-giatros-toy-panathinaikoy-poy-edose-aera-ston-mpirsen": {
    "seen": "2026-12-05T00:50:27.728493+00:00",
    "skip": "duplicate"
@@ -512,6 +504,30 @@
   },
   "https://www.trifillakia.gr/mpasket/article/26099/sto-monaho-apo-hthes-o-fransisko-etoimos-gia-to-mats-me-tin-mpagern": {
    "seen": "2026-12-18T17:50:27.035243+00:00",
+   "skip": "duplicate"
+  },
+  "https://www.trifillakia.gr/mpasket/article/26104/ekloges-eok-katigoria-gia-dorodokia-se-ypopsifio-proedro-trehoyn-oi-exelixeis": {
+   "seen": "2026-12-18T21:50:07.358294+00:00",
+   "skip": "duplicate"
+  },
+  "https://www.trifillakia.gr/mpasket/article/26105/prasinizei-to-sap-garden-dynamiko-paron-ton-opadon-toy-panathinaikoy-sto": {
+   "seen": "2026-12-18T21:50:10.888469+00:00",
+   "skip": "Το θέμα καλύπτεται ήδη από το άρθρο «Το SAP Garden έγινε ΟΑΚΑ: «Χόρτο μαγικό» με 5.000 πράσινους στο Μόναχο», που αφορά την παρουσία των οπαδών του Παναθηναϊκού στο Μόναχο. Υπάρχει επίσης και το τελικ"
+  },
+  "https://www.trifillakia.gr/mpasket/article/26106/kae-olympiakos-gia-giannakopoylo-anavoli-mehri-ton-septemvrio-toy-2027-itan": {
+   "seen": "2026-12-18T21:50:07.357697+00:00",
+   "skip": "duplicate"
+  },
+  "https://www.trifillakia.gr/mpasket/article/26108/omprantovits-na-moirastoyme-ti-mpala-kai-na-meiosoyme-ta-lathi": {
+   "seen": "2026-12-18T21:50:10.888936+00:00",
+   "skip": "duplicate"
+  },
+  "https://www.trifillakia.gr/mpasket/article/26109/to-sap-garden-egine-oaka-horto-magiko-me-5000-prasinoys-sto-monaho": {
+   "seen": "2026-12-18T21:50:10.889115+00:00",
+   "skip": "duplicate"
+  },
+  "https://www.trifillakia.gr/mpasket/article/26110/mpagern-panathinaikos-70-85-i-triara-ekane-ti-diafora-sto-finale": {
+   "seen": "2026-12-18T21:50:10.889047+00:00",
    "skip": "duplicate"
   }
  }
