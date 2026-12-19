@@ -1072,6 +1072,22 @@
    "at": "2026-12-18T18:33:02.148843+00:00",
    "pick": "face"
   },
+  "bala24:96564": {
+   "at": "2026-12-19T07:02:51.817703+00:00",
+   "pick": "PAOK FC"
+  },
+  "bala24:96565": {
+   "at": "2026-12-19T07:02:47.156174+00:00",
+   "pick": null
+  },
+  "bala24:96566": {
+   "at": "2026-12-19T07:02:43.299299+00:00",
+   "pick": null
+  },
+  "bala24:96568": {
+   "at": "2026-12-19T07:02:32.735603+00:00",
+   "pick": "face"
+  },
   "bala24:96571": {
    "at": "2026-12-18T18:32:55.998459+00:00",
    "pick": null
@@ -1187,6 +1203,22 @@
   "bala24:96693": {
    "at": "2026-12-19T01:44:53.466809+00:00",
    "pick": "face"
+  },
+  "bala24:96702": {
+   "at": "2026-12-19T07:03:03.072201+00:00",
+   "pick": null
+  },
+  "bala24:96704": {
+   "at": "2026-12-19T07:03:08.474968+00:00",
+   "pick": null
+  },
+  "bala24:96707": {
+   "at": "2026-12-19T07:03:06.404577+00:00",
+   "pick": null
+  },
+  "bala24:96710": {
+   "at": "2026-12-19T07:03:04.686487+00:00",
+   "pick": null
   },
   "totalbasket:74808": {
    "at": "2026-12-12T08:31:27.114464+00:00",
@@ -2439,6 +2471,30 @@
   "totalbasket:76566": {
    "at": "2026-12-19T01:43:38.876436+00:00",
    "pick": "face"
+  },
+  "totalbasket:76581": {
+   "at": "2026-12-19T07:02:24.452392+00:00",
+   "pick": "face"
+  },
+  "totalbasket:76583": {
+   "at": "2026-12-19T07:02:20.587418+00:00",
+   "pick": "face"
+  },
+  "totalbasket:76597": {
+   "at": "2026-12-19T07:02:15.449298+00:00",
+   "pick": "Olympiacos B.C."
+  },
+  "totalbasket:76618": {
+   "at": "2026-12-19T07:02:10.655181+00:00",
+   "pick": "face"
+  },
+  "totalbasket:76620": {
+   "at": "2026-12-19T07:02:03.784109+00:00",
+   "pick": "face"
+  },
+  "totalbasket:76622": {
+   "at": "2026-12-19T07:01:59.694534+00:00",
+   "pick": "face"
   }
  },
  "media": {
@@ -3035,6 +3091,7 @@
   "totalbasket:totalbasket-c-virtus-roma-v2.jpg": 72353,
   "totalbasket:totalbasket-c-zalgiris-kaunas-v2.jpg": 69320,
   "totalbasket:totalbasket-p-adam-mokoka.jpg": 73235,
+  "totalbasket:totalbasket-p-ajay-mitchell.jpg": 76632,
   "totalbasket:totalbasket-p-alberto-abalde.jpg": 71849,
   "totalbasket:totalbasket-p-alex-mumbru.jpg": 70682,
   "totalbasket:totalbasket-p-alexandros-nikolaidis.jpg": 76452,
