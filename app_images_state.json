@@ -2287,6 +2287,102 @@
   "totalbasket:76622": {
    "at": "2026-12-19T07:01:59.694534+00:00",
    "pick": "face"
+  },
+  "totalbasket:76637": {
+   "at": "2026-12-19T17:58:42.028942+00:00",
+   "pick": "Oklahoma City Thunder"
+  },
+  "totalbasket:76638": {
+   "at": "2026-12-19T17:58:36.020817+00:00",
+   "pick": "face"
+  },
+  "totalbasket:76640": {
+   "at": "2026-12-19T17:58:31.348235+00:00",
+   "pick": "face"
+  },
+  "totalbasket:76645": {
+   "at": "2026-12-19T17:58:26.373396+00:00",
+   "pick": "face"
+  },
+  "totalbasket:76648": {
+   "at": "2026-12-19T17:58:21.646249+00:00",
+   "pick": null
+  },
+  "totalbasket:76653": {
+   "at": "2026-12-19T17:58:16.473865+00:00",
+   "pick": null
+  },
+  "totalbasket:76655": {
+   "at": "2026-12-19T17:58:10.975865+00:00",
+   "pick": "face"
+  },
+  "totalbasket:76657": {
+   "at": "2026-12-19T17:58:07.643182+00:00",
+   "pick": null
+  },
+  "totalbasket:76661": {
+   "at": "2026-12-19T17:58:02.953481+00:00",
+   "pick": "face"
+  },
+  "totalbasket:76663": {
+   "at": "2026-12-19T17:57:57.044149+00:00",
+   "pick": "face"
+  },
+  "totalbasket:76665": {
+   "at": "2026-12-19T17:57:53.150980+00:00",
+   "pick": "face"
+  },
+  "totalbasket:76670": {
+   "at": "2026-12-19T17:57:47.507600+00:00",
+   "pick": "face"
+  },
+  "totalbasket:76672": {
+   "at": "2026-12-19T17:57:42.183450+00:00",
+   "pick": "Aris B.C."
+  },
+  "totalbasket:76674": {
+   "at": "2026-12-19T17:57:35.130179+00:00",
+   "pick": "Doxa Lefkada B.C."
+  },
+  "totalbasket:76675": {
+   "at": "2026-12-19T17:57:25.744439+00:00",
+   "pick": "face"
+  },
+  "totalbasket:76678": {
+   "at": "2026-12-19T17:57:21.470207+00:00",
+   "pick": "Peristeri B.C."
+  },
+  "totalbasket:76680": {
+   "at": "2026-12-19T17:57:15.088817+00:00",
+   "pick": "face"
+  },
+  "totalbasket:76682": {
+   "at": "2026-12-19T17:57:10.393026+00:00",
+   "pick": "Panathinaikos B.C."
+  },
+  "totalbasket:76684": {
+   "at": "2026-12-19T17:57:05.001160+00:00",
+   "pick": "AEK B.C."
+  },
+  "totalbasket:76686": {
+   "at": "2026-12-19T17:56:59.610936+00:00",
+   "pick": null
+  },
+  "totalbasket:76691": {
+   "at": "2026-12-19T17:56:55.898271+00:00",
+   "pick": null
+  },
+  "totalbasket:76693": {
+   "at": "2026-12-19T17:56:52.714423+00:00",
+   "pick": null
+  },
+  "totalbasket:76695": {
+   "at": "2026-12-19T17:56:46.826883+00:00",
+   "pick": "Aris B.C."
+  },
+  "totalbasket:76696": {
+   "at": "2026-12-19T17:56:42.416944+00:00",
+   "pick": null
   }
  },
  "media": {
@@ -2950,6 +3046,7 @@
   "totalbasket:totalbasket-p-giannis-antetokounmpo.jpg": 68408,
   "totalbasket:totalbasket-p-giannoulis-larentzakis.jpg": 75055,
   "totalbasket:totalbasket-p-giuseppe-poeta.jpg": 68513,
+  "totalbasket:totalbasket-p-glynn-watson.jpg": 76704,
   "totalbasket:totalbasket-p-ibon-navarro.jpg": 68203,
   "totalbasket:totalbasket-p-isaac-bonga.jpg": 74902,
   "totalbasket:totalbasket-p-jabari-parker.jpg": 68200,
@@ -3055,6 +3152,7 @@
   "totalbasket:totalbasket-p-stephen-curry.jpg": 69319,
   "totalbasket:totalbasket-p-steve-kerr.jpg": 71486,
   "totalbasket:totalbasket-p-sylvain-francisco.jpg": 69775,
+  "totalbasket:totalbasket-p-t-j-warren.jpg": 76707,
   "totalbasket:totalbasket-p-thanasis-antetokounmpo.jpg": 72048,
   "totalbasket:totalbasket-p-theo-maledon.jpg": 75648,
   "totalbasket:totalbasket-p-thomas-walkup.jpg": 69942,
@@ -3073,6 +3171,7 @@
   "totalbasket:totalbasket-p-wendell-moore-jr.jpg": 75815,
   "totalbasket:totalbasket-p-will-clyburn.jpg": 72997,
   "totalbasket:totalbasket-p-yam-madar.jpg": 69944,
+  "totalbasket:totalbasket-p-yves-missi.jpg": 76701,
   "totalbasket:totalbasket-p-zach-leday.jpg": 74598,
   "totalbasket:totalbasket-p-zeljko-obradovic.jpg": 68220,
   "totalbasket:totalbasket-p-zoran-lukic.jpg": 75314
