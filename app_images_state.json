@@ -1184,6 +1184,10 @@
    "at": "2026-12-18T22:30:32.972352+00:00",
    "pick": null
   },
+  "bala24:96693": {
+   "at": "2026-12-19T01:44:53.466809+00:00",
+   "pick": "face"
+  },
   "totalbasket:74808": {
    "at": "2026-12-12T08:31:27.114464+00:00",
    "pick": "face"
@@ -2383,6 +2387,58 @@
   "totalbasket:76523": {
    "at": "2026-12-18T22:28:53.440930+00:00",
    "pick": "face"
+  },
+  "totalbasket:76537": {
+   "at": "2026-12-19T01:44:45.646835+00:00",
+   "pick": "face"
+  },
+  "totalbasket:76541": {
+   "at": "2026-12-19T01:44:41.436217+00:00",
+   "pick": "Olympiacos B.C."
+  },
+  "totalbasket:76543": {
+   "at": "2026-12-19T01:44:36.144744+00:00",
+   "pick": "Panathinaikos BC"
+  },
+  "totalbasket:76546": {
+   "at": "2026-12-19T01:44:30.554346+00:00",
+   "pick": "Panathinaikos B.C."
+  },
+  "totalbasket:76548": {
+   "at": "2026-12-19T01:44:24.510013+00:00",
+   "pick": "Olympiacos B.C."
+  },
+  "totalbasket:76550": {
+   "at": "2026-12-19T01:44:20.567125+00:00",
+   "pick": "Olympiacos B.C."
+  },
+  "totalbasket:76552": {
+   "at": "2026-12-19T01:44:15.301068+00:00",
+   "pick": "face"
+  },
+  "totalbasket:76553": {
+   "at": "2026-12-19T01:44:08.224835+00:00",
+   "pick": "face"
+  },
+  "totalbasket:76561": {
+   "at": "2026-12-19T01:44:03.334911+00:00",
+   "pick": null
+  },
+  "totalbasket:76562": {
+   "at": "2026-12-19T01:43:57.785213+00:00",
+   "pick": "face"
+  },
+  "totalbasket:76563": {
+   "at": "2026-12-19T01:43:50.763850+00:00",
+   "pick": "face"
+  },
+  "totalbasket:76564": {
+   "at": "2026-12-19T01:43:46.894280+00:00",
+   "pick": "face"
+  },
+  "totalbasket:76566": {
+   "at": "2026-12-19T01:43:38.876436+00:00",
+   "pick": "face"
   }
  },
  "media": {
@@ -2868,6 +2924,7 @@
   "bala24:bala24-p-tino-kadewere.jpg": 93825,
   "bala24:bala24-p-tolu-arokodare.jpg": 96497,
   "bala24:bala24-p-tom-brady.jpg": 89858,
+  "bala24:bala24-p-tom-cleverley.jpg": 96701,
   "bala24:bala24-p-trey-nyoni.jpg": 87528,
   "bala24:bala24-p-ugurcan-cak-r.jpg": 94624,
   "bala24:bala24-p-vangelis-pavlidis.jpg": 86234,
@@ -3012,6 +3069,7 @@
   "totalbasket:totalbasket-p-dainius-adomaitis.jpg": 75311,
   "totalbasket:totalbasket-p-daniel-theis.jpg": 75643,
   "totalbasket:totalbasket-p-dario-saric.jpg": 73649,
+  "totalbasket:totalbasket-p-davion-mitchell.jpg": 76571,
   "totalbasket:totalbasket-p-day-ron-sharpe.jpg": 75050,
   "totalbasket:totalbasket-p-de-aaron-fox.jpg": 71716,
   "totalbasket:totalbasket-p-demar-derozan.jpg": 68073,
@@ -3094,6 +3152,7 @@
   "totalbasket:totalbasket-p-luka-doncic.jpg": 68731,
   "totalbasket:totalbasket-p-lukas-lekavicius.jpg": 68248,
   "totalbasket:totalbasket-p-magic-johnson.jpg": 71845,
+  "totalbasket:totalbasket-p-marcus-carr.jpg": 76579,
   "totalbasket:totalbasket-p-mariella-fasoula.jpg": 72544,
   "totalbasket:totalbasket-p-mario-hezonja.jpg": 68204,
   "totalbasket:totalbasket-p-marko-guduric.jpg": 74599,
