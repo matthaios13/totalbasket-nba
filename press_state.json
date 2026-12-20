@@ -142,10 +142,6 @@
    "seen": "2026-12-13T09:33:42.587450+00:00",
    "skip": "Το email περιέχει μόνο σύνδεσμο προς το άρθρο της ιστοσελίδας του Δαναού Τρικάλων, χωρίς κείμενο δελτίου στο σώμα, σε συνημμένο ή στο linked_article."
   },
-  "<CA+r1L8YRNK-C98vup+bt6+0bgKKOhV3a-3GhaeKTE8g+rMsmzg@mail.gmail.com>": {
-   "seen": "2026-11-20T16:02:24.008729+00:00",
-   "skip": "Το email περιέχει μόνο έναν σύνδεσμο (https://danaoi.gr/...) χωρίς κείμενο δελτίου στο σώμα, χωρίς συνημμένο και χωρίς linked_article, οπότε δεν υπάρχει κείμενο για να δημοσιευτεί."
-  },
   "<CA+r1L8YVR_UfU8kf3nrxmvz7bk5D0ru7mCgAKGVEPVzQPSJ-aw@mail.gmail.com>": {
    "seen": "2026-12-09T02:03:52.478123+00:00",
    "skip": "Το email περιέχει μόνο έναν σύνδεσμο (URL) προς το δελτίο στο site της ομάδας, χωρίς κείμενο δελτίου στο σώμα, σε συνημμένο ή στο linked_article. Δεν υπάρχει κείμενο για να αναρτηθεί."
@@ -253,13 +249,6 @@
   "<CAN2Nxh3A_qQ+Eh6+pft0GoYBh18HqGMO6A94dPxS0cU1KBx_cA@mail.gmail.com>": {
    "seen": "2026-12-03T16:27:41.610369+00:00",
    "skip": "old"
-  },
-  "<CAN2Nxh3Fxz6pcc3tP6VJWQo3f6Ga3OfWOYmzkeJA-EkR1CkmgQ@mail.gmail.com>": {
-   "posts": [
-    70827
-   ],
-   "seen": "2026-11-20T16:02:19.432387+00:00",
-   "title": "Γ.Σ. Σοφάδων ΒΙΚΟΣ COLA - Δελτίο Τύπου"
   },
   "<bcf7ef194e2d9cb57f2392b19f66f56c@swift.generated>": {
    "posts": [
