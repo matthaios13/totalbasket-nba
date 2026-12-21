@@ -1184,6 +1184,46 @@
    "at": "2026-12-20T23:59:33.933374+00:00",
    "pick": null
   },
+  "bala24:96995": {
+   "at": "2026-12-21T23:20:24.445884+00:00",
+   "pick": null
+  },
+  "bala24:96998": {
+   "at": "2026-12-21T23:20:22.740344+00:00",
+   "pick": null
+  },
+  "bala24:97000": {
+   "at": "2026-12-21T23:20:14.395563+00:00",
+   "pick": "PAOK FC"
+  },
+  "bala24:97004": {
+   "at": "2026-12-21T23:20:01.286730+00:00",
+   "pick": "Arsenal F.C."
+  },
+  "bala24:97007": {
+   "at": "2026-12-21T23:19:50.001878+00:00",
+   "pick": "Sporting CP"
+  },
+  "bala24:97009": {
+   "at": "2026-12-21T23:19:36.889251+00:00",
+   "pick": "Olympiacos F.C."
+  },
+  "bala24:97012": {
+   "at": "2026-12-21T23:19:32.555687+00:00",
+   "pick": null
+  },
+  "bala24:97014": {
+   "at": "2026-12-21T23:19:20.152361+00:00",
+   "pick": "face"
+  },
+  "bala24:97017": {
+   "at": "2026-12-21T23:19:17.200244+00:00",
+   "pick": null
+  },
+  "bala24:97022": {
+   "at": "2026-12-21T23:19:14.880124+00:00",
+   "pick": null
+  },
   "bala24:97026": {
    "at": "2026-12-21T16:24:55.608460+00:00",
    "pick": "Panathinaikos F.C."
@@ -1280,9 +1320,33 @@
    "at": "2026-12-21T16:21:52.996227+00:00",
    "pick": "Panathinaikos F.C."
   },
+  "bala24:97090": {
+   "at": "2026-12-21T23:19:12.582849+00:00",
+   "pick": null
+  },
   "bala24:97091": {
    "at": "2026-12-21T16:21:42.586706+00:00",
    "pick": "Panathinaikos F.C."
+  },
+  "bala24:97098": {
+   "at": "2026-12-21T23:19:10.346864+00:00",
+   "pick": null
+  },
+  "bala24:97101": {
+   "at": "2026-12-21T23:18:58.704362+00:00",
+   "pick": "Volos N.F.C."
+  },
+  "bala24:97104": {
+   "at": "2026-12-21T23:18:55.395421+00:00",
+   "pick": null
+  },
+  "bala24:97108": {
+   "at": "2026-12-21T23:18:52.568278+00:00",
+   "pick": null
+  },
+  "bala24:97110": {
+   "at": "2026-12-21T23:18:49.033504+00:00",
+   "pick": null
   },
   "totalbasket:75375": {
    "at": "2026-12-14T23:38:22.985026+00:00",
@@ -2615,6 +2679,82 @@
   "totalbasket:77234": {
    "at": "2026-12-21T16:19:14.598818+00:00",
    "pick": "face"
+  },
+  "totalbasket:77239": {
+   "at": "2026-12-21T23:18:45.125094+00:00",
+   "pick": "FC Bayern Munich basketball"
+  },
+  "totalbasket:77247": {
+   "at": "2026-12-21T23:18:38.948293+00:00",
+   "pick": null
+  },
+  "totalbasket:77273": {
+   "at": "2026-12-21T23:18:35.841703+00:00",
+   "pick": null
+  },
+  "totalbasket:77278": {
+   "at": "2026-12-21T23:18:30.895250+00:00",
+   "pick": null
+  },
+  "totalbasket:77280": {
+   "at": "2026-12-21T23:18:27.423269+00:00",
+   "pick": "face"
+  },
+  "totalbasket:77281": {
+   "at": "2026-12-21T23:18:19.062396+00:00",
+   "pick": "face"
+  },
+  "totalbasket:77286": {
+   "at": "2026-12-21T23:18:15.661776+00:00",
+   "pick": "own images"
+  },
+  "totalbasket:77292": {
+   "at": "2026-12-21T23:18:15.010043+00:00",
+   "pick": null
+  },
+  "totalbasket:77298": {
+   "at": "2026-12-21T23:18:09.277259+00:00",
+   "pick": "Rostock Seawolves"
+  },
+  "totalbasket:77303": {
+   "at": "2026-12-21T23:18:03.754221+00:00",
+   "pick": "Olympiacos B.C."
+  },
+  "totalbasket:77307": {
+   "at": "2026-12-21T23:17:59.545203+00:00",
+   "pick": "face"
+  },
+  "totalbasket:77310": {
+   "at": "2026-12-21T23:17:51.753260+00:00",
+   "pick": "face"
+  },
+  "totalbasket:77312": {
+   "at": "2026-12-21T23:17:46.657696+00:00",
+   "pick": "face"
+  },
+  "totalbasket:77317": {
+   "at": "2026-12-21T23:17:41.832697+00:00",
+   "pick": "face"
+  },
+  "totalbasket:77322": {
+   "at": "2026-12-21T23:17:37.757630+00:00",
+   "pick": "Olympiacos B.C."
+  },
+  "totalbasket:77325": {
+   "at": "2026-12-21T23:17:30.892750+00:00",
+   "pick": "Panathinaikos B.C."
+  },
+  "totalbasket:77331": {
+   "at": "2026-12-21T23:17:26.872415+00:00",
+   "pick": "Olympiacos B.C."
+  },
+  "totalbasket:77333": {
+   "at": "2026-12-21T23:17:16.786335+00:00",
+   "pick": "AEK B.C."
+  },
+  "totalbasket:77336": {
+   "at": "2026-12-21T23:17:11.961593+00:00",
+   "pick": null
   }
  },
  "media": {
@@ -3074,6 +3214,7 @@
   "bala24:bala24-p-remy-cabella.jpg": 96466,
   "bala24:bala24-p-ricardo-pepi.jpg": 94732,
   "bala24:bala24-p-ricardo-sa-pinto.jpg": 92543,
+  "bala24:bala24-p-riccardo-calafiori.jpg": 97111,
   "bala24:bala24-p-rick-van-drongelen.jpg": 94124,
   "bala24:bala24-p-ridle-baku.jpg": 94472,
   "bala24:bala24-p-rio-ngumoha.jpg": 89080,
@@ -3205,6 +3346,7 @@
   "totalbasket:totalbasket-c-real-madrid-baloncesto-v2.jpg": 68209,
   "totalbasket:totalbasket-c-real-madrid-cf-v2.jpg": 76066,
   "totalbasket:totalbasket-c-reyer-venezia-v2.jpg": 68215,
+  "totalbasket:totalbasket-c-rostock-seawolves-v2.jpg": 77341,
   "totalbasket:totalbasket-c-saski-baskonia-v2.jpg": 68214,
   "totalbasket:totalbasket-c-toronto-raptors-v2.jpg": 73811,
   "totalbasket:totalbasket-c-turk-telekom-b-k-v2.jpg": 73099,
@@ -3267,6 +3409,7 @@
   "totalbasket:totalbasket-p-dragan-sakota.jpg": 68249,
   "totalbasket:totalbasket-p-draymond-green.jpg": 74069,
   "totalbasket:totalbasket-p-duncan-robinson.jpg": 70282,
+  "totalbasket:totalbasket-p-dusan-alimpijevic.jpg": 77339,
   "totalbasket:totalbasket-p-dwight-howard.jpg": 71879,
   "totalbasket:totalbasket-p-dzanan-musa.jpg": 71976,
   "totalbasket:totalbasket-p-eli-ndiaye.jpg": 69941,
