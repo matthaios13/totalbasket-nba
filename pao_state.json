@@ -4,14 +4,6 @@
    "seen": "2026-12-16T06:26:25.086704+00:00",
    "skip": "old"
   },
-  "https://www.trifillakia.gr/mpasket/article/25700/ataman-parameno-filathlos-toy-panathinaikoy-stin-athina-gia-to-aek-galatasarai": {
-   "seen": "2026-12-09T14:39:42.621126+00:00",
-   "skip": "Η είδηση υπάρχει ήδη στο site με τον τίτλο «Αταμάν: «Παραμένω φίλαθλος του Παναθηναϊκού – Είμαι προπονητής της καλύτερης ομάδας στην Ευρώπη»!» (ίδιο θέμα, ίδιες δηλώσεις, χωρίς νέα εξέλιξη)."
-  },
-  "https://www.trifillakia.gr/mpasket/article/25704/mpraoyn-to-karma-gyrnaei-panta-piso-epithesi-se-panathinaiko-kai-armani": {
-   "seen": "2026-12-09T14:39:48.392945+00:00",
-   "skip": "Το θέμα είναι ήδη στο site: το άρθρο «Αιχμές Λορένζο Μπράουν σε Αταμάν: “Σε δύο λεπτά συμμετοχής μου έλεγε δεν κάνω τίποτα…”» καλύπτει την ίδια συνέντευξη του Μπράουν στο ynet, με τα ίδια γεγονότα και"
-  },
   "https://www.trifillakia.gr/mpasket/article/25722/anoihto-to-tameio-gia-to-panathinaikos-aktor-iraklis": {
    "seen": "2026-12-10T05:37:43.596059+00:00",
    "skip": "old"
@@ -523,6 +515,14 @@
   },
   "https://www.trifillakia.gr/mpasket/article/26250/prepei-na-to-kerdisoyme-to-synthima-toy-kontits-gia-panathinaiko": {
    "seen": "2026-12-22T21:22:41.071010+00:00",
+   "skip": "duplicate"
+  },
+  "https://www.trifillakia.gr/mpasket/article/26264/test-koryfis-sto-ntoympai-me-apoysies-gia-ton-panathinaiko": {
+   "seen": "2026-12-23T16:28:12.043174+00:00",
+   "skip": "old"
+  },
+  "https://www.trifillakia.gr/mpasket/article/26267/stin-kykloforia-ta-eisitiria-gia-to-aionio-tis-3is-ianoyarioy": {
+   "seen": "2026-12-23T16:28:12.043655+00:00",
    "skip": "duplicate"
   }
  }
