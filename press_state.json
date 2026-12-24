@@ -59,10 +59,6 @@
    "seen": "2026-12-17T16:52:49.048669+00:00",
    "skip": "Η ίδια είδηση υπάρχει ήδη στο site: «MVP της 10ης αγωνιστικής του EuroCup ο Ρόμπινσον-Ερλ!»"
   },
-  "<368f097287c9f5c9f16832bb89dfd731@swift.generated>": {
-   "seen": "2026-11-23T21:59:14.400751+00:00",
-   "skip": "old"
-  },
   "<48b69ee1eac2cb44e22d1d408851b771@swift.generated>": {
    "posts": [
     74256
@@ -122,10 +118,6 @@
    "seen": "2026-12-19T13:04:50.933179+00:00",
    "skip": "Η ίδια είδηση υπάρχει ήδη στο site: το άρθρο «Κρις Τζόουνς: MVP της 18ης αγωνιστικής με 34 PIR και δύο ρεκόρ καριέρας» καλύπτει τον MVP της 18ης αγωνιστικής της EuroLeague."
   },
-  "<9d2bda905de362275d3c3d3f5008218a@swift.generated>": {
-   "seen": "2026-11-23T21:59:16.164884+00:00",
-   "skip": "Το email είναι μόνο σύνδεσμος για κατέβασμα υλικού (Round 14 Game Kits) χωρίς κείμενο είδησης."
-  },
   "<CA+r1L8Y68rfO4hsnf624ydVU6GWh4kZmasxDgSBcr2D9_Dx21A@mail.gmail.com>": {
    "seen": "2026-11-29T19:07:30.017821+00:00",
    "skip": "Το email περιέχει μόνο σύνδεσμο προς το άρθρο στο danaoi.gr, χωρίς κείμενο δελτίου στο σώμα, σε συνημμένο ή στο linked_article, οπότε δεν υπάρχει κείμενο για ανέβασμα."
@@ -170,14 +162,6 @@
    "seen": "2026-12-05T23:57:59.508856+00:00",
    "skip": "Το email περιέχει μόνο έναν σύνδεσμο προς το άρθρο στο danaoi.gr, χωρίς κείμενο δελτίου στο σώμα, σε συνημμένο ή στο linked_article. Δεν υπάρχει κείμενο για ανέβασμα."
   },
-  "<CA+r1L8aHETfQrwbg6DZcxsrQfqjBkx2Ov0xtCcUELvWKgRdPYA@mail.gmail.com>": {
-   "seen": "2026-11-23T21:59:18.505879+00:00",
-   "skip": "Το email περιέχει μόνο έναν σύνδεσμο (https://danaoi.gr/...) χωρίς κείμενο δελτίου τύπου στο σώμα, σε συνημμένο ή στο linked_article, επομένως δεν υπάρχει κείμενο για να ανέβει ως άρθρο."
-  },
-  "<CA+r1L8aN5KYcs9b3vxhz1zpLNQcHsHEY0cxGATngXC9PvyKdCQ@mail.gmail.com>": {
-   "seen": "2026-11-23T21:59:14.400859+00:00",
-   "skip": "old"
-  },
   "<CA+r1L8aOZo=a_S3OxQ8n3K+7BSVsi9Bty9skDF9Q6yy8Td6Jxg@mail.gmail.com>": {
    "seen": "2026-11-28T13:30:14.793380+00:00",
    "skip": "Το email περιέχει μόνο έναν σύνδεσμο (danaoi.gr) χωρίς κείμενο δελτίου στο σώμα, σε συνημμένο ή στο linked_article, οπότε δεν υπάρχει κείμενο για ανέβασμα."
@@ -193,10 +177,6 @@
   "<CA+r1L8ao4U=NcYZO7iX-DmEqGja473_TT8HtRwMw1xsZrtfsvQ@mail.gmail.com>": {
    "seen": "2026-12-05T00:50:41.609651+00:00",
    "skip": "Το email περιέχει μόνο σύνδεσμο (https://danaoi.gr/...) χωρίς κείμενο δελτίου στο σώμα, σε συνημμένο ή στο linked_article. Δεν υπάρχει κείμενο για να ανεβεί ως άρθρο."
-  },
-  "<CA+r1L8ar81C-VXsoy1HwYRXtOVgX0GvSUoZy9+yE8nmG6tu7Tg@mail.gmail.com>": {
-   "seen": "2026-11-23T21:59:14.400951+00:00",
-   "skip": "old"
   },
   "<CA+r1L8b+T+Avm34rWz=OEsz3w_OXKrFDXxxjurcuxxo=oJQW+A@mail.gmail.com>": {
    "seen": "2026-11-27T22:37:15.182724+00:00",
