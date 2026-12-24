@@ -4,10 +4,6 @@
    "seen": "2026-12-16T06:26:25.086704+00:00",
    "skip": "old"
   },
-  "https://www.trifillakia.gr/mpasket/article/25722/anoihto-to-tameio-gia-to-panathinaikos-aktor-iraklis": {
-   "seen": "2026-12-10T05:37:43.596059+00:00",
-   "skip": "old"
-  },
   "https://www.trifillakia.gr/mpasket/article/25743/symfonia-panathinaikoy-me-ntiara-alla-i-virtoys-den-to-koynaei": {
    "seen": "2026-12-10T22:23:28.511457+00:00",
    "skip": "old"
@@ -552,6 +548,14 @@
   "https://www.trifillakia.gr/mpasket/article/26282/i-vathmologia-tis-euroleague-meta-tin-itta-toy-panathinaikoy-sto-ntoympai": {
    "seen": "2026-12-24T01:46:03.492618+00:00",
    "skip": "duplicate"
+  },
+  "https://www.trifillakia.gr/mpasket/article/26284/paskoyal-gia-ti-niki-epi-toy-panathinaikoy-emoiaze-me-mats-final-four": {
+   "seen": "2026-12-24T08:39:58.407714+00:00",
+   "skip": "old"
+  },
+  "https://www.trifillakia.gr/mpasket/article/26285/omprantovits-prepei-na-allaxoyme-kapoia-pragmata": {
+   "seen": "2026-12-24T08:39:58.407698+00:00",
+   "skip": "old"
   }
  }
 }
