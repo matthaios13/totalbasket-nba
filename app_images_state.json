@@ -1312,6 +1312,58 @@
    "at": "2026-12-26T09:08:52.525039+00:00",
    "pick": null
   },
+  "bala24:97722": {
+   "at": "2026-12-26T15:59:14.452711+00:00",
+   "pick": "OFI Crete F.C."
+  },
+  "bala24:97724": {
+   "at": "2026-12-26T15:58:57.604940+00:00",
+   "pick": "face"
+  },
+  "bala24:97726": {
+   "at": "2026-12-26T15:58:48.055130+00:00",
+   "pick": "face"
+  },
+  "bala24:97727": {
+   "at": "2026-12-26T15:58:17.588658+00:00",
+   "pick": null
+  },
+  "bala24:97729": {
+   "at": "2026-12-26T15:58:32.818856+00:00",
+   "pick": "Olympiacos F.C."
+  },
+  "bala24:97732": {
+   "at": "2026-12-26T15:58:21.163398+00:00",
+   "pick": "face"
+  },
+  "bala24:97739": {
+   "at": "2026-12-26T15:58:15.543922+00:00",
+   "pick": null
+  },
+  "bala24:97741": {
+   "at": "2026-12-26T15:57:57.837073+00:00",
+   "pick": "PAOK FC"
+  },
+  "bala24:97750": {
+   "at": "2026-12-26T15:57:47.346881+00:00",
+   "pick": "face"
+  },
+  "bala24:97752": {
+   "at": "2026-12-26T15:57:36.753005+00:00",
+   "pick": "face"
+  },
+  "bala24:97755": {
+   "at": "2026-12-26T15:57:23.574097+00:00",
+   "pick": "Aston Villa F.C."
+  },
+  "bala24:97757": {
+   "at": "2026-12-26T15:57:18.309120+00:00",
+   "pick": null
+  },
+  "bala24:97759": {
+   "at": "2026-12-26T15:57:07.950568+00:00",
+   "pick": "Club Brugge KV"
+  },
   "totalbasket:76637": {
    "at": "2026-12-19T17:58:42.028942+00:00",
    "pick": "Oklahoma City Thunder"
@@ -2579,6 +2631,54 @@
   "totalbasket:78312": {
    "at": "2026-12-26T09:08:43.156840+00:00",
    "pick": "New York Knicks"
+  },
+  "totalbasket:78318": {
+   "at": "2026-12-26T15:57:01.130741+00:00",
+   "pick": "Aris B.C."
+  },
+  "totalbasket:78321": {
+   "at": "2026-12-26T15:56:57.189997+00:00",
+   "pick": null
+  },
+  "totalbasket:78325": {
+   "at": "2026-12-26T15:56:53.597318+00:00",
+   "pick": "face"
+  },
+  "totalbasket:78327": {
+   "at": "2026-12-26T15:56:48.616141+00:00",
+   "pick": "face"
+  },
+  "totalbasket:78333": {
+   "at": "2026-12-26T15:56:45.413032+00:00",
+   "pick": "face"
+  },
+  "totalbasket:78335": {
+   "at": "2026-12-26T15:56:40.440033+00:00",
+   "pick": "Aris B.C."
+  },
+  "totalbasket:78342": {
+   "at": "2026-12-26T15:56:33.181820+00:00",
+   "pick": "PAOK BC"
+  },
+  "totalbasket:78348": {
+   "at": "2026-12-26T15:56:29.020291+00:00",
+   "pick": "face"
+  },
+  "totalbasket:78357": {
+   "at": "2026-12-26T15:56:25.602830+00:00",
+   "pick": "Denver Nuggets"
+  },
+  "totalbasket:78358": {
+   "at": "2026-12-26T15:56:18.037996+00:00",
+   "pick": "face"
+  },
+  "totalbasket:78363": {
+   "at": "2026-12-26T15:56:15.150028+00:00",
+   "pick": null
+  },
+  "totalbasket:78364": {
+   "at": "2026-12-26T15:56:08.234372+00:00",
+   "pick": "face"
   }
  },
  "media": {
@@ -2621,6 +2721,7 @@
   "bala24:bala24-c-asteras-tripolis-b-v2.jpg": 87861,
   "bala24:bala24-c-asteras-tripolis-f-c-v2.jpg": 84510,
   "bala24:bala24-c-asteras-tripolis-fc-v2.jpg": 84782,
+  "bala24:bala24-c-aston-villa-f-c-v2.jpg": 97761,
   "bala24:bala24-c-aston-villa-fc-v2.jpg": 97719,
   "bala24:bala24-c-atalanta-b-c-v2.jpg": 84831,
   "bala24:bala24-c-athens-kallithea-f-c-v2.jpg": 85989,
@@ -2918,6 +3019,7 @@
   "bala24:bala24-p-gabriel-jesus.jpg": 96180,
   "bala24:bala24-p-gabriel-magalhaes.jpg": 94016,
   "bala24:bala24-p-gabriel-sara.jpg": 97363,
+  "bala24:bala24-p-george-weah.jpg": 97768,
   "bala24:bala24-p-gianluigi-buffon.jpg": 89078,
   "bala24:bala24-p-gianni-infantino.jpg": 86659,
   "bala24:bala24-p-giannis-konstantelias.jpg": 86258,
@@ -3224,6 +3326,7 @@
   "totalbasket:totalbasket-p-azuolas-tubelis.jpg": 73809,
   "totalbasket:totalbasket-p-balsa-koprivica.jpg": 73640,
   "totalbasket:totalbasket-p-bam-adebayo.jpg": 70290,
+  "totalbasket:totalbasket-p-bogdan-bogdanovic-basketball.jpg": 78370,
   "totalbasket:totalbasket-p-breein-tyree.jpg": 74289,
   "totalbasket:totalbasket-p-cameron-payne.jpg": 70837,
   "totalbasket:totalbasket-p-carlik-jones.jpg": 68567,
@@ -3326,6 +3429,7 @@
   "totalbasket:totalbasket-p-lamelo-ball.jpg": 72259,
   "totalbasket:totalbasket-p-landers-nolley.jpg": 71724,
   "totalbasket:totalbasket-p-landry-nnoko.jpg": 73526,
+  "totalbasket:totalbasket-p-leandro-bolmaro.jpg": 78367,
   "totalbasket:totalbasket-p-lebron-james.jpg": 69992,
   "totalbasket:totalbasket-p-lonnie-walker-iv.jpg": 68070,
   "totalbasket:totalbasket-p-lorenzo-brown.jpg": 74287,
