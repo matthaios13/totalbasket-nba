@@ -1352,6 +1352,10 @@
    "at": "2026-12-27T19:14:15.444724+00:00",
    "pick": "AEK Athens F.C."
   },
+  "bala24:98017": {
+   "at": "2026-12-27T23:19:47.530050+00:00",
+   "pick": "Panathinaikos F.C."
+  },
   "totalbasket:76955": {
    "at": "2026-12-20T23:59:25.429776+00:00",
    "pick": "Olympiacos B.C."
@@ -2647,6 +2651,54 @@
   "totalbasket:78605": {
    "at": "2026-12-27T19:12:44.207207+00:00",
    "pick": "PAOK B.C."
+  },
+  "totalbasket:78621": {
+   "at": "2026-12-27T23:19:43.533966+00:00",
+   "pick": null
+  },
+  "totalbasket:78623": {
+   "at": "2026-12-27T23:19:37.776781+00:00",
+   "pick": "PAOK B.C."
+  },
+  "totalbasket:78628": {
+   "at": "2026-12-27T23:19:33.394563+00:00",
+   "pick": null
+  },
+  "totalbasket:78634": {
+   "at": "2026-12-27T23:19:29.180057+00:00",
+   "pick": null
+  },
+  "totalbasket:78639": {
+   "at": "2026-12-27T23:19:24.438720+00:00",
+   "pick": "Pallacanestro Varese"
+  },
+  "totalbasket:78641": {
+   "at": "2026-12-27T23:19:19.994338+00:00",
+   "pick": "AEK B.C."
+  },
+  "totalbasket:78643": {
+   "at": "2026-12-27T23:19:13.739160+00:00",
+   "pick": "face"
+  },
+  "totalbasket:78652": {
+   "at": "2026-12-27T23:19:10.428705+00:00",
+   "pick": "Real Madrid Baloncesto"
+  },
+  "totalbasket:78654": {
+   "at": "2026-12-27T23:19:04.013363+00:00",
+   "pick": "Real Madrid Baloncesto"
+  },
+  "totalbasket:78656": {
+   "at": "2026-12-27T23:18:58.719290+00:00",
+   "pick": "face"
+  },
+  "totalbasket:78658": {
+   "at": "2026-12-27T23:18:55.626310+00:00",
+   "pick": "Promitheas Patras B.C."
+  },
+  "totalbasket:78660": {
+   "at": "2026-12-27T23:18:49.465447+00:00",
+   "pick": "Vikos Falcons"
   }
  },
  "media": {
@@ -3251,6 +3303,7 @@
   "totalbasket:totalbasket-c-orlando-magic-v2.jpg": 77460,
   "totalbasket:totalbasket-c-pallacanestro-cantu-v2.jpg": 71423,
   "totalbasket:totalbasket-c-pallacanestro-treviso-v2.jpg": 68211,
+  "totalbasket:totalbasket-c-pallacanestro-varese-v2.jpg": 78674,
   "totalbasket:totalbasket-c-panathinaikos-b-c-v2.jpg": 68882,
   "totalbasket:totalbasket-c-panathinaikos-bc-v2.jpg": 68412,
   "totalbasket:totalbasket-c-panathinaikos-f-c-v2.jpg": 68733,
@@ -3278,6 +3331,7 @@
   "totalbasket:totalbasket-c-u-bt-cluj-napoca-v2.jpg": 78457,
   "totalbasket:totalbasket-c-unicaja-baloncesto-v2.jpg": 75807,
   "totalbasket:totalbasket-c-utah-jazz-v2.jpg": 68196,
+  "totalbasket:totalbasket-c-vikos-falcons-v2.jpg": 78666,
   "totalbasket:totalbasket-c-vikos-ioannina-b-c-v2.jpg": 73094,
   "totalbasket:totalbasket-c-vikos-ioannina-v2.jpg": 68199,
   "totalbasket:totalbasket-c-virtus-bologna-v2.jpg": 69560,
@@ -3445,6 +3499,7 @@
   "totalbasket:totalbasket-p-nicolo-melli.jpg": 70632,
   "totalbasket:totalbasket-p-nigel-hayes-davis.jpg": 70732,
   "totalbasket:totalbasket-p-nikola-jokic.jpg": 68437,
+  "totalbasket:totalbasket-p-nikola-mirotic.jpg": 78671,
   "totalbasket:totalbasket-p-nikos-rogkavopoulos.jpg": 69677,
   "totalbasket:totalbasket-p-oded-kattash.jpg": 77457,
   "totalbasket:totalbasket-p-ognjen-dobric.jpg": 75635,
