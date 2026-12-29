@@ -691,6 +691,12 @@
    "post": 78944,
    "seen": "2026-12-29T04:17:27.906202+00:00"
   },
+  "401910209": {
+   "attempts": 1,
+   "done": true,
+   "post": 78953,
+   "seen": "2026-12-29T05:17:41.506368+00:00"
+  },
   "E2026-161": {
    "attempts": 2,
    "done": true,
@@ -3033,6 +3039,11 @@
    "attempts": 1,
    "done": "skipped: Το ματς Λέικερς-Πέισερς με 39 πόντους του Ντόντσιτς υπάρχει ήδη στους τίτλους already_on_site.",
    "seen": "2026-12-22T07:17:27.289767+00:00"
+  },
+  "basketnews:6ff69d5f400e6b1f": {
+   "attempts": 0,
+   "done": "skipped: source interview/scoop (user rule 01/12)",
+   "seen": "2026-12-29T05:17:41.506368+00:00"
   },
   "basketnews:70470e17fd25e0ab": {
    "attempts": 1,
