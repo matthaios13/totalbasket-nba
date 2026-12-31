@@ -1,17 +1,5 @@
 {
  "items": {
-  "https://www.trifillakia.gr/mpasket/article/26038/o-giampoysele-ezise-to-proto-toy-ntermpi-mesa-apo-tin-kamera-toy": {
-   "seen": "2026-12-17T10:25:59.302011+00:00",
-   "skip": "old"
-  },
-  "https://www.trifillakia.gr/mpasket/article/26039/o-gioyrtseven-sarose-sti-g-league-kai-anadeihthike-mvp-tis-evdomadas": {
-   "seen": "2026-12-17T10:25:59.301995+00:00",
-   "skip": "old"
-  },
-  "https://www.trifillakia.gr/mpasket/article/26042/oi-diaitites-sta-olympiakos-partizan-kai-mpagern-panathinaikos": {
-   "seen": "2026-12-17T10:25:59.302336+00:00",
-   "skip": "duplicate"
-  },
   "https://www.trifillakia.gr/mpasket/article/26046/prostima-apo-tin-euroleague-se-panathinaiko-kai-olympiako-gia-yvristika": {
    "seen": "2026-12-17T16:52:26.948967+00:00",
    "skip": "old"
@@ -502,6 +490,14 @@
   "https://www.trifillakia.gr/mpasket/article/26454/o-giannakopoylos-o-omprantovits-kai-i-galini-mesa-sti-foyrtoyna-toy-2026": {
    "seen": "2026-12-31T07:14:55.495549+00:00",
    "skip": "old"
+  },
+  "https://www.trifillakia.gr/mpasket/article/26456/o-siskaoyskas-anoigei-ta-hartia-toy-gia-to-diazygio-me-ton-panathinaiko": {
+   "seen": "2026-12-31T15:39:09.743415+00:00",
+   "skip": "old"
+  },
+  "https://www.trifillakia.gr/mpasket/article/26463/o-fransisko-ekane-tin-eyhi-toy-euroleague-me-ton-panathinaiko-to-2027": {
+   "seen": "2026-12-31T15:39:09.743806+00:00",
+   "skip": "duplicate"
   }
  }
 }
