@@ -1,29 +1,5 @@
 {
  "items": {
-  "https://www.trifillakia.gr/mpasket/article/26031/omprantovits-o-erythros-axize-ti-niki-den-paixame-amyna": {
-   "seen": "2026-12-17T03:28:17.524265+00:00",
-   "skip": "duplicate"
-  },
-  "https://www.trifillakia.gr/mpasket/article/26032/tomits-foveri-omada-o-panathinaikos-alla-emeis-paixame-tromera": {
-   "seen": "2026-12-17T03:28:17.523516+00:00",
-   "skip": "duplicate"
-  },
-  "https://www.trifillakia.gr/mpasket/article/26033/fransisko-meta-tin-itta-toy-panathinaikoy-to-heirotero-paihnidi-mas": {
-   "seen": "2026-12-17T03:28:17.522678+00:00",
-   "skip": "duplicate"
-  },
-  "https://www.trifillakia.gr/mpasket/article/26034/oi-thryloi-toy-1996-piran-tis-epeteiakes-faneles-toy-panathinaikoy": {
-   "seen": "2026-12-17T03:28:17.524877+00:00",
-   "skip": "duplicate"
-  },
-  "https://www.trifillakia.gr/mpasket/article/26035/navaro-psahname-panta-ton-eleythero-paikti": {
-   "seen": "2026-12-17T03:28:17.525755+00:00",
-   "skip": "duplicate"
-  },
-  "https://www.trifillakia.gr/mpasket/article/26036/giampoysele-den-imastan-sygkentromenoi-sto-megalytero-meros-toy-mats": {
-   "seen": "2026-12-17T03:28:17.525364+00:00",
-   "skip": "duplicate"
-  },
   "https://www.trifillakia.gr/mpasket/article/26038/o-giampoysele-ezise-to-proto-toy-ntermpi-mesa-apo-tin-kamera-toy": {
    "seen": "2026-12-17T10:25:59.302011+00:00",
    "skip": "old"
@@ -518,6 +494,14 @@
   "https://www.trifillakia.gr/mpasket/article/26449/gnostoi-oi-diaitites-toy-ntermpi-aionion": {
    "seen": "2026-12-30T19:22:30.488650+00:00",
    "skip": "duplicate"
+  },
+  "https://www.trifillakia.gr/mpasket/article/26452/sengkelia-gia-panathinaiko-kai-olympiako-poyme-kai-oi-dyo": {
+   "seen": "2026-12-31T07:14:55.495533+00:00",
+   "skip": "old"
+  },
+  "https://www.trifillakia.gr/mpasket/article/26454/o-giannakopoylos-o-omprantovits-kai-i-galini-mesa-sti-foyrtoyna-toy-2026": {
+   "seen": "2026-12-31T07:14:55.495549+00:00",
+   "skip": "old"
   }
  }
 }
