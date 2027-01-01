@@ -1,21 +1,5 @@
 {
  "items": {
-  "https://www.trifillakia.gr/mpasket/article/26079/mpagern-panathinaikos-apostoli-antidrasis-sto-monaho-me-polles-apoysies": {
-   "seen": "2026-12-18T12:28:27.533152+00:00",
-   "skip": "duplicate"
-  },
-  "https://www.trifillakia.gr/mpasket/article/26083/sto-sef-ohi-sto-telekom-center-athens-i-doxa-leykadas-elabet-vgikan-ta": {
-   "seen": "2026-12-18T12:28:27.533425+00:00",
-   "skip": "duplicate"
-  },
-  "https://www.trifillakia.gr/mpasket/article/26089/sto-monaho-o-fransisko-gia-to-krisimo-mats-me-tin-mpagern": {
-   "seen": "2026-12-18T12:28:27.533557+00:00",
-   "skip": "duplicate"
-  },
-  "https://www.trifillakia.gr/mpasket/article/26099/sto-monaho-apo-hthes-o-fransisko-etoimos-gia-to-mats-me-tin-mpagern": {
-   "seen": "2026-12-18T17:50:27.035243+00:00",
-   "skip": "duplicate"
-  },
   "https://www.trifillakia.gr/mpasket/article/26104/ekloges-eok-katigoria-gia-dorodokia-se-ypopsifio-proedro-trehoyn-oi-exelixeis": {
    "seen": "2026-12-18T21:50:07.358294+00:00",
    "skip": "duplicate"
@@ -474,6 +458,19 @@
   "https://www.trifillakia.gr/mpasket/article/26467/varys-o-logariasmos-gia-ton-paok-kampanes-45000-eyro": {
    "seen": "2027-01-01T02:36:22.831403+00:00",
    "skip": "old"
+  },
+  "https://www.trifillakia.gr/mpasket/article/26474/protohroniatiki-fotografia-me-skinotheti-ton-omprantovits-video": {
+   "post": 79728,
+   "seen": "2027-01-01T18:27:14.360996+00:00",
+   "title": "Ο Ομπράντοβιτς έβαλε τάξη και η φωτογραφία του Παναθηναϊκού βγήκε"
+  },
+  "https://www.trifillakia.gr/mpasket/article/26475/koytloyai-gia-fransisko-itan-san-fantasma-sto-parke": {
+   "seen": "2027-01-01T18:27:17.826970+00:00",
+   "skip": "Η είδηση υπάρχει ήδη στο totalbasket με τίτλο «Βέλη Κουτλουάι σε Φρανσίσκο: «Δίκιο ο Ομπράντοβιτς που αντέδρασε»». Πρόκειται για το ίδιο θέμα και τις ίδιες δηλώσεις, χωρίς νέα εξέλιξη."
+  },
+  "https://www.trifillakia.gr/mpasket/article/26477/veli-koytloyai-se-fransisko-dikio-o-omprantovits-poy-antedrase": {
+   "seen": "2027-01-01T18:27:17.827348+00:00",
+   "skip": "duplicate"
   }
  }
 }
