@@ -1144,22 +1144,6 @@
    "at": "2026-12-25T16:53:20.968041+00:00",
    "pick": "face"
   },
-  "totalbasket:78143": {
-   "at": "2026-12-25T01:55:20.063434+00:00",
-   "pick": "own images"
-  },
-  "totalbasket:78148": {
-   "at": "2026-12-25T01:55:19.294192+00:00",
-   "pick": "own images"
-  },
-  "totalbasket:78155": {
-   "at": "2026-12-25T01:55:16.009619+00:00",
-   "pick": "face"
-  },
-  "totalbasket:78157": {
-   "at": "2026-12-25T01:55:10.840379+00:00",
-   "pick": "face"
-  },
   "totalbasket:78168": {
    "at": "2026-12-25T16:54:50.092522+00:00",
    "pick": "Los Angeles Lakers"
@@ -2259,6 +2243,18 @@
   "totalbasket:79594": {
    "at": "2026-12-31T22:18:53.750877+00:00",
    "pick": "face"
+  },
+  "totalbasket:79599": {
+   "at": "2027-01-01T03:20:08.359944+00:00",
+   "pick": "face"
+  },
+  "totalbasket:79608": {
+   "at": "2027-01-01T03:20:02.113839+00:00",
+   "pick": "face"
+  },
+  "totalbasket:79628": {
+   "at": "2027-01-01T03:18:25.849764+00:00",
+   "pick": "face"
   }
  },
  "media": {
@@ -2973,6 +2969,7 @@
   "totalbasket:totalbasket-p-derrick-jones-jr.jpg": 71354,
   "totalbasket:totalbasket-p-devin-booker-basketball-born-1991.jpg": 68506,
   "totalbasket:totalbasket-p-devin-booker.jpg": 79527,
+  "totalbasket:totalbasket-p-dillon-brooks.jpg": 79638,
   "totalbasket:totalbasket-p-dinos-mitoglou.jpg": 71970,
   "totalbasket:totalbasket-p-doc-rivers.jpg": 68602,
   "totalbasket:totalbasket-p-dogus-ozdemiroglu.jpg": 68550,
@@ -3137,6 +3134,7 @@
   "totalbasket:totalbasket-p-tornike-shengelia.jpg": 68654,
   "totalbasket:totalbasket-p-trae-young.jpg": 71965,
   "totalbasket:totalbasket-p-tre-jones.jpg": 70841,
+  "totalbasket:totalbasket-p-tristan-vukcevic.jpg": 79635,
   "totalbasket:totalbasket-p-tyler-dorsey.jpg": 68508,
   "totalbasket:totalbasket-p-tyrese-maxey.jpg": 73096,
   "totalbasket:totalbasket-p-tyrique-jones.jpg": 70919,
