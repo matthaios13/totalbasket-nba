@@ -1,13 +1,5 @@
 {
  "items": {
-  "https://www.trifillakia.gr/mpasket/article/26061/laimpenat-mas-voleyei-na-paizoyme-me-anoteres-omades": {
-   "seen": "2026-12-18T00:25:45.526224+00:00",
-   "skip": "duplicate"
-  },
-  "https://www.trifillakia.gr/mpasket/article/26062/panathinaikos-96-kataggelies-kai-metrima-apantisi-ston-olympiako": {
-   "seen": "2026-12-18T00:25:45.525896+00:00",
-   "skip": "duplicate"
-  },
   "https://www.trifillakia.gr/mpasket/article/26068/gkavel-theloyme-na-dosoyme-skliri-mahi-ston-panathinaiko": {
    "seen": "2026-12-18T05:49:34.197875+00:00",
    "skip": "duplicate"
@@ -486,6 +478,14 @@
   "https://www.trifillakia.gr/mpasket/article/26463/o-fransisko-ekane-tin-eyhi-toy-euroleague-me-ton-panathinaiko-to-2027": {
    "seen": "2026-12-31T15:39:09.743806+00:00",
    "skip": "duplicate"
+  },
+  "https://www.trifillakia.gr/mpasket/article/26466/eyharistoyme-me-18031-logoys-apo-ton-panathinaiko-ston-kosmo-toy": {
+   "seen": "2027-01-01T02:36:22.831389+00:00",
+   "skip": "old"
+  },
+  "https://www.trifillakia.gr/mpasket/article/26467/varys-o-logariasmos-gia-ton-paok-kampanes-45000-eyro": {
+   "seen": "2027-01-01T02:36:22.831403+00:00",
+   "skip": "old"
   }
  }
 }
