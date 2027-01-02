@@ -1,13 +1,5 @@
 {
  "items": {
-  "https://www.trifillakia.gr/mpasket/article/26124/omprantovits-eimai-poly-haroymenos-poy-eho-ton-mpongka-paixame-epithetiki": {
-   "seen": "2026-12-19T06:52:31.319545+00:00",
-   "skip": "old"
-  },
-  "https://www.trifillakia.gr/mpasket/article/26133/to-doro-toy-nan-se-mikro-opado-toy-panathinaikoy-sto-monaho": {
-   "seen": "2026-12-19T13:04:30.459122+00:00",
-   "skip": "duplicate"
-  },
   "https://www.trifillakia.gr/mpasket/article/26138/gkant-poly-dyskoli-apostoli-i-athina-gia-ti-doxa-leykadas-elabet": {
    "seen": "2026-12-19T17:32:17.047864+00:00",
    "skip": "duplicate"
@@ -410,6 +402,10 @@
   },
   "https://www.trifillakia.gr/mpasket/article/26480/o-omprantovits-evale-taxi-kai-i-fotografia-toy-panathinaikoy-vgike": {
    "seen": "2027-01-02T00:01:25.421180+00:00",
+   "skip": "duplicate"
+  },
+  "https://www.trifillakia.gr/mpasket/article/26489/ntermpi-aionion-poioi-xenoi-tha-paixoyn-gia-ton-panathinaiko-kontra-ston": {
+   "seen": "2027-01-02T13:28:05.129859+00:00",
    "skip": "duplicate"
   }
  }
