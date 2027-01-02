@@ -1,29 +1,5 @@
 {
  "items": {
-  "https://www.trifillakia.gr/mpasket/article/26104/ekloges-eok-katigoria-gia-dorodokia-se-ypopsifio-proedro-trehoyn-oi-exelixeis": {
-   "seen": "2026-12-18T21:50:07.358294+00:00",
-   "skip": "duplicate"
-  },
-  "https://www.trifillakia.gr/mpasket/article/26105/prasinizei-to-sap-garden-dynamiko-paron-ton-opadon-toy-panathinaikoy-sto": {
-   "seen": "2026-12-18T21:50:10.888469+00:00",
-   "skip": "Το θέμα καλύπτεται ήδη από το άρθρο «Το SAP Garden έγινε ΟΑΚΑ: «Χόρτο μαγικό» με 5.000 πράσινους στο Μόναχο», που αφορά την παρουσία των οπαδών του Παναθηναϊκού στο Μόναχο. Υπάρχει επίσης και το τελικ"
-  },
-  "https://www.trifillakia.gr/mpasket/article/26106/kae-olympiakos-gia-giannakopoylo-anavoli-mehri-ton-septemvrio-toy-2027-itan": {
-   "seen": "2026-12-18T21:50:07.357697+00:00",
-   "skip": "duplicate"
-  },
-  "https://www.trifillakia.gr/mpasket/article/26108/omprantovits-na-moirastoyme-ti-mpala-kai-na-meiosoyme-ta-lathi": {
-   "seen": "2026-12-18T21:50:10.888936+00:00",
-   "skip": "duplicate"
-  },
-  "https://www.trifillakia.gr/mpasket/article/26109/to-sap-garden-egine-oaka-horto-magiko-me-5000-prasinoys-sto-monaho": {
-   "seen": "2026-12-18T21:50:10.889115+00:00",
-   "skip": "duplicate"
-  },
-  "https://www.trifillakia.gr/mpasket/article/26110/mpagern-panathinaikos-70-85-i-triara-ekane-ti-diafora-sto-finale": {
-   "seen": "2026-12-18T21:50:10.889047+00:00",
-   "skip": "duplicate"
-  },
   "https://www.trifillakia.gr/mpasket/article/26113/oi-vathmologies-ton-paikton-toy-panathinaikoy-sto-monaho-enniaria-fransisko": {
    "seen": "2026-12-19T01:09:22.192890+00:00",
    "skip": "duplicate"
@@ -470,6 +446,10 @@
   },
   "https://www.trifillakia.gr/mpasket/article/26477/veli-koytloyai-se-fransisko-dikio-o-omprantovits-poy-antedrase": {
    "seen": "2027-01-01T18:27:17.827348+00:00",
+   "skip": "duplicate"
+  },
+  "https://www.trifillakia.gr/mpasket/article/26480/o-omprantovits-evale-taxi-kai-i-fotografia-toy-panathinaikoy-vgike": {
+   "seen": "2027-01-02T00:01:25.421180+00:00",
    "skip": "duplicate"
   }
  }
